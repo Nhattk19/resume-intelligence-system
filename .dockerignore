@@ -1,0 +1,24 @@
+# Runtime requirements, model metadata and bundled OCR weights.
+**
+!requirements.txt
+!install.py
+!run.py
+!resume.schema.json
+!job_description.md
+!src/
+!src/**
+!configs/
+!configs/config.yaml
+!prompts/
+!prompts/evaluation/
+!prompts/evaluation/qa_judge.txt
+!models/
+!models/ocr/
+!models/ocr/**
+!models/checksums.json
+!models/LICENSE-2.0.txt
+models/rag/
+**/__pycache__/
+**/*.py[cod]
+**/.env*
+nhap/

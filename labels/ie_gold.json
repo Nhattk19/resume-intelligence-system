@@ -1,0 +1,1885 @@
+{
+  "Maya_Chen": {
+    "name": "Maya Chen",
+    "email": "maya.chen@example.com",
+    "phone": "+1 206 555 0129",
+    "education": [
+      {
+        "degree": "MBA",
+        "field": "Supply Chain Management",
+        "institution": "Alder Sound University",
+        "year": 2024
+      },
+      {
+        "degree": "BSc",
+        "field": "Computer Science",
+        "institution": "Orchard Lake University",
+        "year": 2022
+      },
+      {
+        "degree": "Associate Degree",
+        "field": "Computer Programming",
+        "institution": "Springlake College",
+        "year": 2020
+      }
+    ],
+    "experience": [
+      {
+        "company": "Harborline Freight",
+        "title": "Backend Engineer",
+        "start_date": "2025-06",
+        "end_date": "2026-09",
+        "highlights": [
+          "Built shipment tracking REST APIs in Python with FastAPI and PostgreSQL for 38 distribution hubs.",
+          "Added idempotency keys to carrier webhooks. Duplicate delivery alerts fell from 46 to 3 per week.",
+          "Ran pytest integration tests in Docker against a sandbox that replayed carrier messages."
+        ]
+      },
+      {
+        "company": "Creekside Routing",
+        "title": "Application Developer",
+        "start_date": "2024-10",
+        "end_date": "2025-05",
+        "highlights": [
+          "Developed a route import worker that rejected duplicate stops and highlighted incomplete addresses.",
+          "Created an exception report for routes with a pickup scan but no assigned driver."
+        ]
+      }
+    ],
+    "skills": [
+      "REST APIs",
+      "FastAPI",
+      "Unit Testing",
+      "Docker",
+      "Git",
+      "JavaScript",
+      "OOP",
+      "Python",
+      "Databases",
+      "PostgreSQL",
+      "Java",
+      "Redis",
+      "pytest"
+    ],
+    "projects": [
+      {
+        "name": "Dock Replay",
+        "description": "Replays out-of-order scans from handheld devices against a local shipment ledger. A test clock lets dispatchers reproduce overnight delays. At a depot handoff, two devices can record the same parcel within seconds. I needed a way to reproduce that sequence without copying customer addresses into a development environment. I generated 12000 synthetic scan events and deliberately reversed the order of every tenth pair. Each run compares the final delivery state with the original event log. A replay uncovered a case where a late pickup scan moved a delivered parcel back into transit. I added a regression test for that sequence."
+      },
+      {
+        "name": "Cold Chain Watch",
+        "description": "Built a temperature alert service for refrigerated shipments using Redis and Python. A moving window ignores brief spikes when the trailer door opens. I tested the service with four simulated sensor failures. Dispatchers receive a single alert when the temperature stays above 8 degrees Celsius for ten minutes."
+      }
+    ],
+    "certifications": [
+      {
+        "name": "AWS Certified Developer - Associate",
+        "issuer": "Amazon Web Services",
+        "year": 2025
+      },
+      {
+        "name": "GitHub Foundations",
+        "issuer": "GitHub",
+        "year": 2024
+      }
+    ]
+  },
+  "Evan_Brooks": {
+    "name": "Evan Brooks",
+    "email": "evan.brooks@example.com",
+    "phone": "614-555-0158",
+    "education": [
+      {
+        "degree": "BSc",
+        "field": "Software Engineering",
+        "institution": "Franklin Grove College",
+        "year": 2025
+      }
+    ],
+    "experience": [
+      {
+        "company": "Elmboard Learning",
+        "title": "Full Stack Engineer",
+        "start_date": "2025-04",
+        "end_date": "2026-08",
+        "highlights": [
+          "Built a lesson planner that saves unfinished quizzes locally when a classroom loses its connection.",
+          "Worked with six teachers to test keyboard navigation and correct the focus order in the quiz editor.",
+          "Added a draft recovery prompt that restored work after a browser restart.",
+          "Recorded a copy of the last successful save time so teachers could check which answers were still pending after a connection failure.",
+          "Tested a recovery flow with 20 sample quizzes. Reopening the lesson restored each unfinished response at the original question."
+        ]
+      },
+      {
+        "company": "Limehill Schools",
+        "title": "Software Engineering Intern",
+        "highlights": [
+          "Designed a practice quiz with keyboard shortcuts and wrote a recovery checklist for teachers.",
+          "Mapped learning objectives to workbook sections and checked imported questions against the original sheets.",
+          "I split my final semester between classroom trials and the school placement."
+        ],
+        "start_date": null,
+        "end_date": null,
+        "duration_months": 7
+      }
+    ],
+    "skills": [
+      "TypeScript",
+      "SQLite",
+      "Docker",
+      "RESTful APIs",
+      "Postgres",
+      "Python",
+      "Node.js",
+      "React",
+      "Continuous Integration and Delivery",
+      "JS"
+    ],
+    "projects": [
+      {
+        "name": "Study Sprints",
+        "description": "Pairs a React timer with a SQLite history of study sessions. Students can export weekly totals as a CSV file. I compared timer sessions across a browser restart and found that a paused session was counted twice after recovery. I stored the last completed interval before saving a draft. Students can now leave a session unfinished and return to the same question."
+      },
+      {
+        "name": "Classroom Key",
+        "description": "Created a keyboard-only flashcard game for pairs of students. A teacher can upload a vocabulary list, change the time limit and download the results. I tested the navigation with the screen turned off and a screen reader enabled. The first trial exposed a focus trap in the score dialog. I changed the keyboard order and repeated all six tasks with two classroom volunteers."
+      }
+    ],
+    "certifications": []
+  },
+  "Priya_Nair": {
+    "name": "Priya Nair",
+    "email": "priya.nair@example.com",
+    "phone": "(512) 555-0187",
+    "education": [
+      {
+        "degree": "BA",
+        "field": "Computer Science",
+        "institution": "Hillcrest University",
+        "year": 2023
+      }
+    ],
+    "experience": [
+      {
+        "company": "Copperleaf Ledger",
+        "title": "Software Engineer",
+        "start_date": "2024-10",
+        "end_date": "2026-06",
+        "highlights": [
+          "Reconciled card settlements from four banks with a Java service that consumes Kafka events.",
+          "Reduced nightly reconciliation from 74 to 29 minutes by grouping database writes by merchant.",
+          "Worked with finance analysts to separate reversals from partial refunds in the daily exception report."
+        ]
+      },
+      {
+        "company": "Eastgate Cards",
+        "title": "Junior Developer",
+        "start_date": "2023-12",
+        "end_date": "2024-09",
+        "highlights": [
+          "Maintained the merchant statement generator and wrote checks for currency conversions.",
+          "Added tests for month-end statements with both card fees and partial refunds."
+        ]
+      },
+      {
+        "company": "Rosehip Accounts",
+        "title": "Developer Trainee",
+        "highlights": [
+          "Wrote a settlement file reader for merchants accepting several currencies."
+        ],
+        "start_date": "2023-07",
+        "end_date": "2023-11"
+      }
+    ],
+    "skills": [
+      "CI/CD",
+      "Databases",
+      "REST APIs",
+      "Java",
+      "JavaScript",
+      "Kafka",
+      "Docker",
+      "OOP",
+      "Spring Boot",
+      "PostgreSQL",
+      "Python"
+    ],
+    "projects": [
+      {
+        "name": "Penny Proof",
+        "description": "Compares two bank exports and flags rounding differences by currency. Stores amounts as integer minor units to avoid floating point errors. Settlement files can record fees on a separate line from the original charge. Analysts needed to see which differences came from fees and which needed a bank investigation. I matched references before comparing totals and handled currencies with zero, two or three decimal places. Each unmatched row carries a reason code. A test set of 480 transactions exposed six cases where the old comparison rounded a fee twice. I kept those cases as regression fixtures."
+      },
+      {
+        "name": "Clearing Calendar",
+        "description": "Built a small Java service that calculates settlement dates from regional bank calendars. Each result shows the holidays it skipped. I checked the output against 36 month-end examples supplied by finance and added a test for a holiday falling on a weekend."
+      },
+      {
+        "name": "Merchant Window",
+        "description": "Built a settlement calendar for merchants with accounts in different time zones. A daily report shows which payments crossed a local cutoff. I replayed holiday transactions to check how late reversals appeared on the next business day."
+      }
+    ],
+    "certifications": [
+      {
+        "name": "AWS Certified Cloud Practitioner",
+        "issuer": "Amazon Web Services",
+        "year": 2025
+      },
+      {
+        "name": "Oracle Certified Professional Java SE 17 Developer",
+        "issuer": "Oracle",
+        "year": 2024
+      }
+    ]
+  },
+  "Noah_Rivera": {
+    "name": "Noah Rivera",
+    "email": "noah.rivera@example.com",
+    "phone": null,
+    "education": [
+      {
+        "degree": "BSc",
+        "field": "Information Systems",
+        "institution": "Lakebridge College",
+        "year": 2025
+      }
+    ],
+    "experience": [
+      {
+        "company": "Sprucepath Health",
+        "title": "Backend Engineer",
+        "start_date": "2025-11",
+        "end_date": "2026-10",
+        "highlights": [
+          "Built Python REST APIs in Flask for appointment reminders and stored pending messages in PostgreSQL.",
+          "Ran 34 pytest cases in Docker for daylight saving changes and same-day cancellations.",
+          "Added a delivery log so reception staff could tell a delayed reminder from a cancelled one."
+        ]
+      }
+    ],
+    "skills": [
+      "Databases",
+      "pytest",
+      "OOP",
+      "MySQL",
+      "Flask",
+      "Python",
+      "Unit Testing",
+      "PostgreSQL",
+      "CI/CD",
+      "Java",
+      "REST APIs",
+      "Docker"
+    ],
+    "projects": [
+      {
+        "name": "Clinic Queue",
+        "description": "Uses generated visit data to simulate waiting times at a walk-in clinic. A MySQL view tracks the longest wait per hour."
+      },
+      {
+        "name": "Dose Clock",
+        "description": "Built a time zone converter for a simulated travel clinic. Users choose two cities and compare a schedule before and after a flight. The test data includes half-hour offsets and flights that cross the date line."
+      }
+    ],
+    "certifications": []
+  },
+  "Sofia_Reyes": {
+    "name": "Sofia Reyes",
+    "email": "sofia.reyes@example.com",
+    "phone": "503-555-0145",
+    "education": [
+      {
+        "degree": "BA",
+        "field": "Computer Science",
+        "institution": "Rosefield Institute of Technology",
+        "year": 2024
+      }
+    ],
+    "experience": [
+      {
+        "company": "Wrenbasket Market",
+        "title": "Full Stack Engineer",
+        "start_date": "2025-01",
+        "end_date": "2026-05",
+        "highlights": [
+          "Shipped a React returns portal backed by Python and Django REST APIs and PostgreSQL for 120 independent sellers.",
+          "Cut the median refund review time from 18 to 11 minutes by showing order history beside each claim.",
+          "Added unit tests for split refunds and ran them in Docker as part of the CI/CD pipeline."
+        ]
+      },
+      {
+        "company": "Calico Commerce",
+        "title": "Software Developer",
+        "start_date": "2024-06",
+        "end_date": "2024-12",
+        "highlights": [
+          "Maintained a product catalog editor and added a bulk price preview for seasonal campaigns.",
+          "Checked the preview against each store currency and added keyboard controls for long price lists."
+        ]
+      }
+    ],
+    "skills": [
+      "Docker",
+      "JS",
+      "Python",
+      "Unit Testing",
+      "Databases",
+      "React",
+      "Continuous Integration and Delivery",
+      "Postgres",
+      "Django",
+      "RESTful APIs",
+      "Git"
+    ],
+    "projects": [
+      {
+        "name": "Return Lens",
+        "description": "Groups returned items by supplier and defect code. Buyers can open the underlying order lines directly from a weekly summary. A return marked as damaged could refer to packaging or to the item itself. The buying team needed to distinguish those cases before contacting a supplier. I designed a review form with separate packaging and product fields. A background job rebuilds the supplier totals from approved claims every night. A review of 300 historical claims identified 42 packaging issues that had been counted as product defects."
+      },
+      {
+        "name": "Exchange Desk",
+        "description": "Built an exchange preview that compares replacement prices, tax and available sizes before a customer confirms a return. The preview stores a short-lived quote so the amount on the confirmation screen matches the amount approved by the customer."
+      },
+      {
+        "name": "Seller Inbox",
+        "description": "Designed a queue for claims waiting on photographs or invoices. Sellers can filter by missing item and see when the buyer last replied. A test with partial refunds showed that one case could require evidence from two orders, so I linked attachments to individual lines."
+      }
+    ],
+    "certifications": [
+      {
+        "name": "AWS Certified Cloud Practitioner",
+        "issuer": "Amazon Web Services",
+        "year": 2024
+      }
+    ]
+  },
+  "Liam_Foster": {
+    "name": "Liam Foster",
+    "email": null,
+    "phone": "+1 303 555 0174",
+    "education": [
+      {
+        "degree": "BSc",
+        "field": "Software Engineering",
+        "institution": "Summit Plains University",
+        "year": 2025
+      }
+    ],
+    "experience": [
+      {
+        "company": "Tern Arcade",
+        "title": "Software Engineer",
+        "start_date": "2025-08",
+        "end_date": "2026-07",
+        "highlights": [
+          "Implemented a controller remapping screen that stores separate profiles for each player.",
+          "Added NUnit checks for conflicting key bindings and tested the menu with three gamepad models.",
+          "Implemented a C# service that restores a saved controller profile when a player signs in on another device.",
+          "Ran a weekly control check with the accessibility group. I recorded which button combinations players could reach without changing their grip."
+        ]
+      }
+    ],
+    "skills": [
+      "Docker",
+      "REST APIs",
+      "Databases",
+      "NUnit",
+      "CI/CD",
+      "C#",
+      "Unity",
+      "Git"
+    ],
+    "projects": [
+      {
+        "name": "Frame Trail",
+        "description": "Records frame times during a Unity play session and marks the scene transition responsible for each spike."
+      },
+      {
+        "name": "Input Recorder",
+        "description": "Built a controller test scene that records a sequence of button presses and plays it back after a settings change. The comparison reveals unintended changes in the controls."
+      }
+    ],
+    "certifications": []
+  },
+  "Amara_Okafor": {
+    "name": "Amara Okafor",
+    "email": null,
+    "phone": "+1 404 555 0103",
+    "education": [
+      {
+        "degree": "BSc",
+        "field": "Computer Engineering",
+        "institution": "Crestgate University",
+        "year": 2023
+      }
+    ],
+    "experience": [
+      {
+        "company": "Driftwood Metrics",
+        "title": "Backend Engineer",
+        "start_date": "2024-09",
+        "end_date": "2026-11",
+        "highlights": [
+          "Replaced a polling loop with a gRPC stream to deliver account usage updates to billing workers.",
+          "Introduced a Redis lock for invoice generation and eliminated duplicate invoices in a 90-day audit.",
+          "Added a queue depth dashboard and wrote the recovery guide used during the monthly billing run."
+        ]
+      },
+      {
+        "company": "Northwind Bench",
+        "title": "Application Developer",
+        "start_date": "2023-12",
+        "end_date": "2024-08",
+        "highlights": [
+          "Built a daily importer for customer plans and checked renewal dates against the billing calendar."
+        ]
+      }
+    ],
+    "skills": [
+      "Java",
+      "REST APIs",
+      "Databases",
+      "Unit Testing",
+      "Docker",
+      "Redis",
+      "Kubernetes",
+      "CI/CD",
+      "gRPC",
+      "PostgreSQL",
+      "Go"
+    ],
+    "projects": [
+      {
+        "name": "Meter Bench",
+        "description": "Generates a month of synthetic usage events in under a minute. Operators can vary the share of late events to test invoice corrections."
+      },
+      {
+        "name": "Freight Meter",
+        "description": "Calculated monthly charges for a carrier from dispatch records. Reconciled rejected parcel weights against a corrected manifest before issuing the invoice."
+      }
+    ],
+    "certifications": [
+      {
+        "name": "Certified Kubernetes Application Developer",
+        "issuer": "CNCF",
+        "year": 2025
+      }
+    ]
+  },
+  "Theo_Grant": {
+    "name": "Theo Grant",
+    "email": "theo.grant@example.com",
+    "phone": "919-555-0132",
+    "education": [
+      {
+        "degree": "BSc",
+        "field": "Information Systems",
+        "institution": "Carolina Ridge College",
+        "year": 2025
+      }
+    ],
+    "experience": [
+      {
+        "company": "Fable Street Stores",
+        "title": "Full Stack Engineer",
+        "start_date": "2025-03",
+        "end_date": "2026-09",
+        "highlights": [
+          "Built a stock lookup page that highlights inventory discrepancies across 14 outlets.",
+          "Added barcode validation to the Express endpoint and returned a useful message for damaged labels.",
+          "Observed two evening stock counts and simplified the correction form to a single screen.",
+          "Added a receiving log that showed the scanned quantity beside the order quantity for each delivery. Store managers used the log to check short shipments.",
+          "Replayed a week of correction records with the evening team. We found that two stores counted opened cartons as full cases and updated the form to show units per carton."
+        ]
+      },
+      {
+        "company": "Spruce Row Market",
+        "title": "Software Engineering Intern",
+        "highlights": [
+          "Connected a handheld scanner to a mock receiving desk and checked labels against purchase orders.",
+          "Compared expected quantities with overnight counts and reported discrepancies by supplier.",
+          "I covered evening receiving shifts alongside my final-year coursework."
+        ],
+        "start_date": "2024-10",
+        "end_date": "2025-02"
+      }
+    ],
+    "skills": [
+      "REST APIs",
+      "CI/CD",
+      "Unit Testing",
+      "Vue.js",
+      "MongoDB",
+      "Python",
+      "JavaScript",
+      "Express",
+      "Databases"
+    ],
+    "projects": [
+      {
+        "name": "Shelf Scout",
+        "description": "Lets store staff scan products into a temporary count sheet. Records sync to MongoDB when the device comes back online. I recorded a sample count with a disconnected scanner, restarted the device and replayed the pending changes. A saved sequence number prevented a partial upload from counting the first shelf twice."
+      },
+      {
+        "name": "Receiving Board",
+        "description": "Built an Express service to reconcile incoming parcels with store purchase orders. Failed scans go into a separate queue for manual review. I tested the service on a training feed before introducing it at two stores. A shift lead can export unresolved items and hand them to the next team."
+      }
+    ],
+    "certifications": []
+  },
+  "Hannah_Park": {
+    "name": "Hannah Park",
+    "email": "hannah.park@example.com",
+    "phone": "(617) 555-0161",
+    "education": [
+      {
+        "degree": "BA",
+        "field": "Computer Science",
+        "institution": "Bayford University",
+        "year": 2024
+      }
+    ],
+    "experience": [
+      {
+        "company": "Kiteway Travel",
+        "title": "Software Engineer",
+        "start_date": "2025-08",
+        "end_date": "2026-08",
+        "highlights": [
+          "Built Python REST APIs that expose flight disruption data stored in PostgreSQL to airport support teams.",
+          "Moved fare refreshes into Airflow and reduced stale quotes by 32 percent over eight weeks.",
+          "Ran pytest contract tests in Docker against recorded responses from three fare providers."
+        ]
+      },
+      {
+        "company": "Trailmark Trips",
+        "title": "Junior Developer",
+        "start_date": "2024-09",
+        "end_date": "2025-07",
+        "highlights": [
+          "Created a fare comparison job and added alerts for missing airport codes in partner feeds.",
+          "Replayed delayed flight changes against cached fares and flagged missing arrival times."
+        ]
+      }
+    ],
+    "skills": [
+      "pytest",
+      "Unit Testing",
+      "Postgres",
+      "Java",
+      "JS",
+      "RESTful APIs",
+      "Docker",
+      "Databases",
+      "OOP",
+      "Python",
+      "Airflow"
+    ],
+    "projects": [
+      {
+        "name": "Fare Clock",
+        "description": "Collects public fare snapshots and displays the age of each price. A small test suite checks airport pairs across time zones. Travel agents often saw a cached fare without knowing when the airline last confirmed it. I wanted to expose stale prices before an agent began a booking. I stored both the provider timestamp and the retrieval timestamp. A warning appears if their difference exceeds the route-specific threshold. Replaying a week of quotes revealed that one provider sent local times without an offset. I added an airport time zone lookup for that feed."
+      },
+      {
+        "name": "Connection Check",
+        "description": "Created a Python tool that checks whether a proposed transfer leaves enough time to change terminals. I tested 85 itineraries with overnight connections and daylight saving changes. The report lists the shortfall in minutes for every failed transfer."
+      },
+      {
+        "name": "Disruption Desk",
+        "description": "Built a small dashboard for agents handling passengers on delayed connections. I grouped flights by onward destination and displayed the last provider response. During a simulated feed outage, the dashboard retained the last known departure time and showed its age."
+      }
+    ],
+    "certifications": [
+      {
+        "name": "Professional Scrum Master I",
+        "issuer": "Scrum.org",
+        "year": 2026
+      },
+      {
+        "name": "AWS Certified Developer - Associate",
+        "issuer": "Amazon Web Services",
+        "year": 2024
+      }
+    ]
+  },
+  "Olivia_Bennett": {
+    "name": "Olivia Bennett",
+    "email": null,
+    "phone": "612-555-0119",
+    "education": [
+      {
+        "degree": "MSc",
+        "field": "Computer Engineering",
+        "institution": "North Lakes University",
+        "year": 2023
+      },
+      {
+        "degree": "BSc",
+        "field": "Information Systems",
+        "institution": "Cedarmill College",
+        "year": 2021
+      }
+    ],
+    "experience": [
+      {
+        "company": "Fernbridge Care",
+        "title": "Full Stack Engineer",
+        "start_date": "2024-07",
+        "end_date": "2026-10",
+        "highlights": [
+          "Led the rebuild of a referral dashboard used by 65 care coordinators across three clinics.",
+          "Added a referral status history and reduced follow-up calls to the scheduling desk by 21 percent.",
+          "Built REST endpoints in C# with SQL Server for referral history and tested delayed updates from partner clinics."
+        ]
+      },
+      {
+        "company": "Hearthview Medical",
+        "title": "Software Developer",
+        "start_date": "2023-11",
+        "end_date": "2024-06",
+        "highlights": [
+          "Connected a calendar service to the patient portal and added a queue for rescheduled visits."
+        ]
+      }
+    ],
+    "skills": [
+      "Java",
+      "Databases",
+      "C#",
+      "TypeScript",
+      "Git",
+      "RESTful APIs",
+      "Continuous Integration and Delivery",
+      "OOP",
+      "Azure",
+      "SQL Server",
+      "Unit Testing",
+      "Docker",
+      "Angular"
+    ],
+    "projects": [
+      {
+        "name": "Shift Mosaic",
+        "description": "Matches open shifts to staff availability and highlights overlapping bookings. Exports a calendar file for each team."
+      }
+    ],
+    "certifications": []
+  },
+  "Kai_Nguyen": {
+    "name": "Kai Nguyen",
+    "email": "kai.nguyen@example.com",
+    "phone": "(713) 555-0148",
+    "education": [
+      {
+        "degree": "BSc",
+        "field": "Information Systems",
+        "institution": "Gulfwood College",
+        "year": 2024
+      }
+    ],
+    "experience": [
+      {
+        "company": "Pinebox Dispatch",
+        "title": "Software Engineer",
+        "start_date": "2024-11",
+        "end_date": "2026-05",
+        "highlights": [
+          "Wrote a Python importer for depot manifests from three carriers with different date formats.",
+          "Separated invalid rows into a review file so a single damaged record no longer blocked a full import.",
+          "Built Python REST APIs for manifest exceptions, saved corrections in PostgreSQL and ran pytest regression checks in Docker.",
+          "Built a review page that shows the original date and the parsed value side by side. Depot staff could correct the date without uploading the whole file again.",
+          "Added a per-carrier reconciliation report with accepted, rejected and corrected row counts. I used it to check the first ten deliveries after a file format change."
+        ]
+      },
+      {
+        "company": "Hillcrest Sorting",
+        "title": "Software Engineering Intern",
+        "highlights": [
+          "Built a CSV checker for inbound freight labels and flagged duplicate tracking codes before unloading.",
+          "Compared the totals for 26 trial shipments with hand counts from the receiving crew.",
+          "I worked morning shifts at the depot while finishing my degree."
+        ],
+        "start_date": null,
+        "end_date": null,
+        "duration_months": 5
+      }
+    ],
+    "skills": [
+      "Java",
+      "SQLite",
+      "Pandas",
+      "REST APIs",
+      "PostgreSQL",
+      "pytest",
+      "Docker",
+      "Unit Testing",
+      "JavaScript",
+      "Python"
+    ],
+    "projects": [
+      {
+        "name": "Parcel Atlas",
+        "description": "Plots missed deliveries by postal zone using synthetic route logs. A daily report ranks the five busiest zones. I excluded routes with fewer than ten stops so a single delay could not dominate the map. A dispatcher can select a day to see how many attempts fell outside the promised window."
+      },
+      {
+        "name": "Manifest Maker",
+        "description": "Created a generator for sample shipping manifests with duplicate rows, missing addresses and mismatched totals. The tool writes an answer file so a new importer can be checked against a known result. I replayed 800 manifests in a test environment. The first run showed that a timezone conversion changed the arrival date for 17 records. I added a regression check and preserved the original local date alongside the converted value."
+      }
+    ],
+    "certifications": [
+      {
+        "name": "Python Essentials 1",
+        "issuer": "Cisco",
+        "year": 2025
+      }
+    ]
+  },
+  "Elena_Rossi": {
+    "name": "Elena Rossi",
+    "email": "elena.rossi@example.com",
+    "phone": "+1 212 555 0177",
+    "education": [
+      {
+        "degree": "MSc",
+        "field": "Computer Science",
+        "institution": "Hudson Vale University",
+        "year": 2023
+      },
+      {
+        "degree": "BSc",
+        "field": "Computer Science",
+        "institution": "Fieldstone College",
+        "year": 2021
+      }
+    ],
+    "experience": [
+      {
+        "company": "Sablepay Systems",
+        "title": "Backend Engineer",
+        "start_date": "2024-06",
+        "end_date": "2026-07",
+        "highlights": [
+          "Designed Python REST APIs for account transfers with FastAPI and PostgreSQL.",
+          "Moved transfer checks into a single transaction and cut lock timeouts by 41 percent during payroll runs.",
+          "Ran automated transfer tests in Docker through CI/CD for each new bank integration."
+        ]
+      },
+      {
+        "company": "Quillstone Money",
+        "title": "Application Developer",
+        "start_date": "2023-08",
+        "end_date": "2024-05",
+        "highlights": [
+          "Added currency validation to a payout service and documented how to retry interrupted transfers.",
+          "Tested rejected callbacks, reversed transfers and bank holidays using simulated accounts."
+        ]
+      }
+    ],
+    "skills": [
+      "PostgreSQL",
+      "FastAPI",
+      "JavaScript",
+      "Git",
+      "Python",
+      "Java",
+      "Docker",
+      "REST APIs",
+      "CI/CD",
+      "Databases",
+      "OOP"
+    ],
+    "projects": [
+      {
+        "name": "Balance Guard",
+        "description": "Compares opening and closing balances against a stream of account entries. Flags the first transaction that breaks the balance. An account can appear balanced at the end of the day even when operations post two corrections in the wrong order. I wanted reviewers to see the first inconsistent balance. I assigned a sequence number to every entry and calculated a running total in PostgreSQL. The review screen links each difference to its source entry. A replay of 50000 synthetic entries found three reversals applied before their original charges. I added all three sequences to the test suite."
+      },
+      {
+        "name": "Transfer Sandbox",
+        "description": "Built a local FastAPI simulator for bank callbacks. Testers can delay a response, repeat it or return a temporary rejection. I included a trace viewer that shows each callback beside the resulting transfer state. The viewer strips account details before export."
+      },
+      {
+        "name": "Payout Journal",
+        "description": "Built a transaction viewer that links a transfer request to the bank response and its final settlement. I replayed rejected payments on a local database to check that an analyst could trace a failed transfer without opening the raw callback logs."
+      }
+    ],
+    "certifications": [
+      {
+        "name": "GitHub Actions",
+        "issuer": "GitHub",
+        "year": 2026
+      },
+      {
+        "name": "AWS Certified Solutions Architect - Associate",
+        "issuer": "Amazon Web Services",
+        "year": 2025
+      }
+    ]
+  },
+  "Owen_Miller": {
+    "name": "Owen Miller",
+    "email": "owen.miller@example.com",
+    "phone": "+1 602 555 0164",
+    "education": [
+      {
+        "degree": "MSc",
+        "field": "Information Systems",
+        "institution": "Sonoran Valley College",
+        "year": 2025
+      },
+      {
+        "degree": "BSc",
+        "field": "Computer Science",
+        "institution": "Bayhaven College",
+        "year": 2023
+      },
+      {
+        "degree": "Associate Degree",
+        "field": "Computer Programming",
+        "institution": "Sagebrush College",
+        "year": 2021
+      }
+    ],
+    "experience": [
+      {
+        "company": "Blue Finch Routes",
+        "title": "Backend Engineer",
+        "start_date": "2025-02",
+        "end_date": "2026-08",
+        "highlights": [
+          "Implemented seat hold expiration in an Express booking service with a PostgreSQL transaction.",
+          "Added Jest tests for simultaneous booking requests and late payment confirmations.",
+          "Wrote a support guide for releasing expired holds without changing paid reservations."
+        ]
+      },
+      {
+        "company": "Citybay Transit",
+        "title": "Software Engineering Intern",
+        "highlights": [
+          "Parsed seat assignments from rail manifests and flagged passengers assigned to the same seat.",
+          "Kept a sample of malformed files so the ticket desk could reproduce booking errors.",
+          "I completed the placement alongside my graduate research in scheduling."
+        ],
+        "start_date": null,
+        "end_date": null,
+        "duration_months": 5
+      }
+    ],
+    "skills": [
+      "Express",
+      "Continuous Integration and Delivery",
+      "JS",
+      "Unit Testing",
+      "RESTful APIs",
+      "Docker",
+      "Node.js",
+      "OOP",
+      "Jest",
+      "Databases",
+      "Postgres"
+    ],
+    "projects": [
+      {
+        "name": "Gate Notes",
+        "description": "Combines boarding updates from mock airline feeds. Each change includes the time received and the previous gate. I replayed gate changes from two terminals and deliberately delayed one feed. The interface keeps an older event in the history while displaying the newest gate. A desk agent can inspect the original message before contacting a passenger."
+      },
+      {
+        "name": "Baggage Link",
+        "description": "Connected a ground handler to a baggage courier. I paired each bag tag with a destination and stored the collection status in PostgreSQL. A passenger can see when the courier last accepted a scan. I tested the handover with two mock flights that shared a baggage carousel."
+      },
+      {
+        "name": "Fare Hold Timer",
+        "description": "Built a booking countdown that restores the remaining seat hold after a browser refresh. The server supplies the expiry time. A simulated client clock change verified that a passenger could not extend a reservation by changing the local time."
+      }
+    ],
+    "certifications": []
+  },
+  "Grace_Kim": {
+    "name": "Grace Kim",
+    "email": "grace.kim@example.com",
+    "phone": "510-555-0193",
+    "education": [
+      {
+        "degree": "BSc",
+        "field": "Computer Science",
+        "institution": "Oak Bay University",
+        "year": 2024
+      }
+    ],
+    "experience": [
+      {
+        "company": "Beaconform Cloud",
+        "title": "Full Stack Engineer",
+        "start_date": "2024-07",
+        "end_date": "2026-06",
+        "highlights": [
+          "Built Python REST APIs in Flask for a React workflow editor used by 230 customer teams.",
+          "Added PostgreSQL indexes for saved views and brought median load time down from 1.8 seconds to 420 milliseconds.",
+          "Packaged a pytest suite in Docker to test form access across tenant boundaries."
+        ]
+      }
+    ],
+    "skills": [
+      "Git",
+      "JavaScript",
+      "PostgreSQL",
+      "Docker",
+      "Flask",
+      "REST APIs",
+      "Python",
+      "pytest",
+      "OOP",
+      "Databases",
+      "React"
+    ],
+    "projects": [],
+    "certifications": [
+      {
+        "name": "Professional Scrum Master I",
+        "issuer": "Scrum.org",
+        "year": 2024
+      }
+    ]
+  },
+  "Julian_Price": {
+    "name": "Julian Price",
+    "email": "julian.price@example.com",
+    "phone": "(919) 555-0122",
+    "education": [
+      {
+        "degree": "MSc",
+        "field": "Software Engineering",
+        "institution": "Eastfield Institute of Technology",
+        "year": 2025
+      },
+      {
+        "degree": "BSc",
+        "field": "Software Engineering",
+        "institution": "Cedarmill College",
+        "year": 2023
+      }
+    ],
+    "experience": [
+      {
+        "company": "Holloway Goods",
+        "title": "Software Engineer",
+        "start_date": "2025-11",
+        "end_date": "2026-10",
+        "highlights": [
+          "Implemented spelling suggestions for product search using a curated list of common typing errors.",
+          "Compared results against 600 anonymized queries and fixed incorrect suggestions for brand names.",
+          "Built a review sheet that let the merchandising team approve spelling changes before deployment."
+        ]
+      }
+    ],
+    "skills": [
+      "Unit Testing",
+      "JUnit",
+      "REST APIs",
+      "Docker",
+      "Java",
+      "Elasticsearch",
+      "OOP",
+      "CI/CD",
+      "JavaScript",
+      "Python",
+      "PostgreSQL"
+    ],
+    "projects": [],
+    "certifications": []
+  },
+  "Zoe_Carter": {
+    "name": "Zoe Carter",
+    "email": "zoe.carter@example.com",
+    "phone": null,
+    "education": [
+      {
+        "degree": "BA",
+        "field": "Computer Science",
+        "institution": "Motor Valley University",
+        "year": 2023
+      }
+    ],
+    "experience": [
+      {
+        "company": "Birchlane Supply",
+        "title": "Backend Engineer",
+        "start_date": "2023-06",
+        "end_date": "2026-05",
+        "highlights": [
+          "Designed a Java stock reservation service with REST APIs for checkout and warehouse clients.",
+          "Used RabbitMQ to release abandoned reservations and reduced oversold orders by 27 percent.",
+          "Added contract tests for the carrier pickup feed and matched shipment quantities to outbound reservations."
+        ]
+      }
+    ],
+    "skills": [
+      "Git",
+      "Continuous Integration and Delivery",
+      "Java",
+      "Docker",
+      "Spring Boot",
+      "Unit Testing",
+      "RESTful APIs",
+      "RabbitMQ",
+      "Postgres"
+    ],
+    "projects": [
+      {
+        "name": "Stock Echo",
+        "description": "Reconstructs product availability from timestamped inventory events. A command line option shows the stock level before a disputed sale."
+      }
+    ],
+    "certifications": []
+  },
+  "Ruby_Patel": {
+    "name": "Ruby Patel",
+    "email": "ruby.patel@example.com",
+    "phone": "(214) 555-0109",
+    "education": [
+      {
+        "degree": "MSc",
+        "field": "Computer Science",
+        "institution": "Trinity Park University",
+        "year": 2024
+      },
+      {
+        "degree": "BSc",
+        "field": "Software Engineering",
+        "institution": "North Harbor College",
+        "year": 2022
+      }
+    ],
+    "experience": [
+      {
+        "company": "Redfern Haulage",
+        "title": "Software Engineer",
+        "start_date": "2026-01",
+        "end_date": "2026-11",
+        "highlights": [
+          "Built REST APIs in C# to report vehicle positions from 850 delivery vans.",
+          "Reduced mobile data usage by 36 percent by filtering stationary location updates before upload.",
+          "Built Python REST APIs for fleet history in PostgreSQL and ran automated integration tests in Docker through CI/CD.",
+          "Worked with dispatchers to define when a stopped vehicle should trigger an exception. We excluded scheduled breaks and depot visits from the alert.",
+          "Compared raw location reports with vehicle logs during two morning routes to confirm that filtering stationary points preserved actual departures."
+        ]
+      },
+      {
+        "company": "Quayside Fleet",
+        "title": "Junior Developer",
+        "start_date": "2025-05",
+        "end_date": "2025-12",
+        "highlights": [
+          "Built a route history screen and a SQL Server report for missing position updates.",
+          "Flagged trips with missing departure coordinates and traced outages to a fleet of older devices."
+        ]
+      },
+      {
+        "company": "Cypress Fleet",
+        "title": "Developer Trainee",
+        "highlights": [
+          "Mapped device serial numbers to vans and corrected duplicate fleet identifiers."
+        ],
+        "start_date": "2024-12",
+        "end_date": "2025-04"
+      }
+    ],
+    "skills": [
+      "C#",
+      "Continuous Integration and Delivery",
+      "Docker",
+      "Unit Testing",
+      "Postgres",
+      "Java",
+      "OOP",
+      "Azure",
+      "RESTful APIs",
+      "SQL Server",
+      "Python"
+    ],
+    "projects": [
+      {
+        "name": "Route Stitch",
+        "description": "Combines partial GPS tracks into a continuous trip record. Marks gaps longer than five minutes for dispatcher review. I wrote a playback utility for 15 sample trips. It marks a reporting gap separately from a vehicle that has actually stopped moving. A route operator used the replay to confirm a device fault without calling the driver."
+      },
+      {
+        "name": "Depot Signal",
+        "description": "Connected a carrier feed to a depot dashboard. Each event has a vehicle identifier and timestamp. A sequence check rejects stale location updates and records the rejected payload for review. In a simulation of 500 trips, 29 older readings arrived after a newer location. I used the rejected payloads as fixtures for the next test run."
+      }
+    ],
+    "certifications": [
+      {
+        "name": "Azure Developer Associate",
+        "issuer": "Microsoft",
+        "year": 2026
+      },
+      {
+        "name": "Azure Fundamentals",
+        "issuer": "Microsoft",
+        "year": 2024
+      }
+    ]
+  },
+  "Finn_Taylor": {
+    "name": "Finn Taylor",
+    "email": "finn.taylor@example.com",
+    "phone": "+1 206 555 0138",
+    "education": [
+      {
+        "degree": "BSc",
+        "field": "Software Engineering",
+        "institution": "Alder Sound University",
+        "year": 2025
+      }
+    ],
+    "experience": [
+      {
+        "company": "Cliffnote Apps",
+        "title": "Backend Engineer",
+        "start_date": "2025-05",
+        "end_date": "2026-09",
+        "highlights": [
+          "Added pagination to Python REST APIs for a customer feedback inbox built with FastAPI.",
+          "Packaged a local SQLite demo in Docker so support staff could reproduce import issues offline.",
+          "Wrote pytest checks for partner retries and ran them in Docker on every merge through CI/CD."
+        ]
+      },
+      {
+        "company": "Crossroad Apps",
+        "title": "Software Engineering Intern",
+        "highlights": [
+          "Connected a warehouse alert feed to a support queue and grouped failed imports by warehouse code.",
+          "Learned to reproduce customer reports using synthetic parcel references in a local environment.",
+          "This work formed the practical component of my final semester."
+        ],
+        "start_date": "2024-10",
+        "end_date": "2025-04"
+      }
+    ],
+    "skills": [
+      "OOP",
+      "Python",
+      "Databases",
+      "REST APIs",
+      "Docker",
+      "SQLite",
+      "PostgreSQL",
+      "FastAPI"
+    ],
+    "projects": [
+      {
+        "name": "Ticket Tally",
+        "description": "Counts support requests by category and response window. Generates a separate file for requests with missing timestamps. I compared daily ticket volumes before and after a carrier rollout. A missing timestamp on a customer reply had made several tickets look overdue, so I separated those replies from response-time calculations."
+      },
+      {
+        "name": "Inbox Replay",
+        "description": "Built a local simulator that posts sample messages to a development inbox at a chosen rate. It records the delivery time for each item and lets a tester replay just the messages that timed out. I added Python REST APIs for a parcel carrier and stored incoming status events in PostgreSQL. A unique event key suppresses duplicate notifications. When a connection fails before acknowledgement, the sender retries with the original key. In a test with 300 repeated callbacks, the inbox created just one ticket per event."
+      },
+      {
+        "name": "Support Timeline",
+        "description": "Built a view of the original request, each retry and the first successful acknowledgement. I used a simulated carrier outage to check that a support engineer could distinguish a late response from a missing one."
+      }
+    ],
+    "certifications": [
+      {
+        "name": "AWS Certified Cloud Practitioner",
+        "issuer": "Amazon Web Services",
+        "year": 2026
+      }
+    ]
+  },
+  "Caleb_Young": {
+    "name": "Caleb Young",
+    "email": "caleb.young@example.com",
+    "phone": "(303) 555-0196",
+    "education": [
+      {
+        "degree": "MBA",
+        "field": "Business Analytics",
+        "institution": "Summit Plains University",
+        "year": 2025
+      },
+      {
+        "degree": "BSc",
+        "field": "Software Engineering",
+        "institution": "Pine Valley University",
+        "year": 2023
+      }
+    ],
+    "experience": [
+      {
+        "company": "Mintgrove Credit",
+        "title": "Software Engineer",
+        "start_date": "2025-07",
+        "end_date": "2026-06",
+        "highlights": [
+          "Built a Python batch job to compare loan repayment schedules against PostgreSQL records.",
+          "Added regression tests for leap years and payments due on bank holidays.",
+          "Worked with loan operations to document how a skipped payment affects the next statement."
+        ]
+      }
+    ],
+    "skills": [
+      "Pandas",
+      "Java",
+      "OOP",
+      "JavaScript",
+      "Databases",
+      "PostgreSQL",
+      "pytest",
+      "Python"
+    ],
+    "projects": [
+      {
+        "name": "Rate Sketch",
+        "description": "Graphs monthly repayment estimates under several interest rate scenarios. An export includes each assumption used in the calculation."
+      }
+    ],
+    "certifications": []
+  },
+  "Mateo_Cruz": {
+    "name": "Mateo Cruz",
+    "email": "mateo.cruz@example.com",
+    "phone": "404-555-0154",
+    "education": [
+      {
+        "degree": "BA",
+        "field": "Computer Science",
+        "institution": "Crestgate University",
+        "year": 2024
+      }
+    ],
+    "experience": [
+      {
+        "company": "Cobalt Couriers",
+        "title": "Full Stack Engineer",
+        "start_date": "2025-01",
+        "end_date": "2026-05",
+        "highlights": [
+          "Built Python REST APIs in Django for a React dashboard that tracks delayed parcels.",
+          "Added a PostgreSQL query to group open cases by depot and highlight parcels waiting over 48 hours.",
+          "Ran automated Django tests in Docker to verify that a late pickup scan could not reopen a delivered shipment.",
+          "Paired with shift supervisors to agree on what counted as a delay and displayed the latest carrier update beside the promised delivery time.",
+          "Added a handover view that grouped unresolved exceptions by destination and retained notes from the previous shift. I used anonymized parcel records to test the print layout."
+        ]
+      },
+      {
+        "company": "Union Box Depot",
+        "title": "Software Engineering Intern",
+        "highlights": [
+          "Created a shift report for shipments that arrived without an expected delivery date.",
+          "Matched handwritten exception codes to 18 standardized reasons and checked the mapping with floor staff.",
+          "I presented the handover analysis to the depot and my final-year supervisor."
+        ],
+        "start_date": "2024-06",
+        "end_date": "2024-12"
+      }
+    ],
+    "skills": [
+      "Git",
+      "Python",
+      "React",
+      "PostgreSQL",
+      "CI/CD",
+      "Unit Testing",
+      "OOP",
+      "Databases",
+      "Django",
+      "JavaScript",
+      "Docker",
+      "REST APIs"
+    ],
+    "projects": [
+      {
+        "name": "Van Board",
+        "description": "Displays loading slots for a small delivery fleet. Dispatchers can move a van to a free slot and retain its original booking time. I simulated a depot closure and moved 16 bookings to an adjacent loading bay. The system kept the old booking references so drivers could use their printed passes. I checked the changes with the dispatch team before applying them to live bookings."
+      },
+      {
+        "name": "Transfer Journal",
+        "description": "Connected a local courier feed to a parcel history view. A late transfer can fill a gap in the timeline without changing a completed delivery. I tested the display with 42 handovers across midnight and compared the result with a paper log from the night shift."
+      }
+    ],
+    "certifications": []
+  },
+  "Alice_Stone": {
+    "name": "Alice Stone",
+    "email": "alice.stone@example.com",
+    "phone": "(503) 555-0183",
+    "education": [
+      {
+        "degree": "MSc",
+        "field": "Computer Engineering",
+        "institution": "Rosefield Institute of Technology",
+        "year": 2024
+      },
+      {
+        "degree": "BSc",
+        "field": "Software Engineering",
+        "institution": "Fieldstone College",
+        "year": 2022
+      }
+    ],
+    "experience": [
+      {
+        "company": "Juniper Vault",
+        "title": "Software Engineer",
+        "start_date": "2024-08",
+        "end_date": "2026-07",
+        "highlights": [
+          "Built a Rust utility that inventories installed software across 400 managed Linux workstations.",
+          "Cut memory usage by 43 percent by parsing package records as a stream.",
+          "Set up GitHub Actions to test the inventory collector on three Linux distributions."
+        ]
+      }
+    ],
+    "skills": [
+      "Docker",
+      "Git",
+      "Linux",
+      "SQLite",
+      "Python",
+      "REST APIs",
+      "Rust",
+      "Java",
+      "Unit Testing",
+      "GitHub Actions"
+    ],
+    "projects": [],
+    "certifications": []
+  },
+  "Jasper_Reed": {
+    "name": "Jasper Reed",
+    "email": "jasper.reed@example.com",
+    "phone": "+1 614 555 0112",
+    "education": [
+      {
+        "degree": "BSc",
+        "field": "Information Systems",
+        "institution": "Franklin Grove College",
+        "year": 2024
+      }
+    ],
+    "experience": [
+      {
+        "company": "Bookpine Tutors",
+        "title": "Backend Engineer",
+        "start_date": "2024-12",
+        "end_date": "2026-11",
+        "highlights": [
+          "Implemented Java REST APIs for tutor availability and returned times in the learner's local time zone.",
+          "Added a unique booking constraint in MySQL to prevent double reservations.",
+          "Wrote booking examples for the front-end team and checked the results with tutors abroad."
+        ]
+      }
+    ],
+    "skills": [
+      "Unit Testing",
+      "Databases",
+      "Python",
+      "RESTful APIs",
+      "Spring Boot",
+      "MySQL",
+      "Continuous Integration and Delivery",
+      "Docker",
+      "Java"
+    ],
+    "projects": [
+      {
+        "name": "Tutor Match",
+        "description": "Pairs volunteers with study groups by subject and free hours. Produces a waiting list when no common time exists."
+      },
+      {
+        "name": "Office Hours",
+        "description": "Created a Java service for managing a virtual help queue. Students can leave and rejoin without losing their original request. I tested the queue with 50 simultaneous sign-ups and a simulated tutor disconnect."
+      }
+    ],
+    "certifications": []
+  },
+  "Vivian_Shah": {
+    "name": "Vivian Shah",
+    "email": "vivian.shah@example.com",
+    "phone": "408-555-0141",
+    "education": [
+      {
+        "degree": "BSc",
+        "field": "Computer Science",
+        "institution": "Valley Springs College",
+        "year": 2023
+      }
+    ],
+    "experience": [
+      {
+        "company": "Willowcart Retail",
+        "title": "Full Stack Engineer",
+        "start_date": "2023-10",
+        "end_date": "2026-09",
+        "highlights": [
+          "Delivered a React point-of-sale interface and Node.js REST APIs for 42 stores.",
+          "Moved receipt generation into a background worker and shortened checkout by nine seconds per sale.",
+          "Used Docker to replay store dispatch failures and checked returned parcel labels against the carrier feed."
+        ]
+      }
+    ],
+    "skills": [
+      "PostgreSQL",
+      "JavaScript",
+      "Unit Testing",
+      "Docker",
+      "Databases",
+      "TypeScript",
+      "OOP",
+      "Node.js",
+      "CI/CD",
+      "React"
+    ],
+    "projects": [
+      {
+        "name": "Till Mirror",
+        "description": "Replays anonymized sales against a test register. Side-by-side totals help cashiers check discounts and returns."
+      }
+    ],
+    "certifications": [
+      {
+        "name": "GitHub Foundations",
+        "issuer": "GitHub",
+        "year": 2025
+      }
+    ]
+  },
+  "Aisha_Khan": {
+    "name": "Aisha Khan",
+    "email": "aisha.khan@example.com",
+    "phone": "512 555 0199",
+    "education": [
+      {
+        "degree": "BA",
+        "field": "Computer Science",
+        "institution": "Hillcrest University",
+        "year": 2024
+      }
+    ],
+    "experience": [
+      {
+        "company": "Thimblecart",
+        "title": "Backend Engineer",
+        "start_date": "2025-03",
+        "end_date": "2026-06",
+        "highlights": [
+          "Developed Python REST APIs in Django for product availability across 19 warehouses.",
+          "Cached popular size and color combinations in Redis and cut PostgreSQL reads by 38 percent.",
+          "Ran pytest in Docker through CI/CD to catch stale stock data before each catalog release."
+        ]
+      },
+      {
+        "company": "Amber Thread Market",
+        "title": "Application Developer",
+        "start_date": "2024-07",
+        "end_date": "2025-02",
+        "highlights": [
+          "Built a reservation expiry worker and maintained tests for simultaneous purchases of the last item.",
+          "Wrote fixtures for a returned item that reappeared in stock while a payment was pending."
+        ]
+      }
+    ],
+    "skills": [
+      "Git",
+      "Docker",
+      "Unit Testing",
+      "OOP",
+      "REST APIs",
+      "pytest",
+      "Redis",
+      "PostgreSQL",
+      "Python",
+      "Django",
+      "CI/CD",
+      "JavaScript"
+    ],
+    "projects": [
+      {
+        "name": "Cart Window",
+        "description": "Models how long products stay in abandoned baskets. A replay tool tests reservation expiry against bursts of checkout traffic. At busy times a shopper may leave several items in a basket while another shopper waits for the last available size. I wanted to compare reservation windows without affecting live orders. I replayed 24000 synthetic checkout events using three expiry settings and recorded how often a basket lost its final item before payment. A 15-minute window gave the lowest combined count of stock conflicts and expired payments in the simulation."
+      },
+      {
+        "name": "Variant Audit",
+        "description": "Created a Django command that checks each product variant against its warehouse stock record and reports missing size codes. I added a read-only preview and grouped discrepancies by supplier so buyers could request corrections in a single message."
+      },
+      {
+        "name": "Warehouse Snapshot",
+        "description": "Created a daily stock comparison across warehouse feeds and the storefront. A delayed feed is marked with its last update time. A test with three missed imports showed that the dashboard could distinguish unavailable data from a confirmed stock count of zero."
+      }
+    ],
+    "certifications": [
+      {
+        "name": "AWS Certified Developer - Associate",
+        "issuer": "Amazon Web Services",
+        "year": 2026
+      }
+    ]
+  },
+  "Lucas_Martin": {
+    "name": "Lucas Martin",
+    "email": "lucas.martin@example.com",
+    "phone": null,
+    "education": [
+      {
+        "degree": "BSc",
+        "field": "Information Systems",
+        "institution": "North Lakes University",
+        "year": 2025
+      }
+    ],
+    "experience": [
+      {
+        "company": "Paperwing Office",
+        "title": "Full Stack Engineer",
+        "start_date": "2025-11",
+        "end_date": "2026-10",
+        "highlights": [
+          "Implemented a Svelte workspace switcher for customers who manage multiple accounts.",
+          "Added server checks that prevent drafts from following a user into a different workspace.",
+          "Worked with support to reproduce session changes across multiple open tabs."
+        ]
+      }
+    ],
+    "skills": [
+      "OOP",
+      "CI/CD",
+      "SQLite",
+      "Svelte",
+      "JavaScript",
+      "TypeScript",
+      "Node.js",
+      "Unit Testing",
+      "Databases",
+      "REST APIs",
+      "Java",
+      "Docker"
+    ],
+    "projects": [
+      {
+        "name": "Minute Mill",
+        "description": "Turns meeting notes into a searchable list of decisions. A simple export groups open actions by owner."
+      },
+      {
+        "name": "Draft Shelf",
+        "description": "Built a browser editor that saves a new version whenever a meeting note changes. A reader can compare any two versions and restore an earlier draft. I added tests for simultaneous edits in two tabs."
+      }
+    ],
+    "certifications": []
+  },
+  "Henry_Adams": {
+    "name": "Henry Adams",
+    "email": "henry.adams@example.com",
+    "phone": "+1 602 555 0186",
+    "education": [
+      {
+        "degree": "MSc",
+        "field": "Software Engineering",
+        "institution": "Sonoran Valley College",
+        "year": 2024
+      },
+      {
+        "degree": "BSc",
+        "field": "Computer Science",
+        "institution": "Fieldstone College",
+        "year": 2022
+      },
+      {
+        "degree": "Associate Degree",
+        "field": "Computer Programming",
+        "institution": "Dune Valley College",
+        "year": 2020
+      }
+    ],
+    "experience": [
+      {
+        "company": "Cedar Mint",
+        "title": "Backend Engineer",
+        "start_date": "2025-07",
+        "end_date": "2026-07",
+        "highlights": [
+          "Built REST APIs in Go for searching card transactions by merchant and settlement date.",
+          "Added cursor pagination and checked that new transactions never displaced older search results.",
+          "Created a Docker test database with sample merchants and boundary dates for support engineers."
+        ]
+      },
+      {
+        "company": "Suncrest Credit",
+        "title": "Junior Developer",
+        "highlights": [
+          "Checked imported branch deposits for missing receipt numbers and prepared test fixtures for rejected files.",
+          "Worked with support staff to reproduce a month-end discrepancy across two branches."
+        ],
+        "start_date": "2024-08",
+        "end_date": "2025-06"
+      }
+    ],
+    "skills": [
+      "Python",
+      "Java",
+      "Go",
+      "Git",
+      "REST APIs",
+      "JavaScript",
+      "PostgreSQL",
+      "Docker"
+    ],
+    "projects": [
+      {
+        "name": "Ledger Ferry",
+        "description": "Imports transaction exports from two file formats. A dry run lists invalid amounts and unknown currency codes. I added sample files with repeated headers and a partially written final line. A rejected file leaves the database untouched, so an operator can fix the original amounts and retry the import."
+      },
+      {
+        "name": "Dispatch Ledger",
+        "description": "Matched card replacement shipments to carrier receipts using a Go service and PostgreSQL. A daily report splits overdue deliveries from unregistered tracking codes. I built a replay around a batch of 64 replacement cards and found two cases where the pickup record was filed against the wrong branch."
+      },
+      {
+        "name": "Branch Close",
+        "description": "Created a month-end checker that compares branch deposit totals to settlement batches. The report groups differences by currency and posting date. I tested the reconciliation on a holiday weekend when deposits appeared in the following month."
+      }
+    ],
+    "certifications": []
+  },
+  "Sara_Ibrahim": {
+    "name": "Sara Ibrahim",
+    "email": "sara.ibrahim@example.com",
+    "phone": "510-555-0115",
+    "education": [
+      {
+        "degree": "BSc",
+        "field": "Computer Engineering",
+        "institution": "Oak Bay University",
+        "year": 2024
+      }
+    ],
+    "experience": [
+      {
+        "company": "Orchard Schoolware",
+        "title": "Full Stack Engineer",
+        "start_date": "2025-12",
+        "end_date": "2026-11",
+        "highlights": [
+          "Created a React assessment portal and Python REST APIs in FastAPI for 48 schools.",
+          "Reworked a PostgreSQL query for class reports and lowered the longest wait from 12 to 4 seconds.",
+          "Added automated grading tests to a Docker-based CI/CD workflow for every change to scoring rules.",
+          "Logged the grading rule version alongside each submission so support staff could reconstruct a result after a marking policy changed.",
+          "Worked with three teachers to review sample reports and added an explanation for scores rounded at the pass boundary."
+        ]
+      },
+      {
+        "company": "Chalkwood Press",
+        "title": "Software Developer",
+        "start_date": "2025-05",
+        "end_date": "2025-11",
+        "highlights": [
+          "Created an online exercise library and built a review screen for curriculum editors.",
+          "Worked with teachers to keep draft feedback private until the marking period closed."
+        ]
+      },
+      {
+        "company": "Ridgeview Tutors",
+        "title": "Developer Trainee",
+        "highlights": [
+          "Designed a reusable question editor with a preview for learners."
+        ],
+        "start_date": "2024-12",
+        "end_date": "2025-04"
+      }
+    ],
+    "skills": [
+      "FastAPI",
+      "Git",
+      "RESTful APIs",
+      "Docker",
+      "Databases",
+      "Python",
+      "Unit Testing",
+      "Postgres",
+      "React"
+    ],
+    "projects": [
+      {
+        "name": "Rubric Room",
+        "description": "Lets teachers score the same anonymized essay independently. A comparison screen identifies criteria with the widest disagreement. I used anonymized samples from two classes to check what happened when a teacher revised a score after review. The original score stayed visible in the history. A second reviewer could then see which criterion had changed and why."
+      },
+      {
+        "name": "Gradebook Bridge",
+        "description": "Built an importer for grade reports from four school systems. I mapped local class codes to shared course identifiers and routed unmatched records to the registrar. A test with 600 rows uncovered two schools using the same code for different subjects. I added a school identifier to the lookup key."
+      }
+    ],
+    "certifications": [
+      {
+        "name": "AWS Certified Cloud Practitioner",
+        "issuer": "Amazon Web Services",
+        "year": 2026
+      },
+      {
+        "name": "GitHub Actions",
+        "issuer": "GitHub",
+        "year": 2025
+      }
+    ]
+  },
+  "Miles_Kelly": {
+    "name": "Miles Kelly",
+    "email": "miles.kelly@example.com",
+    "phone": "(313) 555-0144",
+    "education": [
+      {
+        "degree": "BSc",
+        "field": "Information Systems",
+        "institution": "Motor Valley University",
+        "year": 2025
+      }
+    ],
+    "experience": [
+      {
+        "company": "Poppy Lane Goods",
+        "title": "Software Engineer",
+        "start_date": "2025-10",
+        "end_date": "2026-09",
+        "highlights": [
+          "Implemented an Android stock counter that records barcode scans in a local Room database.",
+          "Added an undo action after observing store staff correct accidental duplicate scans.",
+          "Tested the counter in a stockroom with weak connectivity and documented the offline workflow.",
+          "Added a batch summary showing the number of new scans and corrections before a shift supervisor signed off."
+        ]
+      }
+    ],
+    "skills": [
+      "JavaScript",
+      "Unit Testing",
+      "Room",
+      "Kotlin",
+      "Android",
+      "OOP",
+      "Python",
+      "Docker",
+      "REST APIs"
+    ],
+    "projects": [
+      {
+        "name": "Aisle Map",
+        "description": "Links stock codes to shelf locations and suggests a walking order for small picking lists. Stores routes offline during inventory counts."
+      },
+      {
+        "name": "Restock Bell",
+        "description": "Created a Kotlin app that compares shelf counts with a minimum stock level. It groups low-stock items by aisle and generates a short replenishment list. The list survives a device restart during a shift."
+      }
+    ],
+    "certifications": []
+  },
+  "Ryan_Scott": {
+    "name": "Ryan Scott",
+    "email": "ryan.scott@example.com",
+    "phone": "813-555-0102",
+    "education": [
+      {
+        "degree": "MSc",
+        "field": "Software Engineering",
+        "institution": "Palmetto Bay University",
+        "year": 2024
+      },
+      {
+        "degree": "BSc",
+        "field": "Information Systems",
+        "institution": "Pine Valley University",
+        "year": 2022
+      }
+    ],
+    "experience": [
+      {
+        "company": "Graykite Tours",
+        "title": "Full Stack Engineer",
+        "start_date": "2024-07",
+        "end_date": "2026-06",
+        "highlights": [
+          "Implemented a C# booking API with SQL Server and checked capacity before accepting a tour amendment.",
+          "Added a cancellation preview that shows the refund amount before an agent confirms the change.",
+          "Tested capacity checks for group bookings that include both children and adults."
+        ]
+      }
+    ],
+    "skills": [
+      "Databases",
+      "SQL Server",
+      "Git",
+      "RESTful APIs",
+      "TypeScript",
+      "OOP",
+      "Continuous Integration and Delivery",
+      "C#",
+      "Python",
+      "Unit Testing",
+      "JS",
+      "Angular"
+    ],
+    "projects": [
+      {
+        "name": "Trip Wallet",
+        "description": "Keeps receipts and ticket references together for each itinerary. A currency selector displays totals using the saved exchange rate."
+      },
+      {
+        "name": "Seat Split",
+        "description": "Built a small Angular app for dividing a group across shuttle departures. A preview shows which parties would need to travel separately. I included sample bookings for families requesting adjacent seats."
+      }
+    ],
+    "certifications": []
+  },
+  "Chloe_Davis": {
+    "name": "Chloe Davis",
+    "email": "chloe.davis@example.com",
+    "phone": "(305) 555-0131",
+    "education": [
+      {
+        "degree": "BA",
+        "field": "Computer Science",
+        "institution": "Coral Strand College",
+        "year": 2024
+      }
+    ],
+    "experience": [
+      {
+        "company": "Riverglass Cloud",
+        "title": "Software Engineer",
+        "start_date": "2024-11",
+        "end_date": "2026-10",
+        "highlights": [
+          "Maintained Python REST APIs for scheduled exports and recorded each job state in PostgreSQL.",
+          "Added resumable uploads and improved successful exports from 93 to 99 percent for large accounts.",
+          "Moved pytest checks into GitHub Actions and built a Docker image for repeatable export tests."
+        ]
+      }
+    ],
+    "skills": [
+      "Docker",
+      "Git",
+      "REST APIs",
+      "Java",
+      "PostgreSQL",
+      "Python",
+      "CI/CD",
+      "pytest",
+      "GitHub Actions",
+      "Databases",
+      "OOP",
+      "Unit Testing"
+    ],
+    "projects": [
+      {
+        "name": "Batch Beacon",
+        "description": "Tracks long-running export jobs and compares elapsed time with the last ten runs. Sends a local notification when a run stalls."
+      },
+      {
+        "name": "Carrier Archive",
+        "description": "Imported parcel events from a carrier into a searchable history. A checksum prevented reprocessing the same file after a timeout. I tested the importer with anonymized examples of interrupted transfers."
+      }
+    ],
+    "certifications": [
+      {
+        "name": "GitHub Actions",
+        "issuer": "GitHub",
+        "year": 2026
+      }
+    ]
+  }
+}

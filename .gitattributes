@@ -1,0 +1,2 @@
+# Model checksums cover the exact bytes, including line endings.
+models/ocr/** -text

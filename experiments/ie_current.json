@@ -1,0 +1,977 @@
+{
+  "ie": {
+    "resumes": 30,
+    "exact_count": 12,
+    "exact_match": 0.4,
+    "fields": {
+      "name": {
+        "tp": 29,
+        "fp": 1,
+        "fn": 1,
+        "precision": 0.9666666666666667,
+        "recall": 0.9666666666666667,
+        "f1": 0.9666666666666667,
+        "exact_count": 29,
+        "exact_match": 0.9666666666666667
+      },
+      "email": {
+        "tp": 27,
+        "fp": 0,
+        "fn": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "exact_count": 30,
+        "exact_match": 1.0
+      },
+      "phone": {
+        "tp": 27,
+        "fp": 0,
+        "fn": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "exact_count": 30,
+        "exact_match": 1.0
+      },
+      "education": {
+        "tp": 41,
+        "fp": 3,
+        "fn": 2,
+        "precision": 0.9318181818181818,
+        "recall": 0.9534883720930233,
+        "f1": 0.9425287356321839,
+        "exact_count": 28,
+        "exact_match": 0.9333333333333333
+      },
+      "experience": {
+        "tp": 40,
+        "fp": 10,
+        "fn": 10,
+        "precision": 0.8,
+        "recall": 0.8,
+        "f1": 0.8,
+        "exact_count": 21,
+        "exact_match": 0.7
+      },
+      "skills": {
+        "tp": 305,
+        "fp": 14,
+        "fn": 9,
+        "precision": 0.9561128526645768,
+        "recall": 0.9713375796178344,
+        "f1": 0.9636650868878357,
+        "exact_count": 19,
+        "exact_match": 0.6333333333333333
+      },
+      "projects": {
+        "tp": 57,
+        "fp": 1,
+        "fn": 1,
+        "precision": 0.9827586206896551,
+        "recall": 0.9827586206896551,
+        "f1": 0.9827586206896551,
+        "exact_count": 29,
+        "exact_match": 0.9666666666666667
+      },
+      "certifications": {
+        "tp": 19,
+        "fp": 1,
+        "fn": 1,
+        "precision": 0.95,
+        "recall": 0.95,
+        "f1": 0.95,
+        "exact_count": 29,
+        "exact_match": 0.9666666666666667
+      }
+    },
+    "micro": {
+      "tp": 545,
+      "fp": 30,
+      "fn": 24,
+      "precision": 0.9478260869565217,
+      "recall": 0.9578207381370826,
+      "f1": 0.9527972027972028
+    },
+    "macro": {
+      "precision": 0.9484195402298851,
+      "recall": 0.9530314048833974,
+      "f1": 0.9507023887345427
+    },
+    "unlabeled_ids": [],
+    "errors": {
+      "Aisha_Khan": {
+        "experience": {
+          "gold_indices": [
+            0
+          ],
+          "prediction_indices": [
+            0
+          ]
+        }
+      },
+      "Alice_Stone": {
+        "skills": {
+          "gold_indices": [
+            5
+          ],
+          "prediction_indices": [
+            5
+          ]
+        }
+      },
+      "Evan_Brooks": {
+        "experience": {
+          "gold_indices": [
+            0
+          ],
+          "prediction_indices": [
+            0
+          ]
+        }
+      },
+      "Finn_Taylor": {
+        "experience": {
+          "gold_indices": [
+            0
+          ],
+          "prediction_indices": [
+            0
+          ]
+        },
+        "projects": {
+          "gold_indices": [
+            1
+          ],
+          "prediction_indices": [
+            1
+          ]
+        }
+      },
+      "Grace_Kim": {
+        "experience": {
+          "gold_indices": [
+            0
+          ],
+          "prediction_indices": [
+            0
+          ]
+        },
+        "skills": {
+          "gold_indices": [],
+          "prediction_indices": []
+        }
+      },
+      "Hannah_Park": {
+        "experience": {
+          "gold_indices": [
+            0,
+            1
+          ],
+          "prediction_indices": [
+            0,
+            1
+          ]
+        },
+        "certifications": {
+          "gold_indices": [
+            0
+          ],
+          "prediction_indices": [
+            0
+          ]
+        }
+      },
+      "Henry_Adams": {
+        "experience": {
+          "gold_indices": [
+            0
+          ],
+          "prediction_indices": [
+            0
+          ]
+        }
+      },
+      "Jasper_Reed": {
+        "experience": {
+          "gold_indices": [
+            0
+          ],
+          "prediction_indices": [
+            0
+          ]
+        }
+      },
+      "Kai_Nguyen": {
+        "experience": {
+          "gold_indices": [
+            0
+          ],
+          "prediction_indices": [
+            0
+          ]
+        },
+        "skills": {
+          "gold_indices": [],
+          "prediction_indices": []
+        }
+      },
+      "Lucas_Martin": {
+        "skills": {
+          "gold_indices": [
+            1
+          ],
+          "prediction_indices": [
+            1
+          ]
+        }
+      },
+      "Noah_Rivera": {
+        "experience": {
+          "gold_indices": [
+            0
+          ],
+          "prediction_indices": [
+            0
+          ]
+        }
+      },
+      "Olivia_Bennett": {
+        "skills": {
+          "gold_indices": [
+            6
+          ],
+          "prediction_indices": [
+            6,
+            7
+          ]
+        }
+      },
+      "Owen_Miller": {
+        "skills": {
+          "gold_indices": [
+            4
+          ],
+          "prediction_indices": [
+            4
+          ]
+        }
+      },
+      "Ruby_Patel": {
+        "skills": {
+          "gold_indices": [
+            1
+          ],
+          "prediction_indices": [
+            1,
+            2
+          ]
+        }
+      },
+      "Sofia_Reyes": {
+        "education": {
+          "gold_indices": [
+            0
+          ],
+          "prediction_indices": [
+            0
+          ]
+        },
+        "skills": {
+          "gold_indices": [
+            6
+          ],
+          "prediction_indices": [
+            6,
+            7
+          ]
+        }
+      },
+      "Theo_Grant": {
+        "skills": {
+          "gold_indices": [
+            1
+          ],
+          "prediction_indices": [
+            1
+          ]
+        }
+      },
+      "Vivian_Shah": {
+        "name": {
+          "gold_indices": [
+            0
+          ],
+          "prediction_indices": [
+            0
+          ]
+        },
+        "education": {
+          "gold_indices": [
+            0
+          ],
+          "prediction_indices": [
+            0,
+            1
+          ]
+        },
+        "skills": {
+          "gold_indices": [
+            2
+          ],
+          "prediction_indices": [
+            2,
+            5
+          ]
+        }
+      },
+      "Zoe_Carter": {
+        "skills": {
+          "gold_indices": [
+            1
+          ],
+          "prediction_indices": [
+            1,
+            2
+          ]
+        }
+      }
+    },
+    "by_format": {
+      "jpg": {
+        "resumes": 5,
+        "exact_count": 0,
+        "exact_match": 0.0,
+        "fields": {
+          "name": {
+            "tp": 5,
+            "fp": 0,
+            "fn": 0,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "exact_count": 5,
+            "exact_match": 1.0
+          },
+          "email": {
+            "tp": 5,
+            "fp": 0,
+            "fn": 0,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "exact_count": 5,
+            "exact_match": 1.0
+          },
+          "phone": {
+            "tp": 4,
+            "fp": 0,
+            "fn": 0,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "exact_count": 5,
+            "exact_match": 1.0
+          },
+          "education": {
+            "tp": 8,
+            "fp": 0,
+            "fn": 0,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "exact_count": 5,
+            "exact_match": 1.0
+          },
+          "experience": {
+            "tp": 7,
+            "fp": 3,
+            "fn": 3,
+            "precision": 0.7,
+            "recall": 0.7,
+            "f1": 0.7,
+            "exact_count": 2,
+            "exact_match": 0.4
+          },
+          "skills": {
+            "tp": 47,
+            "fp": 3,
+            "fn": 2,
+            "precision": 0.94,
+            "recall": 0.9591836734693877,
+            "f1": 0.9494949494949495,
+            "exact_count": 2,
+            "exact_match": 0.4
+          },
+          "projects": {
+            "tp": 11,
+            "fp": 1,
+            "fn": 1,
+            "precision": 0.9166666666666666,
+            "recall": 0.9166666666666666,
+            "f1": 0.9166666666666666,
+            "exact_count": 4,
+            "exact_match": 0.8
+          },
+          "certifications": {
+            "tp": 4,
+            "fp": 0,
+            "fn": 0,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "exact_count": 5,
+            "exact_match": 1.0
+          }
+        },
+        "micro": {
+          "tp": 91,
+          "fp": 7,
+          "fn": 6,
+          "precision": 0.9285714285714286,
+          "recall": 0.9381443298969072,
+          "f1": 0.9333333333333333
+        },
+        "macro": {
+          "precision": 0.9445833333333333,
+          "recall": 0.9469812925170068,
+          "f1": 0.945770202020202
+        }
+      },
+      "ocr_pdf": {
+        "resumes": 10,
+        "exact_count": 3,
+        "exact_match": 0.3,
+        "fields": {
+          "name": {
+            "tp": 10,
+            "fp": 0,
+            "fn": 0,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "exact_count": 10,
+            "exact_match": 1.0
+          },
+          "email": {
+            "tp": 9,
+            "fp": 0,
+            "fn": 0,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "exact_count": 10,
+            "exact_match": 1.0
+          },
+          "phone": {
+            "tp": 9,
+            "fp": 0,
+            "fn": 0,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "exact_count": 10,
+            "exact_match": 1.0
+          },
+          "education": {
+            "tp": 15,
+            "fp": 0,
+            "fn": 0,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "exact_count": 10,
+            "exact_match": 1.0
+          },
+          "experience": {
+            "tp": 15,
+            "fp": 4,
+            "fn": 4,
+            "precision": 0.7894736842105263,
+            "recall": 0.7894736842105263,
+            "f1": 0.7894736842105263,
+            "exact_count": 7,
+            "exact_match": 0.7
+          },
+          "skills": {
+            "tp": 102,
+            "fp": 5,
+            "fn": 4,
+            "precision": 0.9532710280373832,
+            "recall": 0.9622641509433962,
+            "f1": 0.9577464788732394,
+            "exact_count": 6,
+            "exact_match": 0.6
+          },
+          "projects": {
+            "tp": 20,
+            "fp": 0,
+            "fn": 0,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "exact_count": 10,
+            "exact_match": 1.0
+          },
+          "certifications": {
+            "tp": 6,
+            "fp": 1,
+            "fn": 1,
+            "precision": 0.8571428571428571,
+            "recall": 0.8571428571428571,
+            "f1": 0.8571428571428571,
+            "exact_count": 9,
+            "exact_match": 0.9
+          }
+        },
+        "micro": {
+          "tp": 186,
+          "fp": 10,
+          "fn": 9,
+          "precision": 0.9489795918367347,
+          "recall": 0.9538461538461539,
+          "f1": 0.9514066496163683
+        },
+        "macro": {
+          "precision": 0.9499859461738458,
+          "recall": 0.9511100865370975,
+          "f1": 0.9505453775283279
+        }
+      },
+      "png": {
+        "resumes": 5,
+        "exact_count": 2,
+        "exact_match": 0.4,
+        "fields": {
+          "name": {
+            "tp": 4,
+            "fp": 1,
+            "fn": 1,
+            "precision": 0.8,
+            "recall": 0.8,
+            "f1": 0.8,
+            "exact_count": 4,
+            "exact_match": 0.8
+          },
+          "email": {
+            "tp": 4,
+            "fp": 0,
+            "fn": 0,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "exact_count": 5,
+            "exact_match": 1.0
+          },
+          "phone": {
+            "tp": 5,
+            "fp": 0,
+            "fn": 0,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "exact_count": 5,
+            "exact_match": 1.0
+          },
+          "education": {
+            "tp": 4,
+            "fp": 2,
+            "fn": 1,
+            "precision": 0.6666666666666666,
+            "recall": 0.8,
+            "f1": 0.7272727272727273,
+            "exact_count": 4,
+            "exact_match": 0.8
+          },
+          "experience": {
+            "tp": 3,
+            "fp": 2,
+            "fn": 2,
+            "precision": 0.6,
+            "recall": 0.6,
+            "f1": 0.6,
+            "exact_count": 3,
+            "exact_match": 0.6
+          },
+          "skills": {
+            "tp": 46,
+            "fp": 2,
+            "fn": 1,
+            "precision": 0.9583333333333334,
+            "recall": 0.9787234042553191,
+            "f1": 0.968421052631579,
+            "exact_count": 3,
+            "exact_match": 0.6
+          },
+          "projects": {
+            "tp": 7,
+            "fp": 0,
+            "fn": 0,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "exact_count": 5,
+            "exact_match": 1.0
+          },
+          "certifications": {
+            "tp": 2,
+            "fp": 0,
+            "fn": 0,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "exact_count": 5,
+            "exact_match": 1.0
+          }
+        },
+        "micro": {
+          "tp": 75,
+          "fp": 7,
+          "fn": 5,
+          "precision": 0.9146341463414634,
+          "recall": 0.9375,
+          "f1": 0.9259259259259259
+        },
+        "macro": {
+          "precision": 0.878125,
+          "recall": 0.8973404255319148,
+          "f1": 0.8869617224880383
+        }
+      },
+      "text_pdf": {
+        "resumes": 10,
+        "exact_count": 7,
+        "exact_match": 0.7,
+        "fields": {
+          "name": {
+            "tp": 10,
+            "fp": 0,
+            "fn": 0,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "exact_count": 10,
+            "exact_match": 1.0
+          },
+          "email": {
+            "tp": 9,
+            "fp": 0,
+            "fn": 0,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "exact_count": 10,
+            "exact_match": 1.0
+          },
+          "phone": {
+            "tp": 9,
+            "fp": 0,
+            "fn": 0,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "exact_count": 10,
+            "exact_match": 1.0
+          },
+          "education": {
+            "tp": 14,
+            "fp": 1,
+            "fn": 1,
+            "precision": 0.9333333333333333,
+            "recall": 0.9333333333333333,
+            "f1": 0.9333333333333333,
+            "exact_count": 9,
+            "exact_match": 0.9
+          },
+          "experience": {
+            "tp": 15,
+            "fp": 1,
+            "fn": 1,
+            "precision": 0.9375,
+            "recall": 0.9375,
+            "f1": 0.9375,
+            "exact_count": 9,
+            "exact_match": 0.9
+          },
+          "skills": {
+            "tp": 110,
+            "fp": 4,
+            "fn": 2,
+            "precision": 0.9649122807017544,
+            "recall": 0.9821428571428571,
+            "f1": 0.9734513274336283,
+            "exact_count": 8,
+            "exact_match": 0.8
+          },
+          "projects": {
+            "tp": 19,
+            "fp": 0,
+            "fn": 0,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "exact_count": 10,
+            "exact_match": 1.0
+          },
+          "certifications": {
+            "tp": 7,
+            "fp": 0,
+            "fn": 0,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "exact_count": 10,
+            "exact_match": 1.0
+          }
+        },
+        "micro": {
+          "tp": 193,
+          "fp": 6,
+          "fn": 4,
+          "precision": 0.9698492462311558,
+          "recall": 0.9796954314720813,
+          "f1": 0.9747474747474747
+        },
+        "macro": {
+          "precision": 0.979468201754386,
+          "recall": 0.9816220238095238,
+          "f1": 0.9805355825958701
+        }
+      }
+    },
+    "by_pages": {
+      "1": {
+        "resumes": 15,
+        "exact_count": 7,
+        "exact_match": 0.4666666666666667,
+        "fields": {
+          "name": {
+            "tp": 14,
+            "fp": 1,
+            "fn": 1,
+            "precision": 0.9333333333333333,
+            "recall": 0.9333333333333333,
+            "f1": 0.9333333333333333,
+            "exact_count": 14,
+            "exact_match": 0.9333333333333333
+          },
+          "email": {
+            "tp": 12,
+            "fp": 0,
+            "fn": 0,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "exact_count": 15,
+            "exact_match": 1.0
+          },
+          "phone": {
+            "tp": 12,
+            "fp": 0,
+            "fn": 0,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "exact_count": 15,
+            "exact_match": 1.0
+          },
+          "education": {
+            "tp": 19,
+            "fp": 2,
+            "fn": 1,
+            "precision": 0.9047619047619048,
+            "recall": 0.95,
+            "f1": 0.926829268292683,
+            "exact_count": 14,
+            "exact_match": 0.9333333333333333
+          },
+          "experience": {
+            "tp": 14,
+            "fp": 3,
+            "fn": 3,
+            "precision": 0.8235294117647058,
+            "recall": 0.8235294117647058,
+            "f1": 0.8235294117647058,
+            "exact_count": 12,
+            "exact_match": 0.8
+          },
+          "skills": {
+            "tp": 152,
+            "fp": 8,
+            "fn": 5,
+            "precision": 0.95,
+            "recall": 0.9681528662420382,
+            "f1": 0.9589905362776026,
+            "exact_count": 9,
+            "exact_match": 0.6
+          },
+          "projects": {
+            "tp": 20,
+            "fp": 0,
+            "fn": 0,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "exact_count": 15,
+            "exact_match": 1.0
+          },
+          "certifications": {
+            "tp": 4,
+            "fp": 0,
+            "fn": 0,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "exact_count": 15,
+            "exact_match": 1.0
+          }
+        },
+        "micro": {
+          "tp": 247,
+          "fp": 14,
+          "fn": 10,
+          "precision": 0.946360153256705,
+          "recall": 0.9610894941634242,
+          "f1": 0.9536679536679536
+        },
+        "macro": {
+          "precision": 0.951453081232493,
+          "recall": 0.9593769514175097,
+          "f1": 0.9553353187085406
+        }
+      },
+      "2": {
+        "resumes": 15,
+        "exact_count": 5,
+        "exact_match": 0.3333333333333333,
+        "fields": {
+          "name": {
+            "tp": 15,
+            "fp": 0,
+            "fn": 0,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "exact_count": 15,
+            "exact_match": 1.0
+          },
+          "email": {
+            "tp": 15,
+            "fp": 0,
+            "fn": 0,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "exact_count": 15,
+            "exact_match": 1.0
+          },
+          "phone": {
+            "tp": 15,
+            "fp": 0,
+            "fn": 0,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "exact_count": 15,
+            "exact_match": 1.0
+          },
+          "education": {
+            "tp": 22,
+            "fp": 1,
+            "fn": 1,
+            "precision": 0.9565217391304348,
+            "recall": 0.9565217391304348,
+            "f1": 0.9565217391304348,
+            "exact_count": 14,
+            "exact_match": 0.9333333333333333
+          },
+          "experience": {
+            "tp": 26,
+            "fp": 7,
+            "fn": 7,
+            "precision": 0.7878787878787878,
+            "recall": 0.7878787878787878,
+            "f1": 0.7878787878787878,
+            "exact_count": 9,
+            "exact_match": 0.6
+          },
+          "skills": {
+            "tp": 153,
+            "fp": 6,
+            "fn": 4,
+            "precision": 0.9622641509433962,
+            "recall": 0.9745222929936306,
+            "f1": 0.9683544303797469,
+            "exact_count": 10,
+            "exact_match": 0.6666666666666666
+          },
+          "projects": {
+            "tp": 37,
+            "fp": 1,
+            "fn": 1,
+            "precision": 0.9736842105263158,
+            "recall": 0.9736842105263158,
+            "f1": 0.9736842105263158,
+            "exact_count": 14,
+            "exact_match": 0.9333333333333333
+          },
+          "certifications": {
+            "tp": 15,
+            "fp": 1,
+            "fn": 1,
+            "precision": 0.9375,
+            "recall": 0.9375,
+            "f1": 0.9375,
+            "exact_count": 14,
+            "exact_match": 0.9333333333333333
+          }
+        },
+        "micro": {
+          "tp": 298,
+          "fp": 16,
+          "fn": 14,
+          "precision": 0.9490445859872612,
+          "recall": 0.9551282051282052,
+          "f1": 0.952076677316294
+        },
+        "macro": {
+          "precision": 0.9522311110598668,
+          "recall": 0.9537633788161461,
+          "f1": 0.9529923959894107
+        }
+      }
+    },
+    "source": {
+      "mode": "fresh",
+      "config": {
+        "device": "cpu",
+        "pdf_dpi": 200,
+        "max_side": 2400,
+        "model_dir": "models/ocr",
+        "detection_model": "PP-OCRv5_mobile_det",
+        "recognition_model": "en_PP-OCRv5_mobile_rec",
+        "cpu_threads": 4,
+        "rag": {
+          "index_dir": "data/index",
+          "chunk_size": 256,
+          "overlap": 48,
+          "retrieve_k": 20,
+          "rerank_k": 5,
+          "per_candidate": 2,
+          "model": "gemini-3.5-flash-lite",
+          "requests_per_minute": 8
+        }
+      },
+      "gold_sha256": "f2acbca145602069d0c61412fc145d0b04cd3fbb1722036f91feb86f5cfd76a6",
+      "predictions_sha256": "289909003221bc828357f1b4422b7c266d1175729c7d5d4b61415212cbeec006"
+    },
+    "method": {
+      "units": "One scalar, skill, or complete schema record. Match duplicates one-to-one within each resume. Ignore list order, including highlights.",
+      "normalization": "Unicode NFC, casefold and collapse whitespace. Remove phone separators, keep country code. Optional absent attributes equal null.",
+      "empty": "Null scalar or empty list contributes no items. Undefined ratios are zero. Macro excludes fields empty on both sides across the group.",
+      "averaging": "Micro pools item counts. Macro averages each metric over active fields.",
+      "exact_match": "Strict JSON value equality including case, whitespace and array order. Both empty is an exact match.",
+      "errors": "Strict mismatches. Indices are zero-based unmatched items after normalization. Scalars use index 0. Two empty index lists indicate normalized agreement."
+    }
+  }
+}

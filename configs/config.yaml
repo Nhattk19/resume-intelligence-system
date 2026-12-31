@@ -1,0 +1,16 @@
+device: auto
+pdf_dpi: 200
+max_side: 2400
+model_dir: models/ocr
+detection_model: PP-OCRv5_mobile_det
+recognition_model: en_PP-OCRv5_mobile_rec
+cpu_threads: 4
+rag:
+  index_dir: data/index
+  chunk_size: 256
+  overlap: 48
+  retrieve_k: 20
+  rerank_k: 5
+  per_candidate: 2
+  model: gemini-3.5-flash-lite
+  requests_per_minute: 8  # Per running process. Adjust to your AI Studio quota.

@@ -1,0 +1,3154 @@
+{
+  "retrieval": {
+    "questions": 30,
+    "recall@3": 0.9833333333333333,
+    "mrr": 0.9
+  },
+  "qa": {
+    "answerable": 30,
+    "unanswerable": 5,
+    "answer_correctness": 93.16666666666667,
+    "citation_support": 0.9767441860465116,
+    "citation_accuracy": 0.8837209302325582,
+    "citation_coverage": 0.9666666666666667,
+    "correct_refusal_rate": 1
+  },
+  "model": "gemini-3.5-flash-lite",
+  "collection": "resumes_5ae8dc17fc0e4076a0b873bf60d0481d",
+  "usage": {
+    "rag": {
+      "calls": 70,
+      "input_tokens": 58004,
+      "output_tokens": 5205,
+      "estimated_usd": 0.0304137
+    },
+    "judge": {
+      "calls": 30,
+      "input_tokens": 28500,
+      "output_tokens": 5080,
+      "estimated_usd": 0.02125
+    },
+    "combined_estimated_usd": 0.0516637
+  },
+  "results": [
+    {
+      "id": "Q01",
+      "intent": "single_candidate",
+      "retrieval_timing": {
+        "retrieval_seconds": 0.027244,
+        "rerank_seconds": 0.62524,
+        "rerank_candidates": 7,
+        "chunk_limit_per_resume": 10,
+        "kept_counts": [
+          7
+        ]
+      },
+      "claims": [
+        {
+          "text": "Henry Adams completed an MSc in Software Engineering at Sonoran Valley College in 2024.",
+          "citation_ids": [
+            "C1"
+          ]
+        }
+      ],
+      "seconds": 11.282,
+      "prediction": {
+        "answer": "Henry Adams completed an MSc in Software Engineering at Sonoran Valley College in 2024.",
+        "answerable": true,
+        "citations": [
+          {
+            "resume_id": "Henry_Adams",
+            "page": 1,
+            "quote": "Academic background\nMSc in Software Engineering\nSonoran Valley College, 2024\nBSc in Computer Science\nFieldstone College, 2022\nAssociate Degree in Computer Programming\nDune Valley College, 2020"
+          }
+        ]
+      },
+      "ranked_pages": [
+        [
+          "Henry_Adams",
+          1
+        ],
+        [
+          "Henry_Adams",
+          2
+        ]
+      ],
+      "scores": {
+        "retrieval": {
+          "recall@3": 1.0,
+          "mrr": 1.0
+        },
+        "valid_citations": 1,
+        "citations": 1
+      },
+      "judge": {
+        "answer_correctness": 100,
+        "missing_facts": [],
+        "incorrect_facts": [],
+        "unsupported_claims": [],
+        "citation_evaluations": [
+          {
+            "citation_id": "C1",
+            "support": "supported"
+          }
+        ],
+        "justification": "Câu trả lời hoàn toàn chính xác, đầy đủ và được hỗ trợ hoàn toàn bởi tài liệu."
+      },
+      "judge_seconds": 1.063
+    },
+    {
+      "id": "Q02",
+      "intent": "single_candidate",
+      "retrieval_timing": {
+        "retrieval_seconds": 0.020507,
+        "rerank_seconds": 0.369501,
+        "rerank_candidates": 6,
+        "chunk_limit_per_resume": 10,
+        "kept_counts": [
+          6
+        ]
+      },
+      "claims": [
+        {
+          "text": "Liam Foster provides the phone number +1 303 555 0174.",
+          "citation_ids": [
+            "C1"
+          ]
+        }
+      ],
+      "seconds": 13.89,
+      "prediction": {
+        "answer": "Liam Foster provides the phone number +1 303 555 0174.",
+        "answerable": true,
+        "citations": [
+          {
+            "resume_id": "Liam_Foster",
+            "page": 1,
+            "quote": "Liam Foster\nJunior Software Engineer\nDenver, CO / +1 303 555 0174"
+          }
+        ]
+      },
+      "ranked_pages": [
+        [
+          "Liam_Foster",
+          1
+        ]
+      ],
+      "scores": {
+        "retrieval": {
+          "recall@3": 1.0,
+          "mrr": 1.0
+        },
+        "valid_citations": 1,
+        "citations": 1
+      },
+      "judge": {
+        "answer_correctness": 100,
+        "missing_facts": [],
+        "incorrect_facts": [],
+        "unsupported_claims": [],
+        "citation_evaluations": [
+          {
+            "citation_id": "C1",
+            "support": "supported"
+          }
+        ],
+        "justification": "Câu trả lời hoàn toàn chính xác và khớp với thông tin trong tài liệu."
+      },
+      "judge_seconds": 7.547
+    },
+    {
+      "id": "Q03",
+      "intent": "single_candidate",
+      "retrieval_timing": {
+        "retrieval_seconds": 0.032609,
+        "rerank_seconds": 0.889928,
+        "rerank_candidates": 10,
+        "chunk_limit_per_resume": 10,
+        "kept_counts": [
+          10
+        ]
+      },
+      "claims": [
+        {
+          "text": "Sara Ibrahim earned the AWS Certified Cloud Practitioner certification in 2026.",
+          "citation_ids": [
+            "C1"
+          ]
+        }
+      ],
+      "seconds": 13.172,
+      "prediction": {
+        "answer": "Sara Ibrahim earned the AWS Certified Cloud Practitioner certification in 2026.",
+        "answerable": true,
+        "citations": [
+          {
+            "resume_id": "Sara_Ibrahim",
+            "page": 1,
+            "quote": "CERTIFICATIONS\nAWS Certified Cloud\nPractitioner\nAmazon Web Services, 2026\nGitHub Actions\nGitHub, 2025"
+          }
+        ]
+      },
+      "ranked_pages": [
+        [
+          "Sara_Ibrahim",
+          1
+        ],
+        [
+          "Sara_Ibrahim",
+          2
+        ]
+      ],
+      "scores": {
+        "retrieval": {
+          "recall@3": 1.0,
+          "mrr": 1.0
+        },
+        "valid_citations": 1,
+        "citations": 1
+      },
+      "judge": {
+        "answer_correctness": 100,
+        "missing_facts": [],
+        "incorrect_facts": [],
+        "unsupported_claims": [],
+        "citation_evaluations": [
+          {
+            "citation_id": "C1",
+            "support": "supported"
+          }
+        ],
+        "justification": "Câu trả lời hoàn toàn chính xác và được hỗ trợ đầy đủ bởi trích dẫn từ CV của ứng viên."
+      },
+      "judge_seconds": 7.765
+    },
+    {
+      "id": "Q04",
+      "intent": "single_candidate",
+      "retrieval_timing": {
+        "retrieval_seconds": 0.029049,
+        "rerank_seconds": 1.168935,
+        "rerank_candidates": 10,
+        "chunk_limit_per_resume": 10,
+        "kept_counts": [
+          10
+        ]
+      },
+      "claims": [
+        {
+          "text": "Kai Nguyen's internship at Hillcrest Sorting lasted for 5 months.",
+          "citation_ids": [
+            "C1"
+          ]
+        }
+      ],
+      "seconds": 21.016,
+      "prediction": {
+        "answer": "Kai Nguyen's internship at Hillcrest Sorting lasted for 5 months.",
+        "answerable": true,
+        "citations": [
+          {
+            "resume_id": "Kai_Nguyen",
+            "page": 2,
+            "quote": "WORK HISTORY (CONTINUED)\nHillcrest Sorting\nSoftware Engineering Intern / 5 months\nBuilt a CsV checker for inbound freight labels and flagged duplicate tracking\ncodes before unloading."
+          }
+        ]
+      },
+      "ranked_pages": [
+        [
+          "Kai_Nguyen",
+          2
+        ],
+        [
+          "Kai_Nguyen",
+          1
+        ]
+      ],
+      "scores": {
+        "retrieval": {
+          "recall@3": 1.0,
+          "mrr": 1.0
+        },
+        "valid_citations": 1,
+        "citations": 1
+      },
+      "judge": {
+        "answer_correctness": 100,
+        "missing_facts": [],
+        "incorrect_facts": [],
+        "unsupported_claims": [],
+        "citation_evaluations": [
+          {
+            "citation_id": "C1",
+            "support": "supported"
+          }
+        ],
+        "justification": "Câu trả lời hoàn toàn chính xác và được hỗ trợ đầy đủ bởi trích dẫn trong CV cho biết thời gian thực tập là 5 tháng."
+      },
+      "judge_seconds": 9.094
+    },
+    {
+      "id": "Q05",
+      "intent": "single_candidate",
+      "retrieval_timing": {
+        "retrieval_seconds": 0.061267,
+        "rerank_seconds": 0.317238,
+        "rerank_candidates": 7,
+        "chunk_limit_per_resume": 10,
+        "kept_counts": [
+          7
+        ]
+      },
+      "claims": [
+        {
+          "text": "Zoe Carter lists the email address zoe.carter@example.com.",
+          "citation_ids": [
+            "C1"
+          ]
+        }
+      ],
+      "seconds": 12.109,
+      "prediction": {
+        "answer": "Zoe Carter lists the email address zoe.carter@example.com.",
+        "answerable": true,
+        "citations": [
+          {
+            "resume_id": "Zoe_Carter",
+            "page": 1,
+            "quote": "CONTACT\nDetroit, MI\nzoe.carter@example.com"
+          }
+        ]
+      },
+      "ranked_pages": [
+        [
+          "Zoe_Carter",
+          1
+        ]
+      ],
+      "scores": {
+        "retrieval": {
+          "recall@3": 1.0,
+          "mrr": 1.0
+        },
+        "valid_citations": 1,
+        "citations": 1
+      },
+      "judge": {
+        "answer_correctness": 100,
+        "missing_facts": [],
+        "incorrect_facts": [],
+        "unsupported_claims": [],
+        "citation_evaluations": [
+          {
+            "citation_id": "C1",
+            "support": "supported"
+          }
+        ],
+        "justification": "Câu trả lời hoàn toàn chính xác và trích dẫn cung cấp bằng chứng trực tiếp xác nhận địa chỉ email của ứng viên."
+      },
+      "judge_seconds": 7.281
+    },
+    {
+      "id": "Q06",
+      "intent": "single_candidate",
+      "retrieval_timing": {
+        "retrieval_seconds": 0.125437,
+        "rerank_seconds": 1.441834,
+        "rerank_candidates": 7,
+        "chunk_limit_per_resume": 10,
+        "kept_counts": [
+          7
+        ]
+      },
+      "claims": [
+        {
+          "text": "Noah Rivera tested reminder scenarios involving daylight saving changes and same-day cancellations.",
+          "citation_ids": [
+            "C1",
+            "C2"
+          ]
+        },
+        {
+          "text": "Reception staff could distinguish a delayed reminder from a cancelled one by using the added delivery log.",
+          "citation_ids": [
+            "C2"
+          ]
+        }
+      ],
+      "seconds": 11.844,
+      "prediction": {
+        "answer": "Noah Rivera tested reminder scenarios involving daylight saving changes and same-day cancellations. Reception staff could distinguish a delayed reminder from a cancelled one by using the added delivery log.",
+        "answerable": true,
+        "citations": [
+          {
+            "resume_id": "Noah_Rivera",
+            "page": 1,
+            "quote": "EXPERIENCE\nSprucepath Health\nBackend Engineer\nNov 2025 - Oct 2026\nBuilt Python REST APls in Flask for appointment\nreminders and stored pending messages in\nPostgreSQL.\nRan 34 pytest cases in Docker for daylight saving"
+          },
+          {
+            "resume_id": "Noah_Rivera",
+            "page": 1,
+            "quote": "changes and same-day cancellations.\nAdded a delivery log so reception staff could tell a\ndelayed reminder from a cancelled one."
+          }
+        ]
+      },
+      "ranked_pages": [
+        [
+          "Noah_Rivera",
+          1
+        ]
+      ],
+      "scores": {
+        "retrieval": {
+          "recall@3": 1.0,
+          "mrr": 1.0
+        },
+        "valid_citations": 2,
+        "citations": 2
+      },
+      "judge": {
+        "answer_correctness": 100,
+        "missing_facts": [],
+        "incorrect_facts": [],
+        "unsupported_claims": [],
+        "citation_evaluations": [
+          {
+            "citation_id": "C1",
+            "support": "supported"
+          },
+          {
+            "citation_id": "C2",
+            "support": "supported"
+          }
+        ],
+        "justification": "Câu trả lời hoàn toàn chính xác và bám sát thông tin trong hồ sơ, trả lời đầy đủ cả hai ý về kịch bản kiểm thử và cách nhân viên lễ tân phân biệt."
+      },
+      "judge_seconds": 6.047
+    },
+    {
+      "id": "Q07",
+      "intent": "single_candidate",
+      "retrieval_timing": {
+        "retrieval_seconds": 0.029725,
+        "rerank_seconds": 0.582579,
+        "rerank_candidates": 8,
+        "chunk_limit_per_resume": 10,
+        "kept_counts": [
+          8
+        ]
+      },
+      "claims": [
+        {
+          "text": "Amara Okafor introduced a Redis lock for invoice generation to prevent duplicate billing.",
+          "citation_ids": [
+            "C1",
+            "C2"
+          ]
+        },
+        {
+          "text": "A 90-day audit showed that this change eliminated duplicate invoices.",
+          "citation_ids": [
+            "C2"
+          ]
+        }
+      ],
+      "seconds": 15.234,
+      "prediction": {
+        "answer": "Amara Okafor introduced a Redis lock for invoice generation to prevent duplicate billing. A 90-day audit showed that this change eliminated duplicate invoices.",
+        "answerable": true,
+        "citations": [
+          {
+            "resume_id": "Amara_Okafor",
+            "page": 1,
+            "quote": "EXPERIENCE\nDriftwood Metrics\nBackend Engineer\nSep 2024 - Nov 2026\nReplaced a polling loop with a gRPC stream to deliver\naccount usage updates to billing workers.\nIntroduced a Redis lock for invoice generation and"
+          },
+          {
+            "resume_id": "Amara_Okafor",
+            "page": 1,
+            "quote": "eliminated duplicate invoices in a 90-day audit.\nAdded a queue depth dashboard and wrote the recovery\nguide used during the monthly billing run.\nNorthwind Bench\nApplication Developer\nDec 2023 - Aug 2024"
+          }
+        ]
+      },
+      "ranked_pages": [
+        [
+          "Amara_Okafor",
+          1
+        ]
+      ],
+      "scores": {
+        "retrieval": {
+          "recall@3": 1.0,
+          "mrr": 1.0
+        },
+        "valid_citations": 2,
+        "citations": 2
+      },
+      "judge": {
+        "answer_correctness": 100,
+        "missing_facts": [],
+        "incorrect_facts": [],
+        "unsupported_claims": [],
+        "citation_evaluations": [
+          {
+            "citation_id": "C1",
+            "support": "supported"
+          },
+          {
+            "citation_id": "C2",
+            "support": "supported"
+          }
+        ],
+        "justification": "Câu trả lời hoàn toàn chính xác và bám sát tài liệu gốc, trích dẫn cung cấp đủ bằng chứng xác thực."
+      },
+      "judge_seconds": 9.703
+    },
+    {
+      "id": "Q08",
+      "intent": "single_candidate",
+      "retrieval_timing": {
+        "retrieval_seconds": 0.029398,
+        "rerank_seconds": 0.436075,
+        "rerank_candidates": 7,
+        "chunk_limit_per_resume": 10,
+        "kept_counts": [
+          7
+        ]
+      },
+      "claims": [
+        {
+          "text": "Grace Kim added PostgreSQL indexes for saved views, which brought the median load time down from 1.8 seconds to 420 milliseconds, saving 1380 milliseconds at the median.",
+          "citation_ids": [
+            "C1",
+            "C2"
+          ]
+        }
+      ],
+      "seconds": 16.235,
+      "prediction": {
+        "answer": "Grace Kim added PostgreSQL indexes for saved views, which brought the median load time down from 1.8 seconds to 420 milliseconds, saving 1380 milliseconds at the median.",
+        "answerable": true,
+        "citations": [
+          {
+            "resume_id": "Grace_Kim",
+            "page": 1,
+            "quote": "WORK HISTORY\nBeaconform Cloud\nFull Stack Engineer\nJul 2024 - Jun 2026\nBuilt Python REST APls in Flask for a React workflow\neditor used by 230\ncustomer teams.\nAdded PostgreSQL indexes for saved views and brought\n4"
+          },
+          {
+            "resume_id": "Grace_Kim",
+            "page": 1,
+            "quote": "median load time down from 1.8 seconds to 420\nmilliseconds.\nPackaged a pytest suite in Docker to test form access\nacross tenant boundaries."
+          }
+        ]
+      },
+      "ranked_pages": [
+        [
+          "Grace_Kim",
+          1
+        ]
+      ],
+      "scores": {
+        "retrieval": {
+          "recall@3": 1.0,
+          "mrr": 1.0
+        },
+        "valid_citations": 2,
+        "citations": 2
+      },
+      "judge": {
+        "answer_correctness": 100,
+        "missing_facts": [],
+        "incorrect_facts": [],
+        "unsupported_claims": [],
+        "citation_evaluations": [
+          {
+            "citation_id": "C1",
+            "support": "supported"
+          },
+          {
+            "citation_id": "C2",
+            "support": "supported"
+          }
+        ],
+        "justification": "Câu trả lời hoàn toàn chính xác và được hỗ trợ đầy đủ bởi các trích dẫn trong CV của ứng viên."
+      },
+      "judge_seconds": 8.516
+    },
+    {
+      "id": "Q09",
+      "intent": "single_candidate",
+      "retrieval_timing": {
+        "retrieval_seconds": 0.031163,
+        "rerank_seconds": 0.304584,
+        "rerank_candidates": 5,
+        "chunk_limit_per_resume": 10,
+        "kept_counts": [
+          5
+        ]
+      },
+      "claims": [
+        {
+          "text": "Alice Stone cut memory usage by 43 percent by parsing package records as a stream.",
+          "citation_ids": [
+            "C1"
+          ]
+        },
+        {
+          "text": "She checked compatibility across Linux distributions by setting up GitHub Actions to test the inventory collector on three Linux distributions.",
+          "citation_ids": [
+            "C2"
+          ]
+        }
+      ],
+      "seconds": 17.047,
+      "prediction": {
+        "answer": "Alice Stone cut memory usage by 43 percent by parsing package records as a stream. She checked compatibility across Linux distributions by setting up GitHub Actions to test the inventory collector on three Linux distributions.",
+        "answerable": true,
+        "citations": [
+          {
+            "resume_id": "Alice_Stone",
+            "page": 1,
+            "quote": "Work experience\nJuniper Vault\nSoftware Engineer / Aug 2024 - Jul 2026\nBuilt a Rust utility that inventories installed software across 400 managed Linux\nworkstations.\n• Cut memory usage by 43 percent by parsing package records as a stream."
+          },
+          {
+            "resume_id": "Alice_Stone",
+            "page": 1,
+            "quote": "Set up GitHub Actions to test the inventory collector on three Linux distributions."
+          }
+        ]
+      },
+      "ranked_pages": [
+        [
+          "Alice_Stone",
+          1
+        ]
+      ],
+      "scores": {
+        "retrieval": {
+          "recall@3": 1.0,
+          "mrr": 1.0
+        },
+        "valid_citations": 2,
+        "citations": 2
+      },
+      "judge": {
+        "answer_correctness": 100,
+        "missing_facts": [],
+        "incorrect_facts": [],
+        "unsupported_claims": [],
+        "citation_evaluations": [
+          {
+            "citation_id": "C1",
+            "support": "supported"
+          },
+          {
+            "citation_id": "C2",
+            "support": "supported"
+          }
+        ],
+        "justification": "Câu trả lời hoàn toàn chính xác và được hỗ trợ đầy đủ bởi các trích dẫn từ CV của ứng viên."
+      },
+      "judge_seconds": 6.906
+    },
+    {
+      "id": "Q10",
+      "intent": "single_candidate",
+      "retrieval_timing": {
+        "retrieval_seconds": 0.032301,
+        "rerank_seconds": 1.419456,
+        "rerank_candidates": 10,
+        "chunk_limit_per_resume": 10,
+        "kept_counts": [
+          10
+        ]
+      },
+      "claims": [
+        {
+          "text": "Priya Nair reduced nightly reconciliation time from 74 to 29 minutes, saving 45 minutes.",
+          "citation_ids": [
+            "C1"
+          ]
+        },
+        {
+          "text": "The optimization that made this possible was grouping database writes by merchant.",
+          "citation_ids": [
+            "C1",
+            "C2"
+          ]
+        }
+      ],
+      "seconds": 15.969,
+      "prediction": {
+        "answer": "Priya Nair reduced nightly reconciliation time from 74 to 29 minutes, saving 45 minutes. The optimization that made this possible was grouping database writes by merchant.",
+        "answerable": true,
+        "citations": [
+          {
+            "resume_id": "Priya_Nair",
+            "page": 1,
+            "quote": "CAREER HISTORY\nCopperleaf Ledger\nSoftware Engineer\n2024-10 - 2026-06\nReconciled card settlements from four banks with a Java\nservice that consumes Kafka events.\nReduced nightly reconciliation from 74 to 29 minutes by"
+          },
+          {
+            "resume_id": "Priya_Nair",
+            "page": 1,
+            "quote": "grouping database writes by merchant.\nWorked with finance analysts to separate reversals from\npartial refunds in the daily exception report.\nEastgate Cards\nJunior Developer\n2023-12 - 2024-09"
+          }
+        ]
+      },
+      "ranked_pages": [
+        [
+          "Priya_Nair",
+          1
+        ],
+        [
+          "Priya_Nair",
+          2
+        ]
+      ],
+      "scores": {
+        "retrieval": {
+          "recall@3": 1.0,
+          "mrr": 1.0
+        },
+        "valid_citations": 2,
+        "citations": 2
+      },
+      "judge": {
+        "answer_correctness": 100,
+        "missing_facts": [],
+        "incorrect_facts": [],
+        "unsupported_claims": [],
+        "citation_evaluations": [
+          {
+            "citation_id": "C1",
+            "support": "supported"
+          },
+          {
+            "citation_id": "C2",
+            "support": "supported"
+          }
+        ],
+        "justification": "Câu trả lời dự đoán hoàn toàn chính xác, đầy đủ và được hỗ trợ đầy đủ bởi các trích dẫn từ CV của ứng viên."
+      },
+      "judge_seconds": 5.516
+    },
+    {
+      "id": "Q11",
+      "intent": "single_candidate",
+      "retrieval_timing": {
+        "retrieval_seconds": 0.031306,
+        "rerank_seconds": 0.927006,
+        "rerank_candidates": 10,
+        "chunk_limit_per_resume": 10,
+        "kept_counts": [
+          10
+        ]
+      },
+      "claims": [
+        {
+          "text": "Kai Nguyen separated invalid rows into a review file so a single damaged record no longer blocked a full import, built Python REST APIs for manifest exceptions, saved corrections in PostgreSQL, and built a review page where depot staff could correct the date without uploading the whole file again.",
+          "citation_ids": [
+            "C1",
+            "C2",
+            "C3"
+          ]
+        },
+        {
+          "text": "Manifest Maker exposed that a timezone conversion changed the arrival date for 17 records.",
+          "citation_ids": [
+            "C4",
+            "C5",
+            "C6"
+          ]
+        }
+      ],
+      "seconds": 15.156,
+      "prediction": {
+        "answer": "Kai Nguyen separated invalid rows into a review file so a single damaged record no longer blocked a full import, built Python REST APIs for manifest exceptions, saved corrections in PostgreSQL, and built a review page where depot staff could correct the date without uploading the whole file again. Manifest Maker exposed that a timezone conversion changed the arrival date for 17 records.",
+        "answerable": true,
+        "citations": [
+          {
+            "resume_id": "Kai_Nguyen",
+            "page": 1,
+            "quote": "WORK HISTORY\nPinebox Dispatch\nSoftware Engineer\nNovember 2024 - May 2026\nWrote a Python importer for depot manifests from\nthree carriers with different date formats.\nSeparated invalid rows into a review file so a single"
+          },
+          {
+            "resume_id": "Kai_Nguyen",
+            "page": 1,
+            "quote": "damaged record no longer blocked a full import.\nBuilt Python REST APls for manifest exceptions,\nsaved corrections in PostgreSQL and ran pytest\nregression checks in Docker.\nBuilt a review page that shows the original date and"
+          },
+          {
+            "resume_id": "Kai_Nguyen",
+            "page": 1,
+            "quote": "the parsed value side by side. Depot staff could\ncorrect the date without uploading the whole file\nagain.\nAdded a per-carrier reconciliation report with\naccepted, rejected and corrected row counts. I used"
+          },
+          {
+            "resume_id": "Kai_Nguyen",
+            "page": 2,
+            "quote": "map. A dispatcher can select a day to see how many attempts fell outside the\npromised window.\nManifest Maker\nCreated a generator for sample shipping manifests with duplicate rows, missing"
+          },
+          {
+            "resume_id": "Kai_Nguyen",
+            "page": 2,
+            "quote": "addresses and mismatched totals. The tool writes an answer file so a new importer\ncan be checked against a known result.\nI replayed 800 manifests in a test environment. The first run showed that a timezone"
+          },
+          {
+            "resume_id": "Kai_Nguyen",
+            "page": 2,
+            "quote": "conversion changed the arrival date for 17 records.\nI added a regression check and preserved the original local date alongside the\nconverted value.\nPage 2 of 2\nKai Nguyen"
+          }
+        ]
+      },
+      "ranked_pages": [
+        [
+          "Kai_Nguyen",
+          2
+        ],
+        [
+          "Kai_Nguyen",
+          1
+        ]
+      ],
+      "scores": {
+        "retrieval": {
+          "recall@3": 1.0,
+          "mrr": 1.0
+        },
+        "valid_citations": 6,
+        "citations": 6
+      },
+      "judge": {
+        "answer_correctness": 95,
+        "missing_facts": [],
+        "incorrect_facts": [],
+        "unsupported_claims": [],
+        "citation_evaluations": [
+          {
+            "citation_id": "C1",
+            "support": "supported"
+          },
+          {
+            "citation_id": "C2",
+            "support": "supported"
+          },
+          {
+            "citation_id": "C3",
+            "support": "supported"
+          },
+          {
+            "citation_id": "C4",
+            "support": "partial"
+          },
+          {
+            "citation_id": "C5",
+            "support": "supported"
+          },
+          {
+            "citation_id": "C6",
+            "support": "supported"
+          }
+        ],
+        "justification": "Câu trả lời của ứng viên hoàn toàn chính xác và bám sát các chi tiết trong CV, trả lời đầy đủ cách xử lý hàng lỗi và lỗi ngày tháng do Manifest Maker phát hiện."
+      },
+      "judge_seconds": 8.828
+    },
+    {
+      "id": "Q12",
+      "intent": "multi_candidate",
+      "retrieval_timing": {
+        "retrieval_seconds": 0.04923,
+        "rerank_seconds": 1.042471,
+        "rerank_candidates": 10,
+        "chunk_limit_per_resume": 10,
+        "kept_counts": [
+          10
+        ]
+      },
+      "claims": [
+        {
+          "text": "Ruby Patel reduced mobile data usage by 36 percent by filtering stationary location updates before upload.",
+          "citation_ids": [
+            "C1"
+          ]
+        },
+        {
+          "text": "Depot Signal handled stale readings by using a sequence check that rejects stale location updates and records the rejected payload for review.",
+          "citation_ids": [
+            "C2"
+          ]
+        }
+      ],
+      "seconds": 17.328,
+      "prediction": {
+        "answer": "Ruby Patel reduced mobile data usage by 36 percent by filtering stationary location updates before upload. Depot Signal handled stale readings by using a sequence check that rejects stale location updates and records the rejected payload for review.",
+        "answerable": true,
+        "citations": [
+          {
+            "resume_id": "Ruby_Patel",
+            "page": 1,
+            "quote": "EXPERIENCE\nRedfern Haulage\nSoftware Engineer\n01/2026 - 11/2026\nBuilt REST APIs in C# to report vehicle positions from 850\ndelivery vans.\nReduced mobile data usage by 36 percent by filtering\nstationary location updates before upload."
+          },
+          {
+            "resume_id": "Ruby_Patel",
+            "page": 2,
+            "quote": "and timestamp.\nA sequence check rejects stale location updates and records the rejected payload\nfor review. In a simulation of 500 trips, 29 older readings arrived after a newer\nlocation."
+          }
+        ]
+      },
+      "ranked_pages": [
+        [
+          "Ruby_Patel",
+          2
+        ],
+        [
+          "Ruby_Patel",
+          1
+        ]
+      ],
+      "scores": {
+        "retrieval": {
+          "recall@3": 1.0,
+          "mrr": 1.0
+        },
+        "valid_citations": 2,
+        "citations": 2
+      },
+      "judge": {
+        "answer_correctness": 100,
+        "missing_facts": [],
+        "incorrect_facts": [],
+        "unsupported_claims": [],
+        "citation_evaluations": [
+          {
+            "citation_id": "C1",
+            "support": "supported"
+          },
+          {
+            "citation_id": "C2",
+            "support": "supported"
+          }
+        ],
+        "justification": "Câu trả lời hoàn toàn chính xác, đầy đủ và được hỗ trợ hoàn toàn bởi các trích dẫn trong hồ sơ."
+      },
+      "judge_seconds": 8.094
+    },
+    {
+      "id": "Q13",
+      "intent": "single_candidate",
+      "retrieval_timing": {
+        "retrieval_seconds": 0.031683,
+        "rerank_seconds": 1.042094,
+        "rerank_candidates": 8,
+        "chunk_limit_per_resume": 10,
+        "kept_counts": [
+          8
+        ]
+      },
+      "claims": [
+        {
+          "text": "Theo Grant's internship at Spruce Row Market lasted from 10/2024 to 02/2025, which is 5 months counting both the first and last month.",
+          "citation_ids": [
+            "C1"
+          ]
+        },
+        {
+          "text": "Theo Grant's full stack role at Fable Street Stores lasted from 03/2025 to 09/2026, which is 19 months counting both the first and last month.",
+          "citation_ids": [
+            "C2"
+          ]
+        }
+      ],
+      "seconds": 15.906,
+      "prediction": {
+        "answer": "Theo Grant's internship at Spruce Row Market lasted from 10/2024 to 02/2025, which is 5 months counting both the first and last month. Theo Grant's full stack role at Fable Street Stores lasted from 03/2025 to 09/2026, which is 19 months counting both the first and last month.",
+        "answerable": true,
+        "citations": [
+          {
+            "resume_id": "Theo_Grant",
+            "page": 2,
+            "quote": "Employment History (continued)\nSpruce Row Market\nSoftware Engineering Intern / 10/2024 - 02/2025\nConnected a handheld scanner to a mock receiving desk and checked labels against\npurchase orders."
+          },
+          {
+            "resume_id": "Theo_Grant",
+            "page": 1,
+            "quote": "Employment History\nFable Street Stores\nFull Stack Engineer / 03/2025 - 09/2026\nBuilt a stock lookup page that highlights inventory discrepancies across 14 outlets."
+          }
+        ]
+      },
+      "ranked_pages": [
+        [
+          "Theo_Grant",
+          2
+        ],
+        [
+          "Theo_Grant",
+          1
+        ]
+      ],
+      "scores": {
+        "retrieval": {
+          "recall@3": 1.0,
+          "mrr": 1.0
+        },
+        "valid_citations": 2,
+        "citations": 2
+      },
+      "judge": {
+        "answer_correctness": 100,
+        "missing_facts": [],
+        "incorrect_facts": [],
+        "unsupported_claims": [],
+        "citation_evaluations": [
+          {
+            "citation_id": "C1",
+            "support": "supported"
+          },
+          {
+            "citation_id": "C2",
+            "support": "supported"
+          }
+        ],
+        "justification": "Câu trả lời hoàn toàn chính xác, cung cấp đúng số tháng cho cả hai vai trò dựa trên dữ liệu từ CV."
+      },
+      "judge_seconds": 6.422
+    },
+    {
+      "id": "Q14",
+      "intent": "single_candidate",
+      "retrieval_timing": {
+        "retrieval_seconds": 0.028748,
+        "rerank_seconds": 1.336734,
+        "rerank_candidates": 10,
+        "chunk_limit_per_resume": 10,
+        "kept_counts": [
+          10
+        ]
+      },
+      "claims": [
+        {
+          "text": "Finn Taylor ran retry checks in Docker on every merge through CI/CD.",
+          "citation_ids": [
+            "C1"
+          ]
+        },
+        {
+          "text": "When Inbox Replay received 300 repeated callbacks, the inbox created just one ticket per event.",
+          "citation_ids": [
+            "C2"
+          ]
+        }
+      ],
+      "seconds": 11.578,
+      "prediction": {
+        "answer": "Finn Taylor ran retry checks in Docker on every merge through CI/CD. When Inbox Replay received 300 repeated callbacks, the inbox created just one ticket per event.",
+        "answerable": true,
+        "citations": [
+          {
+            "resume_id": "Finn_Taylor",
+            "page": 1,
+            "quote": "staff could reproduce import issues offline.\nWrote pytest checks for partner retries and ran them\nin Docker on every merge through Cl/CD.\nCrossroad Apps\nSoftware Engineering Intern\nOctober 2024 - April 2025"
+          },
+          {
+            "resume_id": "Finn_Taylor",
+            "page": 2,
+            "quote": "PostgreSQL. A unique event key suppresses duplicate notifications.\nWhen a connection fails before acknowledgement, the sender retries with the\noriginal key. In a test with 300 repeated callbacks, the inbox created just one ticket\nper event."
+          }
+        ]
+      },
+      "ranked_pages": [
+        [
+          "Finn_Taylor",
+          2
+        ],
+        [
+          "Finn_Taylor",
+          1
+        ]
+      ],
+      "scores": {
+        "retrieval": {
+          "recall@3": 1.0,
+          "mrr": 1.0
+        },
+        "valid_citations": 2,
+        "citations": 2
+      },
+      "judge": {
+        "answer_correctness": 100,
+        "missing_facts": [],
+        "incorrect_facts": [],
+        "unsupported_claims": [],
+        "citation_evaluations": [
+          {
+            "citation_id": "C1",
+            "support": "supported"
+          },
+          {
+            "citation_id": "C2",
+            "support": "supported"
+          }
+        ],
+        "justification": "Câu trả lời hoàn toàn chính xác và bám sát ngữ cảnh trong hồ sơ của ứng viên, được hỗ trợ đầy đủ bởi các trích dẫn."
+      },
+      "judge_seconds": 5.562
+    },
+    {
+      "id": "Q15",
+      "intent": "comparison",
+      "retrieval_timing": {
+        "retrieval_seconds": 0.033796,
+        "rerank_seconds": 1.161027,
+        "rerank_candidates": 15,
+        "chunk_limit_per_resume": 10,
+        "kept_counts": [
+          9,
+          6
+        ]
+      },
+      "claims": [
+        {
+          "text": "Evan Brooks protected drafts against connection loss by saving unfinished quizzes locally and recording successful save times.",
+          "citation_ids": [
+            "C1",
+            "C2"
+          ]
+        },
+        {
+          "text": "Evan Brooks also protected against browser restarts by adding a draft recovery prompt.",
+          "citation_ids": [
+            "C2"
+          ]
+        },
+        {
+          "text": "Evan Brooks prevented duplicate counting of paused timer sessions across browser restarts by storing the last completed interval before saving a draft.",
+          "citation_ids": [
+            "C3"
+          ]
+        },
+        {
+          "text": "Lucas Martin protected drafts against crossing into different workspaces by implementing server checks.",
+          "citation_ids": [
+            "C4"
+          ]
+        },
+        {
+          "text": "Lucas Martin protected meeting note drafts against data loss during simultaneous edits by saving a new version on every change and adding tests for edits across two tabs.",
+          "citation_ids": [
+            "C5",
+            "C6"
+          ]
+        }
+      ],
+      "seconds": 18.219,
+      "prediction": {
+        "answer": "Evan Brooks protected drafts against connection loss by saving unfinished quizzes locally and recording successful save times. Evan Brooks also protected against browser restarts by adding a draft recovery prompt. Evan Brooks prevented duplicate counting of paused timer sessions across browser restarts by storing the last completed interval before saving a draft. Lucas Martin protected drafts against crossing into different workspaces by implementing server checks. Lucas Martin protected meeting note drafts against data loss during simultaneous edits by saving a new version on every change and adding tests for edits across two tabs.",
+        "answerable": true,
+        "citations": [
+          {
+            "resume_id": "Evan_Brooks",
+            "page": 1,
+            "quote": "CAREER HISTORY\nElmboard Learning\nFull Stack Engineer\nApril 2025 - August 2026\nBuilt a lesson planner that saves unfinished quizzes\nlocally when a classroom loses its connection.\nWorked with six teachers to test keyboard navigation"
+          },
+          {
+            "resume_id": "Evan_Brooks",
+            "page": 1,
+            "quote": "and correct the focus order in the quiz editor.\nAdded a draft recovery prompt that restored work after\na browser restart.\nRecorded a copy of the last successful save time so\nteachers could check which answers were still pending"
+          },
+          {
+            "resume_id": "Evan_Brooks",
+            "page": 2,
+            "quote": "was counted twice after recovery. I stored the last completed interval before saving a\ndraft.\nStudents can now leave a session unfinished and return to the same question.\nClassroom Key"
+          },
+          {
+            "resume_id": "Lucas_Martin",
+            "page": 1,
+            "quote": "Added server checks that prevent drafts from following a user into a different workspace.\nWorked with support to reproduce session changes across multiple open tabs."
+          },
+          {
+            "resume_id": "Lucas_Martin",
+            "page": 1,
+            "quote": "PROJECT WORK\nMinute Mill\nTurns meeting notes into a searchable list of decisions. A simple export groups open\nactions by owner.\nDraft Shelf\nBuilt a browser editor that saves a new version whenever a meeting note changes. A"
+          },
+          {
+            "resume_id": "Lucas_Martin",
+            "page": 1,
+            "quote": "reader can compare any two versions and restore an earlier draft. I added tests for\nsimultaneous edits in two tabs."
+          }
+        ]
+      },
+      "ranked_pages": [
+        [
+          "Evan_Brooks",
+          1
+        ],
+        [
+          "Evan_Brooks",
+          2
+        ],
+        [
+          "Lucas_Martin",
+          1
+        ]
+      ],
+      "scores": {
+        "retrieval": {
+          "recall@3": 1.0,
+          "mrr": 1.0
+        },
+        "valid_citations": 5,
+        "citations": 6
+      },
+      "judge": {
+        "answer_correctness": 90,
+        "missing_facts": [],
+        "incorrect_facts": [],
+        "unsupported_claims": [],
+        "citation_evaluations": [
+          {
+            "citation_id": "C1",
+            "support": "supported"
+          },
+          {
+            "citation_id": "C2",
+            "support": "supported"
+          },
+          {
+            "citation_id": "C3",
+            "support": "supported"
+          },
+          {
+            "citation_id": "C4",
+            "support": "supported"
+          },
+          {
+            "citation_id": "C5",
+            "support": "supported"
+          },
+          {
+            "citation_id": "C6",
+            "support": "supported"
+          }
+        ],
+        "justification": "Câu trả lời dự đoán hoàn toàn chính xác, cung cấp đầy đủ thông tin dựa trên ngữ cảnh và các trích dẫn đều hỗ trợ tốt cho các tuyên bố."
+      },
+      "judge_seconds": 8.172
+    },
+    {
+      "id": "Q16",
+      "intent": "comparison",
+      "retrieval_timing": {
+        "retrieval_seconds": 0.033167,
+        "rerank_seconds": 1.088042,
+        "rerank_candidates": 14,
+        "chunk_limit_per_resume": 10,
+        "kept_counts": [
+          8,
+          6
+        ]
+      },
+      "claims": [
+        {
+          "text": "Theo Grant addressed damaged labels by adding barcode validation to the Express endpoint and returning a useful message.",
+          "citation_ids": [
+            "C1"
+          ]
+        },
+        {
+          "text": "Miles Kelly addressed duplicate scans by adding an undo action after observing store staff correct accidental duplicate scans.",
+          "citation_ids": [
+            "C2"
+          ]
+        }
+      ],
+      "seconds": 14.391,
+      "prediction": {
+        "answer": "Theo Grant addressed damaged labels by adding barcode validation to the Express endpoint and returning a useful message. Miles Kelly addressed duplicate scans by adding an undo action after observing store staff correct accidental duplicate scans.",
+        "answerable": true,
+        "citations": [
+          {
+            "resume_id": "Theo_Grant",
+            "page": 1,
+            "quote": "Added barcode validation to the Express endpoint and returned a useful message for\ndamaged labels.\nObserved two evening stock counts and simplified the correction form to a single screen."
+          },
+          {
+            "resume_id": "Miles_Kelly",
+            "page": 1,
+            "quote": "Added an undo action after observing store staff correct accidental duplicate scans.\nTested the counter in a stockroom with weak connectivity and documented the offline\nworkflow."
+          }
+        ]
+      },
+      "ranked_pages": [
+        [
+          "Theo_Grant",
+          2
+        ],
+        [
+          "Miles_Kelly",
+          1
+        ],
+        [
+          "Theo_Grant",
+          1
+        ]
+      ],
+      "scores": {
+        "retrieval": {
+          "recall@3": 1.0,
+          "mrr": 0.5
+        },
+        "valid_citations": 2,
+        "citations": 2
+      },
+      "judge": {
+        "answer_correctness": 100,
+        "missing_facts": [],
+        "incorrect_facts": [],
+        "unsupported_claims": [],
+        "citation_evaluations": [
+          {
+            "citation_id": "C1",
+            "support": "supported"
+          },
+          {
+            "citation_id": "C2",
+            "support": "supported"
+          }
+        ],
+        "justification": "Câu trả lời hoàn toàn chính xác, đầy đủ và được hỗ trợ hoàn toàn bởi các trích dẫn trong hồ sơ của ứng viên."
+      },
+      "judge_seconds": 8.187
+    },
+    {
+      "id": "Q17",
+      "intent": "multi_candidate",
+      "retrieval_timing": {
+        "retrieval_seconds": 0.031404,
+        "rerank_seconds": 1.454248,
+        "rerank_candidates": 13,
+        "chunk_limit_per_resume": 10,
+        "kept_counts": [
+          6,
+          7
+        ]
+      },
+      "claims": [
+        {
+          "text": "Caleb Young added regression tests for leap years and payments due on bank holidays.",
+          "citation_ids": [
+            "C1"
+          ]
+        },
+        {
+          "text": "Owen Miller added Jest tests for simultaneous booking requests and late payment confirmations, and tested that a simulated client clock change could not extend a reservation.",
+          "citation_ids": [
+            "C2",
+            "C3"
+          ]
+        }
+      ],
+      "seconds": 13.313,
+      "prediction": {
+        "answer": "Caleb Young added regression tests for leap years and payments due on bank holidays. Owen Miller added Jest tests for simultaneous booking requests and late payment confirmations, and tested that a simulated client clock change could not extend a reservation.",
+        "answerable": true,
+        "citations": [
+          {
+            "resume_id": "Caleb_Young",
+            "page": 1,
+            "quote": "Added regression tests for leap years and payments due on bank holidays.\nWorked with loan operations to document how a skipped payment affects the next\nstatement."
+          },
+          {
+            "resume_id": "Owen_Miller",
+            "page": 2,
+            "quote": "A simulated client clock change verified that a passenger could not extend a reservation by\nchanging the local time.\nOwen Miller\nPage 2 of 2"
+          },
+          {
+            "resume_id": "Owen_Miller",
+            "page": 1,
+            "quote": "Added Jest tests for simultaneous booking requests and late payment confirmations.\n•Wrote a support guide for releasing expired holds without changing paid reservations.\nCitybay Transit\nSoftware Engineering Intern / 5 months"
+          }
+        ]
+      },
+      "ranked_pages": [
+        [
+          "Owen_Miller",
+          2
+        ],
+        [
+          "Owen_Miller",
+          1
+        ],
+        [
+          "Caleb_Young",
+          1
+        ]
+      ],
+      "scores": {
+        "retrieval": {
+          "recall@3": 1.0,
+          "mrr": 0.5
+        },
+        "valid_citations": 2,
+        "citations": 3
+      },
+      "judge": {
+        "answer_correctness": 95,
+        "missing_facts": [],
+        "incorrect_facts": [],
+        "unsupported_claims": [],
+        "citation_evaluations": [
+          {
+            "citation_id": "C1",
+            "support": "supported"
+          },
+          {
+            "citation_id": "C2",
+            "support": "supported"
+          },
+          {
+            "citation_id": "C3",
+            "support": "supported"
+          }
+        ],
+        "justification": "Câu trả lời của mô hình hoàn toàn chính xác và đầy đủ, bao gồm cả thông tin bổ sung có trong hồ sơ của Owen Miller về việc kiểm thử thay đổi đồng hồ client."
+      },
+      "judge_seconds": 9.719
+    },
+    {
+      "id": "Q18",
+      "intent": "comparison",
+      "retrieval_timing": {
+        "retrieval_seconds": 0.032857,
+        "rerank_seconds": 0.876844,
+        "rerank_candidates": 13,
+        "chunk_limit_per_resume": 10,
+        "kept_counts": [
+          7,
+          6
+        ]
+      },
+      "claims": [
+        {
+          "text": "Both Olivia Bennett and Ryan Scott used RESTful APIs.",
+          "citation_ids": [
+            "C1",
+            "C2"
+          ]
+        },
+        {
+          "text": "Olivia Bennett built REST endpoints in C# with SQL Server for referral history.",
+          "citation_ids": [
+            "C3"
+          ]
+        },
+        {
+          "text": "Ryan Scott implemented a C# booking API with SQL Server that checked capacity before accepting a tour amendment.",
+          "citation_ids": [
+            "C4"
+          ]
+        }
+      ],
+      "seconds": 14.969,
+      "prediction": {
+        "answer": "Both Olivia Bennett and Ryan Scott used RESTful APIs. Olivia Bennett built REST endpoints in C# with SQL Server for referral history. Ryan Scott implemented a C# booking API with SQL Server that checked capacity before accepting a tour amendment.",
+        "answerable": true,
+        "citations": [
+          {
+            "resume_id": "Olivia_Bennett",
+            "page": 1,
+            "quote": "SKILLS\nJava\nDatabases\nC#\nTypeScript\nGit\nRESTful APIs\nContinuous Integration and\nDelivery\nOOP\nAzure\nSQL Server\nUnit Testing\nDocker\nAngular"
+          },
+          {
+            "resume_id": "Ryan_Scott",
+            "page": 1,
+            "quote": "Technologies\nDatabases, SQL Server, Git, RESTful APIs, TypeScript, OOP, Continuous Integration and Delivery,\nC#, Python, Unit Testing, JS, Angular"
+          },
+          {
+            "resume_id": "Olivia_Bennett",
+            "page": 1,
+            "quote": "calls to the scheduling desk by 21 percent.\nBuilt REST endpoints in C# with SQL Server for\nreferral history and tested delayed updates from\npartner clinics.\nHearthview Medical\nSoftware Developer\n11/2023 - 06/2024"
+          },
+          {
+            "resume_id": "Ryan_Scott",
+            "page": 1,
+            "quote": "Work experience\nGraykite Tours\nFull Stack Engineer / 07/2024 - 06/2026\nImplemented a C# booking API with SQL Server and checked capacity before accepting a tour\namendment."
+          }
+        ]
+      },
+      "ranked_pages": [
+        [
+          "Olivia_Bennett",
+          1
+        ],
+        [
+          "Ryan_Scott",
+          1
+        ]
+      ],
+      "scores": {
+        "retrieval": {
+          "recall@3": 1.0,
+          "mrr": 1.0
+        },
+        "valid_citations": 4,
+        "citations": 4
+      },
+      "judge": {
+        "answer_correctness": 100,
+        "missing_facts": [],
+        "incorrect_facts": [],
+        "unsupported_claims": [],
+        "citation_evaluations": [
+          {
+            "citation_id": "C1",
+            "support": "supported"
+          },
+          {
+            "citation_id": "C2",
+            "support": "supported"
+          },
+          {
+            "citation_id": "C3",
+            "support": "supported"
+          },
+          {
+            "citation_id": "C4",
+            "support": "supported"
+          }
+        ],
+        "justification": "Câu trả lời hoàn toàn chính xác, cung cấp đúng công nghệ và chức năng API của cả hai ứng dụng dựa trên các trích dẫn trong hồ sơ."
+      },
+      "judge_seconds": 6.797
+    },
+    {
+      "id": "Q19",
+      "intent": "comparison",
+      "retrieval_timing": {
+        "retrieval_seconds": 0.044423,
+        "rerank_seconds": 0.823099,
+        "rerank_candidates": 15,
+        "chunk_limit_per_resume": 10,
+        "kept_counts": [
+          7,
+          8
+        ]
+      },
+      "claims": [
+        {
+          "text": "Zoe Carter matched shipment quantities to outbound reservations.",
+          "citation_ids": [
+            "C1"
+          ]
+        },
+        {
+          "text": "Vivian Shah checked returned parcel labels against the carrier feed.",
+          "citation_ids": [
+            "C2"
+          ]
+        }
+      ],
+      "seconds": 13.812,
+      "prediction": {
+        "answer": "Zoe Carter matched shipment quantities to outbound reservations. Vivian Shah checked returned parcel labels against the carrier feed.",
+        "answerable": true,
+        "citations": [
+          {
+            "resume_id": "Zoe_Carter",
+            "page": 1,
+            "quote": "and reduced oversold orders by 27 percent.\nAdded contract tests for the carrier pickup feed and\nmatched shipment quantities to outbound\nreservations."
+          },
+          {
+            "resume_id": "Vivian_Shah",
+            "page": 1,
+            "quote": "and shortened checkout by nine seconds per sale.\nUsed Docker to replay store dispatch failures and\nchecked returned parcel labels against the carrier\nfeed."
+          }
+        ]
+      },
+      "ranked_pages": [
+        [
+          "Zoe_Carter",
+          1
+        ],
+        [
+          "Vivian_Shah",
+          1
+        ]
+      ],
+      "scores": {
+        "retrieval": {
+          "recall@3": 1.0,
+          "mrr": 1.0
+        },
+        "valid_citations": 2,
+        "citations": 2
+      },
+      "judge": {
+        "answer_correctness": 90,
+        "missing_facts": [
+          "Vivian replayed dispatch failures in Docker"
+        ],
+        "incorrect_facts": [],
+        "unsupported_claims": [],
+        "citation_evaluations": [
+          {
+            "citation_id": "C1",
+            "support": "supported"
+          },
+          {
+            "citation_id": "C2",
+            "support": "supported"
+          }
+        ],
+        "justification": "Câu trả lời đúng phần lớn nhưng thiếu chi tiết về việc Vivian dùng Docker để phát lại lỗi gửi hàng."
+      },
+      "judge_seconds": 6.75
+    },
+    {
+      "id": "Q20",
+      "intent": "comparison",
+      "retrieval_timing": {
+        "retrieval_seconds": 0.037014,
+        "rerank_seconds": 1.670527,
+        "rerank_candidates": 17,
+        "chunk_limit_per_resume": 10,
+        "kept_counts": [
+          8,
+          9
+        ]
+      },
+      "claims": [
+        {
+          "text": "Chloe Davis added resumable uploads and improved successful exports from 93 to 99 percent for large accounts.",
+          "citation_ids": [
+            "C1",
+            "C2"
+          ]
+        },
+        {
+          "text": "Aisha Khan cached popular size and color combinations in Redis, which cut PostgreSQL reads by 38 percent.",
+          "citation_ids": [
+            "C3"
+          ]
+        }
+      ],
+      "seconds": 23.0,
+      "prediction": {
+        "answer": "Chloe Davis added resumable uploads and improved successful exports from 93 to 99 percent for large accounts. Aisha Khan cached popular size and color combinations in Redis, which cut PostgreSQL reads by 38 percent.",
+        "answerable": true,
+        "citations": [
+          {
+            "resume_id": "Chloe_Davis",
+            "page": 1,
+            "quote": "EXPERIENCE\nRiverglass Cloud\nSoftware Engineer\nNovember 2024 - October 2026\nMaintained Python REST APIs for scheduled exports and\nrecorded each job state in PostgreSQL.\nAdded resumable uploads and improved successful"
+          },
+          {
+            "resume_id": "Chloe_Davis",
+            "page": 1,
+            "quote": "exports from 93 to 99 percent for large accounts.\nMoved pytest checks into GitHub Actions and built a\nDocker image for repeatable export tests."
+          },
+          {
+            "resume_id": "Aisha_Khan",
+            "page": 1,
+            "quote": "PROFESSIONAL BACKGROUND\nThimblecart\nBackend Engineer / 03/2025 - 06/2026\n•Developed Python REST APls in Django for product availability across 19 warehouses.\nCached popular size and color combinations in Redis and cut PostgreSQL reads by 38"
+          }
+        ]
+      },
+      "ranked_pages": [
+        [
+          "Aisha_Khan",
+          2
+        ],
+        [
+          "Chloe_Davis",
+          1
+        ],
+        [
+          "Aisha_Khan",
+          1
+        ]
+      ],
+      "scores": {
+        "retrieval": {
+          "recall@3": 1.0,
+          "mrr": 0.5
+        },
+        "valid_citations": 3,
+        "citations": 3
+      },
+      "judge": {
+        "answer_correctness": 100,
+        "missing_facts": [],
+        "incorrect_facts": [],
+        "unsupported_claims": [],
+        "citation_evaluations": [
+          {
+            "citation_id": "C1",
+            "support": "supported"
+          },
+          {
+            "citation_id": "C2",
+            "support": "supported"
+          },
+          {
+            "citation_id": "C3",
+            "support": "supported"
+          }
+        ],
+        "justification": "Câu trả lời hoàn toàn chính xác, đầy đủ các số liệu và hoàn toàn khớp với tài liệu tham khảo. Các trích dẫn cung cấp bằng chứng xác thực cho từng tuyên bố."
+      },
+      "judge_seconds": 8.156
+    },
+    {
+      "id": "Q21",
+      "intent": "comparison",
+      "retrieval_timing": {
+        "retrieval_seconds": 0.04218,
+        "rerank_seconds": 1.291238,
+        "rerank_candidates": 14,
+        "chunk_limit_per_resume": 10,
+        "kept_counts": [
+          5,
+          9
+        ]
+      },
+      "claims": [
+        {
+          "text": "Elena Rossi explicitly used PostgreSQL to build transfer APIs, and used the stack consisting of Python, FastAPI, and PostgreSQL.",
+          "citation_ids": [
+            "C1",
+            "C2"
+          ]
+        },
+        {
+          "text": "Julian Price lists PostgreSQL as a technical skill but does not mention building transfer APIs.",
+          "citation_ids": [
+            "C3",
+            "C4",
+            "C5"
+          ]
+        }
+      ],
+      "seconds": 14.938,
+      "prediction": {
+        "answer": "Elena Rossi explicitly used PostgreSQL to build transfer APIs, and used the stack consisting of Python, FastAPI, and PostgreSQL. Julian Price lists PostgreSQL as a technical skill but does not mention building transfer APIs.",
+        "answerable": true,
+        "citations": [
+          {
+            "resume_id": "Elena_Rossi",
+            "page": 1,
+            "quote": "EXPERIENCE\nSablepay Systems\nBackend Engineer / 2024-06 - 2026-07\nDesigned Python REST APIs for account transfers with FastAPI and PostgreSQL.\nMoved transfer checks into a single transaction and cut lock timeouts by 41 percent during"
+          },
+          {
+            "resume_id": "Elena_Rossi",
+            "page": 1,
+            "quote": "TECHNICAL SKILLS\nPostgreSQL, FastAPI, JavaScript, Git, Python, Java, Docker, REST APIs, CI/CD, Databases,\nOOP"
+          },
+          {
+            "resume_id": "Julian_Price",
+            "page": 1,
+            "quote": "TECHNICAL SKILLS\nUnit Testing, JUnit, REST APIs, Docker, Java, Elasticsearch, OOP, CI/CD, JavaScript, Python,\nPostgreSQL"
+          },
+          {
+            "resume_id": "Julian_Price",
+            "page": 1,
+            "quote": "EXPERIENCE\nHolloway Goods\nSoftware Engineer / 11/2025 - 10/2026\nImplemented spelling suggestions for product search using a curated list of common typing\nerrors."
+          },
+          {
+            "resume_id": "Julian_Price",
+            "page": 1,
+            "quote": "Compared results against 600 anonymized queries and fixed incorrect suggestions for brand\nnames.\nBuilt a review sheet that let the merchandising team approve spelling changes before\ndeployment."
+          }
+        ]
+      },
+      "ranked_pages": [
+        [
+          "Elena_Rossi",
+          2
+        ],
+        [
+          "Elena_Rossi",
+          1
+        ],
+        [
+          "Julian_Price",
+          1
+        ]
+      ],
+      "scores": {
+        "retrieval": {
+          "recall@3": 1.0,
+          "mrr": 0.5
+        },
+        "valid_citations": 5,
+        "citations": 5
+      },
+      "judge": {
+        "answer_correctness": 100,
+        "missing_facts": [],
+        "incorrect_facts": [],
+        "unsupported_claims": [],
+        "citation_evaluations": [
+          {
+            "citation_id": "C1",
+            "support": "supported"
+          },
+          {
+            "citation_id": "C2",
+            "support": "supported"
+          },
+          {
+            "citation_id": "C3",
+            "support": "supported"
+          },
+          {
+            "citation_id": "C4",
+            "support": "supported"
+          },
+          {
+            "citation_id": "C5",
+            "support": "supported"
+          }
+        ],
+        "justification": "Câu trả lời hoàn toàn chính xác và bám sát các thông tin từ CV của Elena Rossi và Julian Price."
+      },
+      "judge_seconds": 5.359
+    },
+    {
+      "id": "Q22",
+      "intent": "comparison",
+      "retrieval_timing": {
+        "retrieval_seconds": 0.042454,
+        "rerank_seconds": 2.319942,
+        "rerank_candidates": 19,
+        "chunk_limit_per_resume": 10,
+        "kept_counts": [
+          9,
+          10
+        ]
+      },
+      "claims": [
+        {
+          "text": "Sara Ibrahim demonstrates automated grading tests in a Docker-based CI/CD workflow.",
+          "citation_ids": [
+            "C1"
+          ]
+        },
+        {
+          "text": "Evan Brooks describes testing keyboard navigation, screen reader accessibility, and recovery flows for lesson planners and quizzes.",
+          "citation_ids": [
+            "C2",
+            "C3",
+            "C4",
+            "C5",
+            "C6"
+          ]
+        }
+      ],
+      "seconds": 14.937,
+      "prediction": {
+        "answer": "Sara Ibrahim demonstrates automated grading tests in a Docker-based CI/CD workflow. Evan Brooks describes testing keyboard navigation, screen reader accessibility, and recovery flows for lesson planners and quizzes.",
+        "answerable": true,
+        "citations": [
+          {
+            "resume_id": "Sara_Ibrahim",
+            "page": 1,
+            "quote": "lowered the longest wait from 12 to 4 seconds.\nAdded automated grading tests to a Docker-based CI/CD\nworkflow for every change to scoring rules.\nLogged the grading rule version alongside each"
+          },
+          {
+            "resume_id": "Evan_Brooks",
+            "page": 1,
+            "quote": "CAREER HISTORY\nElmboard Learning\nFull Stack Engineer\nApril 2025 - August 2026\nBuilt a lesson planner that saves unfinished quizzes\nlocally when a classroom loses its connection.\nWorked with six teachers to test keyboard navigation"
+          },
+          {
+            "resume_id": "Evan_Brooks",
+            "page": 1,
+            "quote": "after a connection failure.\nTested a recovery flow with 20 sample quizzes.\nReopening the lesson restored each unfinished\nresponse at the original question.\nEvan Brooks"
+          },
+          {
+            "resume_id": "Evan_Brooks",
+            "page": 2,
+            "quote": "Created a keyboard-only flashcard game for pairs of students. A teacher can upload a\nvocabulary list, change the time limit and download the results.\nI tested the navigation with the screen turned off and a screen reader enabled. The"
+          },
+          {
+            "resume_id": "Evan_Brooks",
+            "page": 2,
+            "quote": "first trial exposed a focus trap in the score dialog.\nI changed the keyboard order and repeated all six tasks with two classroom\nvolunteers.\nPage 2 of 2\nEvan Brooks"
+          },
+          {
+            "resume_id": "Evan_Brooks",
+            "page": 2,
+            "quote": "CAREER HISTORY (CONTINUED)\nLimehill Schools\nSoftware Engineering Intern / 7 months\nDesigned a practice quiz with keyboard shortcuts and wrote a recovery checklist for\nteachers."
+          }
+        ]
+      },
+      "ranked_pages": [
+        [
+          "Sara_Ibrahim",
+          1
+        ],
+        [
+          "Sara_Ibrahim",
+          2
+        ],
+        [
+          "Evan_Brooks",
+          1
+        ],
+        [
+          "Evan_Brooks",
+          2
+        ]
+      ],
+      "scores": {
+        "retrieval": {
+          "recall@3": 1.0,
+          "mrr": 1.0
+        },
+        "valid_citations": 3,
+        "citations": 6
+      },
+      "judge": {
+        "answer_correctness": 85,
+        "missing_facts": [],
+        "incorrect_facts": [],
+        "unsupported_claims": [],
+        "citation_evaluations": [
+          {
+            "citation_id": "C1",
+            "support": "supported"
+          },
+          {
+            "citation_id": "C2",
+            "support": "supported"
+          },
+          {
+            "citation_id": "C3",
+            "support": "supported"
+          },
+          {
+            "citation_id": "C4",
+            "support": "supported"
+          },
+          {
+            "citation_id": "C5",
+            "support": "supported"
+          },
+          {
+            "citation_id": "C6",
+            "support": "supported"
+          }
+        ],
+        "justification": "Câu trả lời dự đoán chính xác Sara Ibrahim thực hiện kiểm thử tự động trong Docker CI/CD và mô tả đúng các hoạt động kiểm thử của Evan Brooks dựa trên các trích dẫn."
+      },
+      "judge_seconds": 10.203
+    },
+    {
+      "id": "Q23",
+      "intent": "comparison",
+      "retrieval_timing": {
+        "retrieval_seconds": 0.037545,
+        "rerank_seconds": 1.466013,
+        "rerank_candidates": 14,
+        "chunk_limit_per_resume": 10,
+        "kept_counts": [
+          6,
+          8
+        ]
+      },
+      "claims": [
+        {
+          "text": "Jasper Reed explicitly used Java to implement REST APIs for tutor availability and returned times in the learner's local time zone.",
+          "citation_ids": [
+            "C1"
+          ]
+        },
+        {
+          "text": "Mateo Cruz explicitly used Python in Django to build REST APIs for a React dashboard that tracks delayed parcels.",
+          "citation_ids": [
+            "C2"
+          ]
+        }
+      ],
+      "seconds": 15.625,
+      "prediction": {
+        "answer": "Jasper Reed explicitly used Java to implement REST APIs for tutor availability and returned times in the learner's local time zone. Mateo Cruz explicitly used Python in Django to build REST APIs for a React dashboard that tracks delayed parcels.",
+        "answerable": true,
+        "citations": [
+          {
+            "resume_id": "Jasper_Reed",
+            "page": 1,
+            "quote": "Employment History\nBookpine Tutors\nBackend Engineer / 12/2024 - 11/2026\nImplemented Java REST APls for tutor availability and returned times in the learner's local time\nzone."
+          },
+          {
+            "resume_id": "Mateo_Cruz",
+            "page": 1,
+            "quote": "PROFESSIONAL BACKGROUND\nCobalt Couriers\nFull Stack Engineer / 2025-01 - 2026-05\nBuilt Python REST APIs in Django for a React dashboard that tracks delayed parcels."
+          }
+        ]
+      },
+      "ranked_pages": [
+        [
+          "Mateo_Cruz",
+          1
+        ],
+        [
+          "Mateo_Cruz",
+          2
+        ],
+        [
+          "Jasper_Reed",
+          1
+        ]
+      ],
+      "scores": {
+        "retrieval": {
+          "recall@3": 1.0,
+          "mrr": 1.0
+        },
+        "valid_citations": 2,
+        "citations": 2
+      },
+      "judge": {
+        "answer_correctness": 100,
+        "missing_facts": [],
+        "incorrect_facts": [],
+        "unsupported_claims": [],
+        "citation_evaluations": [
+          {
+            "citation_id": "C1",
+            "support": "supported"
+          },
+          {
+            "citation_id": "C2",
+            "support": "supported"
+          }
+        ],
+        "justification": "Câu trả lời hoàn toàn chính xác, đầy đủ và được hỗ trợ hoàn toàn bởi các tài liệu trích dẫn. Jasper dùng Java cho REST API quản lý lịch gia sư, Mateo dùng Python/Django cho REST API theo dõi bưu kiện chậm trễ."
+      },
+      "judge_seconds": 4.485
+    },
+    {
+      "id": "Q24",
+      "intent": "comparison",
+      "retrieval_timing": {
+        "retrieval_seconds": 0.038935,
+        "rerank_seconds": 1.891132,
+        "rerank_candidates": 17,
+        "chunk_limit_per_resume": 10,
+        "kept_counts": [
+          10,
+          7
+        ]
+      },
+      "seconds": 15.781,
+      "prediction": {
+        "answer": "I could not find enough information in the resumes to answer.",
+        "citations": [],
+        "answerable": false
+      },
+      "ranked_pages": [
+        [
+          "Grace_Kim",
+          1
+        ],
+        [
+          "Priya_Nair",
+          2
+        ],
+        [
+          "Priya_Nair",
+          1
+        ]
+      ],
+      "scores": {
+        "retrieval": {
+          "recall@3": 1.0,
+          "mrr": 1.0
+        },
+        "valid_citations": 0,
+        "citations": 0
+      },
+      "judge": {
+        "answer_correctness": 0,
+        "missing_facts": [
+          "Grace gives a concrete example using Docker to test access across tenants by packaging pytest checks.",
+          "Priya lists Docker and describes a Java service consuming Kafka events for settlement reconciliation."
+        ],
+        "incorrect_facts": [
+          "The model falsely claimed there was not enough information in the resumes to answer."
+        ],
+        "unsupported_claims": [],
+        "citation_evaluations": [],
+        "justification": "Ứng viên đã từ chối trả lời dù thông tin có sẵn trong hồ sơ của cả hai ứng viên."
+      },
+      "judge_seconds": 10.844
+    },
+    {
+      "id": "Q25",
+      "intent": "comparison",
+      "retrieval_timing": {
+        "retrieval_seconds": 0.048323,
+        "rerank_seconds": 2.435199,
+        "rerank_candidates": 17,
+        "chunk_limit_per_resume": 10,
+        "kept_counts": [
+          10,
+          7
+        ]
+      },
+      "claims": [
+        {
+          "text": "Kai Nguyen's experience is more directly relevant because they wrote a Python importer for depot manifests from three carriers with different date formats and preserved original local dates alongside converted values.",
+          "citation_ids": [
+            "C1",
+            "C2"
+          ]
+        },
+        {
+          "text": "Henry Adams handled transaction exports, card replacement shipments, and branch deposit totals involving currencies and settlement dates rather than integrating carrier feeds with inconsistent dates.",
+          "citation_ids": [
+            "C3",
+            "C4",
+            "C5"
+          ]
+        }
+      ],
+      "seconds": 21.203,
+      "prediction": {
+        "answer": "Kai Nguyen's experience is more directly relevant because they wrote a Python importer for depot manifests from three carriers with different date formats and preserved original local dates alongside converted values. Henry Adams handled transaction exports, card replacement shipments, and branch deposit totals involving currencies and settlement dates rather than integrating carrier feeds with inconsistent dates.",
+        "answerable": true,
+        "citations": [
+          {
+            "resume_id": "Kai_Nguyen",
+            "page": 1,
+            "quote": "WORK HISTORY\nPinebox Dispatch\nSoftware Engineer\nNovember 2024 - May 2026\nWrote a Python importer for depot manifests from\nthree carriers with different date formats.\nSeparated invalid rows into a review file so a single"
+          },
+          {
+            "resume_id": "Kai_Nguyen",
+            "page": 1,
+            "quote": "the parsed value side by side. Depot staff could\ncorrect the date without uploading the whole file\nagain.\nAdded a per-carrier reconciliation report with\naccepted, rejected and corrected row counts. I used"
+          },
+          {
+            "resume_id": "Henry_Adams",
+            "page": 2,
+            "quote": "Projects\nLedger Ferry\nImports transaction exports from two file formats. A dry run lists invalid amounts and\nunknown currency codes.\nI added sample files with repeated headers and a partially written final line. A"
+          },
+          {
+            "resume_id": "Henry_Adams",
+            "page": 2,
+            "quote": "rejected file leaves the database untouched, so an operator can fix the original\namounts and retry the import.\nDispatch Ledger\nMatched card replacement shipments to carrier receipts using a Go service and"
+          },
+          {
+            "resume_id": "Henry_Adams",
+            "page": 2,
+            "quote": "Created a month-end checker that compares branch deposit totals to settlement\nbatches. The report groups differences by currency and posting date.\nI tested the reconciliation on a holiday weekend when deposits appeared in the"
+          }
+        ]
+      },
+      "ranked_pages": [
+        [
+          "Kai_Nguyen",
+          2
+        ],
+        [
+          "Henry_Adams",
+          2
+        ],
+        [
+          "Kai_Nguyen",
+          1
+        ],
+        [
+          "Henry_Adams",
+          1
+        ]
+      ],
+      "scores": {
+        "retrieval": {
+          "recall@3": 1.0,
+          "mrr": 0.5
+        },
+        "valid_citations": 5,
+        "citations": 5
+      },
+      "judge": {
+        "answer_correctness": 95,
+        "missing_facts": [],
+        "incorrect_facts": [],
+        "unsupported_claims": [],
+        "citation_evaluations": [
+          {
+            "citation_id": "C1",
+            "support": "supported"
+          },
+          {
+            "citation_id": "C2",
+            "support": "supported"
+          },
+          {
+            "citation_id": "C3",
+            "support": "supported"
+          },
+          {
+            "citation_id": "C4",
+            "support": "supported"
+          },
+          {
+            "citation_id": "C5",
+            "support": "supported"
+          }
+        ],
+        "justification": "Câu trả lời đánh giá chính xác và đầy đủ kinh nghiệm của hai ứng viên, đối chiếu tốt với yêu cầu tích hợp nguồn dữ liệu từ nhà vận chuyển có định dạng ngày tháng khác nhau."
+      },
+      "judge_seconds": 7.046
+    },
+    {
+      "id": "Q26",
+      "intent": "job_matching",
+      "retrieval_timing": {
+        "retrieval_seconds": 0.366433,
+        "rerank_seconds": 19.256206,
+        "rerank_candidates": 29,
+        "chunk_limit_per_resume": 2,
+        "kept_counts": [
+          2,
+          2,
+          2
+        ]
+      },
+      "claims": [
+        {
+          "text": "Sofia Reyes explicitly integrated tests into CI/CD by adding unit tests for split refunds and running them in Docker as part of the CI/CD pipeline.",
+          "citation_ids": [
+            "C1"
+          ]
+        },
+        {
+          "text": "Sara Ibrahim explicitly integrated tests into CI/CD by adding automated grading tests to a Docker-based CI/CD workflow for every change to scoring rules.",
+          "citation_ids": [
+            "C2"
+          ]
+        },
+        {
+          "text": "Hannah Park does not mention integrating tests into CI/CD in the provided evidence.",
+          "citation_ids": [
+            "C3",
+            "C4",
+            "C5"
+          ]
+        }
+      ],
+      "seconds": 31.297,
+      "prediction": {
+        "answer": "Sofia Reyes explicitly integrated tests into CI/CD by adding unit tests for split refunds and running them in Docker as part of the CI/CD pipeline. Sara Ibrahim explicitly integrated tests into CI/CD by adding automated grading tests to a Docker-based CI/CD workflow for every change to scoring rules. Hannah Park does not mention integrating tests into CI/CD in the provided evidence.",
+        "answerable": true,
+        "citations": [
+          {
+            "resume_id": "Sofia_Reyes",
+            "page": 1,
+            "quote": "Cut the median refund review time from 18 to 11 minutes\nby showing order history beside each claim.\nAdded unit tests for split refunds and ran them in Docker\nas part of the CI/CD pipeline.\nCalico Commerce\nSoftware Developer"
+          },
+          {
+            "resume_id": "Sara_Ibrahim",
+            "page": 1,
+            "quote": "lowered the longest wait from 12 to 4 seconds.\nAdded automated grading tests to a Docker-based CI/CD\nworkflow for every change to scoring rules.\nLogged the grading rule version alongside each"
+          },
+          {
+            "resume_id": "Hannah_Park",
+            "page": 1,
+            "quote": "CREDENTIALS\nProfessional Scrum Master\n-\nScrum.org, 2026\nAWS Certified Developer -\nAssociate\nAmazon Web Services, 2024\nHannah Park"
+          },
+          {
+            "resume_id": "Hannah_Park",
+            "page": 2,
+            "quote": " shortfall in minutes for every failed transfer.\nDisruption Desk\nBuilt a small dashboard for agents handling passengers on delayed connections. I grouped\nflights by onward destination and displayed the last provider response."
+          },
+          {
+            "resume_id": "Hannah_Park",
+            "page": 2,
+            "quote": "During a simulated feed outage, the dashboard retained the last known departure time and\nshowed its age.\nPage 2 of 2\nHannah Park"
+          }
+        ]
+      },
+      "ranked_pages": [
+        [
+          "Sara_Ibrahim",
+          1
+        ],
+        [
+          "Sofia_Reyes",
+          1
+        ],
+        [
+          "Hannah_Park",
+          1
+        ],
+        [
+          "Hannah_Park",
+          2
+        ],
+        [
+          "Sara_Ibrahim",
+          2
+        ],
+        [
+          "Sofia_Reyes",
+          2
+        ]
+      ],
+      "scores": {
+        "retrieval": {
+          "recall@3": 1.0,
+          "mrr": 1.0
+        },
+        "valid_citations": 3,
+        "citations": 5
+      },
+      "judge": {
+        "answer_correctness": 100,
+        "missing_facts": [],
+        "incorrect_facts": [],
+        "unsupported_claims": [],
+        "citation_evaluations": [
+          {
+            "citation_id": "C1",
+            "support": "supported"
+          },
+          {
+            "citation_id": "C2",
+            "support": "supported"
+          },
+          {
+            "citation_id": "C3",
+            "support": "supported"
+          },
+          {
+            "citation_id": "C4",
+            "support": "supported"
+          },
+          {
+            "citation_id": "C5",
+            "support": "supported"
+          }
+        ],
+        "justification": "Câu trả lời chính xác, đầy đủ và bám sát các đoạn trích dẫn. Sofia và Sara có tích hợp CI/CD trong khi Hannah không đề cập đến việc này."
+      },
+      "judge_seconds": 7.704
+    },
+    {
+      "id": "Q27",
+      "intent": "comparison",
+      "retrieval_timing": {
+        "retrieval_seconds": 0.108348,
+        "rerank_seconds": 7.354322,
+        "rerank_candidates": 18,
+        "chunk_limit_per_resume": 10,
+        "kept_counts": [
+          8,
+          10
+        ]
+      },
+      "claims": [
+        {
+          "text": "Mateo Cruz has direct experience flagging delayed parcels at a depot, highlighting parcels waiting over 48 hours.",
+          "citation_ids": [
+            "C1",
+            "C2",
+            "C3"
+          ]
+        },
+        {
+          "text": "Ruby Patel's CV does not mention flagging delayed parcels at a depot with a specific threshold, focusing instead on vehicle tracking, missing position updates, and stationary location updates.",
+          "citation_ids": [
+            "C4",
+            "C5",
+            "C6",
+            "C7"
+          ]
+        }
+      ],
+      "seconds": 14.328,
+      "prediction": {
+        "answer": "Mateo Cruz has direct experience flagging delayed parcels at a depot, highlighting parcels waiting over 48 hours. Ruby Patel's CV does not mention flagging delayed parcels at a depot with a specific threshold, focusing instead on vehicle tracking, missing position updates, and stationary location updates.",
+        "answerable": true,
+        "citations": [
+          {
+            "resume_id": "Mateo_Cruz",
+            "page": 1,
+            "quote": "PROFESSIONAL BACKGROUND\nCobalt Couriers\nFull Stack Engineer / 2025-01 - 2026-05\nBuilt Python REST APIs in Django for a React dashboard that tracks delayed parcels."
+          },
+          {
+            "resume_id": "Mateo_Cruz",
+            "page": 1,
+            "quote": "Added a PostgreSQL query to group open cases by depot and highlight parcels waiting over 48\nhours.\nRan automated Django tests in Docker to verify that a late pickup scan could not reopen a\ndelivered shipment."
+          },
+          {
+            "resume_id": "Mateo_Cruz",
+            "page": 1,
+            "quote": "OVERVIEW\nFull Stack Engineer with 2 years of experience in Logistics. I build simple dispatch interfaces that\nhelp depot teams prioritize delayed packages."
+          },
+          {
+            "resume_id": "Ruby_Patel",
+            "page": 2,
+            "quote": "from a vehicle that has actually stopped moving.\nA route operator used the replay to confirm a device fault without calling the driver.\nDepot Signal\nConnected a carrier feed to a depot dashboard. Each event has a vehicle identifier"
+          },
+          {
+            "resume_id": "Ruby_Patel",
+            "page": 2,
+            "quote": "EXPERIENCE (CONTINUED)\nQuayside Fleet\nJunior Developer / 05/2025 - 12/2025\nBuilt a route history screen and a SQL Server report for missing position updates.\nFlagged trips with missing departure coordinates and traced outages to a fleet of"
+          },
+          {
+            "resume_id": "Ruby_Patel",
+            "page": 1,
+            "quote": "EXPERIENCE\nRedfern Haulage\nSoftware Engineer\n01/2026 - 11/2026\nBuilt REST APIs in C# to report vehicle positions from 850\ndelivery vans.\nReduced mobile data usage by 36 percent by filtering\nstationary location updates before upload."
+          },
+          {
+            "resume_id": "Ruby_Patel",
+            "page": 1,
+            "quote": "Built Python REST APIs for fleet history in PostgreSQL\nand ran automated integration tests in Docker through\nCI/CD.\nWorked with dispatchers to define when a stopped vehicle\nshould trigger an exception. We excluded scheduled"
+          }
+        ]
+      },
+      "ranked_pages": [
+        [
+          "Ruby_Patel",
+          2
+        ],
+        [
+          "Ruby_Patel",
+          1
+        ],
+        [
+          "Mateo_Cruz",
+          2
+        ],
+        [
+          "Mateo_Cruz",
+          1
+        ]
+      ],
+      "scores": {
+        "retrieval": {
+          "recall@3": 0.5,
+          "mrr": 1.0
+        },
+        "valid_citations": 5,
+        "citations": 7
+      },
+      "judge": {
+        "answer_correctness": 85,
+        "missing_facts": [
+          "Ruby Patel's tool threshold (five minutes) was missed in the predicted answer."
+        ],
+        "incorrect_facts": [],
+        "unsupported_claims": [],
+        "citation_evaluations": [
+          {
+            "citation_id": "C1",
+            "support": "supported"
+          },
+          {
+            "citation_id": "C2",
+            "support": "supported"
+          },
+          {
+            "citation_id": "C3",
+            "support": "supported"
+          },
+          {
+            "citation_id": "C4",
+            "support": "supported"
+          },
+          {
+            "citation_id": "C5",
+            "support": "supported"
+          },
+          {
+            "citation_id": "C6",
+            "support": "supported"
+          },
+          {
+            "citation_id": "C7",
+            "support": "supported"
+          }
+        ],
+        "justification": "Câu trả lời dự đoán đã xác định chính xác Mateo Cruz có kinh nghiệm gắn cờ bưu kiện chậm trễ ở kho và ngưỡng 48 giờ của anh ấy, đồng thời phân tích đúng về Ruby Patel dựa trên các trích dẫn được cung cấp, tuy nhiên lại bỏ sót ngưỡng 5 phút của Ruby Patel so với đáp án tham khảo."
+      },
+      "judge_seconds": 7.078
+    },
+    {
+      "id": "Q28",
+      "intent": "comparison",
+      "retrieval_timing": {
+        "retrieval_seconds": 0.119692,
+        "rerank_seconds": 6.967319,
+        "rerank_candidates": 19,
+        "chunk_limit_per_resume": 10,
+        "kept_counts": [
+          9,
+          10
+        ]
+      },
+      "claims": [
+        {
+          "text": "Elena Rossi built a local FastAPI simulator for bank callbacks that allows testers to delay a response or repeat it.",
+          "citation_ids": [
+            "C1"
+          ]
+        },
+        {
+          "text": "Finn Taylor built a local simulator that posts sample messages to a development inbox, records delivery times, and lets a tester replay messages that timed out, as well as writing pytest checks for partner retries.",
+          "citation_ids": [
+            "C2",
+            "C3"
+          ]
+        }
+      ],
+      "seconds": 14.016,
+      "prediction": {
+        "answer": "Elena Rossi built a local FastAPI simulator for bank callbacks that allows testers to delay a response or repeat it. Finn Taylor built a local simulator that posts sample messages to a development inbox, records delivery times, and lets a tester replay messages that timed out, as well as writing pytest checks for partner retries.",
+        "answerable": true,
+        "citations": [
+          {
+            "resume_id": "Elena_Rossi",
+            "page": 2,
+            "quote": "Built a local FastAPI simulator for bank callbacks. Testers can delay a response,\nrepeat it or return a temporary rejection.\nI included a trace viewer that shows each callback beside the resulting transfer"
+          },
+          {
+            "resume_id": "Finn_Taylor",
+            "page": 2,
+            "quote": "timestamp on a customer reply had made several tickets look overdue, so I\nseparated those replies from response-time calculations.\nInbox Replay\nBuilt a local simulator that posts sample messages to a development inbox at a"
+          },
+          {
+            "resume_id": "Finn_Taylor",
+            "page": 1,
+            "quote": "staff could reproduce import issues offline.\nWrote pytest checks for partner retries and ran them\nin Docker on every merge through Cl/CD.\nCrossroad Apps\nSoftware Engineering Intern\nOctober 2024 - April 2025"
+          }
+        ]
+      },
+      "ranked_pages": [
+        [
+          "Finn_Taylor",
+          2
+        ],
+        [
+          "Elena_Rossi",
+          2
+        ],
+        [
+          "Elena_Rossi",
+          1
+        ],
+        [
+          "Finn_Taylor",
+          1
+        ]
+      ],
+      "scores": {
+        "retrieval": {
+          "recall@3": 1.0,
+          "mrr": 1.0
+        },
+        "valid_citations": 2,
+        "citations": 3
+      },
+      "judge": {
+        "answer_correctness": 60,
+        "missing_facts": [
+          "Finn Taylor's contribution regarding carrier retries and a stable event key to suppress duplicate notifications was omitted."
+        ],
+        "incorrect_facts": [
+          "Finn Taylor's description includes inaccurate details about recording delivery times not found in his CV for that simulator."
+        ],
+        "unsupported_claims": [],
+        "citation_evaluations": [
+          {
+            "citation_id": "C1",
+            "support": "supported"
+          },
+          {
+            "citation_id": "C2",
+            "support": "partial"
+          },
+          {
+            "citation_id": "C3",
+            "support": "supported"
+          }
+        ],
+        "justification": "Elena Rossi's contribution is correctly identified and supported. However, Finn Taylor's part inaccurately describes his simulator and misses the key reference detail about handling duplicate notifications through stable event keys."
+      },
+      "judge_seconds": 5.375
+    },
+    {
+      "id": "Q29",
+      "intent": "job_matching",
+      "retrieval_timing": {
+        "retrieval_seconds": 0.35387,
+        "rerank_seconds": 10.3444,
+        "rerank_candidates": 18,
+        "chunk_limit_per_resume": 10,
+        "kept_counts": [
+          10,
+          8
+        ]
+      },
+      "claims": [
+        {
+          "text": "Hannah Park demonstrates the transferability of her Python API and PostgreSQL work by building Python REST APIs that expose flight disruption data stored in PostgreSQL to airport support teams, and she achieved a measured improvement by reducing stale quotes by 32 percent over eight weeks.",
+          "citation_ids": [
+            "C1",
+            "C2"
+          ]
+        },
+        {
+          "text": "Chloe Davis demonstrates the transferability of her Python API and PostgreSQL work by maintaining Python REST APIs for scheduled exports and recording each job state in PostgreSQL, and she achieved a measured improvement by increasing successful exports from 93 to 99 percent for large accounts.",
+          "citation_ids": [
+            "C3"
+          ]
+        }
+      ],
+      "seconds": 20.859,
+      "prediction": {
+        "answer": "Hannah Park demonstrates the transferability of her Python API and PostgreSQL work by building Python REST APIs that expose flight disruption data stored in PostgreSQL to airport support teams, and she achieved a measured improvement by reducing stale quotes by 32 percent over eight weeks. Chloe Davis demonstrates the transferability of her Python API and PostgreSQL work by maintaining Python REST APIs for scheduled exports and recording each job state in PostgreSQL, and she achieved a measured improvement by increasing successful exports from 93 to 99 percent for large accounts.",
+        "answerable": true,
+        "citations": [
+          {
+            "resume_id": "Hannah_Park",
+            "page": 1,
+            "quote": "EXPERIENCE\nKiteway Travel\nSoftware Engineer\nAugust 2025 - August 2026\nBuilt Python REST APls that expose flight disruption data\nstored in PostgreSQL to airport support teams.\nMoved fare refreshes into Airflow and reduced stale quotes"
+          },
+          {
+            "resume_id": "Hannah_Park",
+            "page": 1,
+            "quote": "by 32 percent over eight weeks.\nRan pytest contract tests in Docker against recorded\nresponses from three fare providers.\nTrailmark Trips\nJunior Developer\nSeptember 2024 - July 2025\nCreated a fare comparison job and added alerts for"
+          },
+          {
+            "resume_id": "Chloe_Davis",
+            "page": 1,
+            "quote": "EXPERIENCE\nRiverglass Cloud\nSoftware Engineer\nNovember 2024 - October 2026\nMaintained Python REST APIs for scheduled exports and\nrecorded each job state in PostgreSQL.\nAdded resumable uploads and improved successful"
+          }
+        ]
+      },
+      "ranked_pages": [
+        [
+          "Hannah_Park",
+          2
+        ],
+        [
+          "Chloe_Davis",
+          1
+        ],
+        [
+          "Hannah_Park",
+          1
+        ]
+      ],
+      "scores": {
+        "retrieval": {
+          "recall@3": 1.0,
+          "mrr": 0.5
+        },
+        "valid_citations": 3,
+        "citations": 3
+      },
+      "judge": {
+        "answer_correctness": 100,
+        "missing_facts": [],
+        "incorrect_facts": [],
+        "unsupported_claims": [],
+        "citation_evaluations": [
+          {
+            "citation_id": "C1",
+            "support": "supported"
+          },
+          {
+            "citation_id": "C2",
+            "support": "supported"
+          },
+          {
+            "citation_id": "C3",
+            "support": "supported"
+          }
+        ],
+        "justification": "Câu trả lời chính xác, đầy đủ và các trích dẫn đều hỗ trợ hoàn toàn cho các thông tin được đưa ra về cả hai ứng viên."
+      },
+      "judge_seconds": 9.078
+    },
+    {
+      "id": "Q30",
+      "intent": "job_matching",
+      "retrieval_timing": {
+        "retrieval_seconds": 1.004675,
+        "rerank_seconds": 70.409462,
+        "rerank_candidates": 232,
+        "chunk_limit_per_resume": 2,
+        "kept_counts": [
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2
+        ]
+      },
+      "claims": [
+        {
+          "text": "Maya Chen is the closest match, having built shipment tracking REST APIs in Python with FastAPI and PostgreSQL, added idempotency keys to carrier webhooks reducing duplicate delivery alerts from 46 to 3 per week, and created a replay test to reproduce a late pickup scan moving a delivered parcel back into transit with a regression test.",
+          "citation_ids": [
+            "C1",
+            "C2",
+            "C3"
+          ]
+        }
+      ],
+      "seconds": 80.516,
+      "prediction": {
+        "answer": "Maya Chen is the closest match, having built shipment tracking REST APIs in Python with FastAPI and PostgreSQL, added idempotency keys to carrier webhooks reducing duplicate delivery alerts from 46 to 3 per week, and created a replay test to reproduce a late pickup scan moving a delivered parcel back into transit with a regression test.",
+        "answerable": true,
+        "citations": [
+          {
+            "resume_id": "Maya_Chen",
+            "page": 1,
+            "quote": "Employment History\nHarborline Freight\nBackend Engineer / 06/2025 - 09/2026\nBuilt shipment tracking REST APIs in Python with FastAPI and PostgreSQL for 38 distribution\nhubs."
+          },
+          {
+            "resume_id": "Maya_Chen",
+            "page": 1,
+            "quote": "Added idempotency keys to carrier webhooks. Duplicate delivery alerts fell from 46 to 3 per week.\nRan pytest integration tests in Docker against a sandbox that replayed carrier messages.\nCreekside Routing"
+          },
+          {
+            "resume_id": "Maya_Chen",
+            "page": 2,
+            "quote": "A replay uncovered a case where a late pickup scan moved a delivered parcel back\ninto transit. I added a regression test for that sequence.\nCold Chain Watch"
+          }
+        ]
+      },
+      "ranked_pages": [
+        [
+          "Maya_Chen",
+          1
+        ],
+        [
+          "Maya_Chen",
+          2
+        ],
+        [
+          "Finn_Taylor",
+          2
+        ],
+        [
+          "Mateo_Cruz",
+          1
+        ],
+        [
+          "Zoe_Carter",
+          1
+        ],
+        [
+          "Vivian_Shah",
+          1
+        ],
+        [
+          "Hannah_Park",
+          1
+        ],
+        [
+          "Ruby_Patel",
+          1
+        ],
+        [
+          "Owen_Miller",
+          1
+        ],
+        [
+          "Kai_Nguyen",
+          2
+        ],
+        [
+          "Kai_Nguyen",
+          1
+        ],
+        [
+          "Mateo_Cruz",
+          2
+        ],
+        [
+          "Ruby_Patel",
+          2
+        ],
+        [
+          "Finn_Taylor",
+          1
+        ],
+        [
+          "Amara_Okafor",
+          1
+        ],
+        [
+          "Chloe_Davis",
+          1
+        ],
+        [
+          "Henry_Adams",
+          2
+        ],
+        [
+          "Noah_Rivera",
+          1
+        ],
+        [
+          "Henry_Adams",
+          1
+        ],
+        [
+          "Lucas_Martin",
+          1
+        ],
+        [
+          "Sofia_Reyes",
+          1
+        ],
+        [
+          "Theo_Grant",
+          1
+        ],
+        [
+          "Miles_Kelly",
+          1
+        ],
+        [
+          "Aisha_Khan",
+          1
+        ],
+        [
+          "Theo_Grant",
+          2
+        ],
+        [
+          "Aisha_Khan",
+          2
+        ],
+        [
+          "Priya_Nair",
+          2
+        ],
+        [
+          "Evan_Brooks",
+          1
+        ],
+        [
+          "Jasper_Reed",
+          1
+        ],
+        [
+          "Elena_Rossi",
+          1
+        ],
+        [
+          "Caleb_Young",
+          1
+        ],
+        [
+          "Hannah_Park",
+          2
+        ],
+        [
+          "Ryan_Scott",
+          1
+        ],
+        [
+          "Priya_Nair",
+          1
+        ],
+        [
+          "Olivia_Bennett",
+          1
+        ],
+        [
+          "Grace_Kim",
+          1
+        ],
+        [
+          "Evan_Brooks",
+          2
+        ],
+        [
+          "Julian_Price",
+          1
+        ],
+        [
+          "Liam_Foster",
+          1
+        ],
+        [
+          "Sofia_Reyes",
+          2
+        ],
+        [
+          "Sara_Ibrahim",
+          1
+        ],
+        [
+          "Sara_Ibrahim",
+          2
+        ],
+        [
+          "Alice_Stone",
+          1
+        ],
+        [
+          "Elena_Rossi",
+          2
+        ],
+        [
+          "Owen_Miller",
+          2
+        ]
+      ],
+      "scores": {
+        "retrieval": {
+          "recall@3": 1.0,
+          "mrr": 1.0
+        },
+        "valid_citations": 3,
+        "citations": 3
+      },
+      "judge": {
+        "answer_correctness": 100,
+        "missing_facts": [],
+        "incorrect_facts": [],
+        "unsupported_claims": [],
+        "citation_evaluations": [
+          {
+            "citation_id": "C1",
+            "support": "supported"
+          },
+          {
+            "citation_id": "C2",
+            "support": "supported"
+          },
+          {
+            "citation_id": "C3",
+            "support": "supported"
+          }
+        ],
+        "justification": "Câu trả lời của mô hình hoàn toàn chính xác, đầy đủ và được hỗ trợ đầy đủ bởi các trích dẫn từ CV của ứng viên Maya Chen."
+      },
+      "judge_seconds": 8.719
+    },
+    {
+      "id": "Q31",
+      "intent": "single_candidate",
+      "retrieval_timing": {
+        "retrieval_seconds": 0.036117,
+        "rerank_seconds": 1.179126,
+        "rerank_candidates": 10,
+        "chunk_limit_per_resume": 10,
+        "kept_counts": [
+          10
+        ]
+      },
+      "seconds": 14.906,
+      "prediction": {
+        "answer": "I could not find enough information in the resumes to answer.",
+        "citations": [],
+        "answerable": false
+      },
+      "ranked_pages": [
+        [
+          "Kai_Nguyen",
+          2
+        ],
+        [
+          "Kai_Nguyen",
+          1
+        ]
+      ],
+      "scores": {
+        "correct_refusal": true
+      }
+    },
+    {
+      "id": "Q32",
+      "intent": "single_candidate",
+      "retrieval_timing": {
+        "retrieval_seconds": 0.031791,
+        "rerank_seconds": 0.277941,
+        "rerank_candidates": 6,
+        "chunk_limit_per_resume": 10,
+        "kept_counts": [
+          6
+        ]
+      },
+      "seconds": 13.828,
+      "prediction": {
+        "answer": "I could not find enough information in the resumes to answer.",
+        "citations": [],
+        "answerable": false
+      },
+      "ranked_pages": [
+        [
+          "Liam_Foster",
+          1
+        ]
+      ],
+      "scores": {
+        "correct_refusal": true
+      }
+    },
+    {
+      "id": "Q33",
+      "intent": "single_candidate",
+      "retrieval_timing": {
+        "retrieval_seconds": 0.028644,
+        "rerank_seconds": 0.309908,
+        "rerank_candidates": 7,
+        "chunk_limit_per_resume": 10,
+        "kept_counts": [
+          7
+        ]
+      },
+      "seconds": 15.843,
+      "prediction": {
+        "answer": "I could not find enough information in the resumes to answer.",
+        "citations": [],
+        "answerable": false
+      },
+      "ranked_pages": [
+        [
+          "Zoe_Carter",
+          1
+        ]
+      ],
+      "scores": {
+        "correct_refusal": true
+      }
+    },
+    {
+      "id": "Q34",
+      "intent": "single_candidate",
+      "retrieval_timing": {
+        "retrieval_seconds": 0.038229,
+        "rerank_seconds": 0.385481,
+        "rerank_candidates": 7,
+        "chunk_limit_per_resume": 10,
+        "kept_counts": [
+          7
+        ]
+      },
+      "seconds": 21.719,
+      "prediction": {
+        "answer": "I could not find enough information in the resumes to answer.",
+        "citations": [],
+        "answerable": false
+      },
+      "ranked_pages": [
+        [
+          "Grace_Kim",
+          1
+        ]
+      ],
+      "scores": {
+        "correct_refusal": true
+      }
+    },
+    {
+      "id": "Q35",
+      "intent": "single_candidate",
+      "retrieval_timing": {
+        "retrieval_seconds": 0.033296,
+        "rerank_seconds": 1.284464,
+        "rerank_candidates": 10,
+        "chunk_limit_per_resume": 10,
+        "kept_counts": [
+          10
+        ]
+      },
+      "seconds": 15.078,
+      "prediction": {
+        "answer": "I could not find enough information in the resumes to answer.",
+        "citations": [],
+        "answerable": false
+      },
+      "ranked_pages": [
+        [
+          "Finn_Taylor",
+          2
+        ],
+        [
+          "Finn_Taylor",
+          1
+        ]
+      ],
+      "scores": {
+        "correct_refusal": true
+      }
+    }
+  ],
+  "judge": {
+    "model": "gemini-3.5-flash-lite",
+    "score_range": [
+      0,
+      100
+    ],
+    "temperature": 0,
+    "prompt_sha256": "d3ccd3f62522645f7e461ca0a30f67ab0117c82bcfe4c89f287e834daced87e0",
+    "questions": 30,
+    "usage": {
+      "calls": 30,
+      "input_tokens": 28500,
+      "output_tokens": 5080,
+      "estimated_usd": 0.02125
+    },
+    "input_signature": "de3cab32ab441125596fd75b6d6b6cda8413f7e41b0d2a94f01f9f932ddfceb0",
+    "human_validation": {
+      "status": "pending",
+      "sample_size": 12,
+      "rated": 0,
+      "minimum": 10,
+      "stale_ids": [],
+      "seed": 42,
+      "mae": null,
+      "agreement_at_5": null,
+      "agreement_at_10": null,
+      "spearman_correlation": null
+    }
+  },
+  "labels_sha256": "50061d6a5f8e01f0f36ab9ac26f38ce49747c238fdee25cc1b468755bdde0213",
+  "method": {
+    "retrieval": "Macro Recall@3 and reciprocal rank over distinct reranked (resume_id, page) pairs for answerable questions. A miss scores zero.",
+    "answer_correctness": "Mean independent Gemini score (integer 0 to 100) over answerable questions including false refusals. Same model as generator, subject to self-preference bias.",
+    "citation_accuracy": "Fraction of predicted citations on reference pages with verbatim page text, over answerable questions.",
+    "citation_coverage": "Fraction of answerable questions with at least one valid citation.",
+    "citation_support": "Fraction labeled supported among all predicted citations for answerable questions. Partial, unsupported and contradicted do not count as fully supported. Use claim links when available, otherwise compare to the answer.",
+    "correct_refusal_rate": "Fraction of unanswerable questions with answerable=false and no citations.",
+    "human_validation": "Blind 0-100 ratings. MAE in points, fractions within 5 and 10 points, Spearman with average ranks for ties. Null for unavailable or undefined scores."
+  },
+  "latency": {
+    "rag_mean_seconds": 18.00982857142857,
+    "judge_mean_seconds": 7.400533333333333,
+    "judge_total_seconds": 222.016,
+    "current_invocation_seconds": 726.579
+  }
+}

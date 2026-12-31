@@ -1,0 +1,38 @@
+{
+  "baseline_collection": "resumes_b3c95dd664214ddebfc9c70b0415635a",
+  "collection": "resumes_5ae8dc17fc0e4076a0b873bf60d0481d",
+  "same_source_sha256": "b5965702396bf65ced871ed9948d7c1752cb7dc4d382819bd8d81212474f3011",
+  "resumes": 30,
+  "pages": 45,
+  "token": {
+    "chunks": 79,
+    "mean_tokens": 174.63291139240508,
+    "median_tokens": 217,
+    "max_tokens": 256,
+    "under_32_tokens": 0,
+    "min_per_resume": 1,
+    "max_per_resume": 4,
+    "section_counts": {
+      "token": 79
+    }
+  },
+  "section": {
+    "chunks": 232,
+    "mean_tokens": 54.224137931034484,
+    "median_tokens": 32.0,
+    "max_tokens": 253,
+    "under_32_tokens": 111,
+    "min_per_resume": 5,
+    "max_per_resume": 10,
+    "section_counts": {
+      "header": 45,
+      "skills": 30,
+      "other": 45,
+      "experience": 36,
+      "certifications": 14,
+      "education": 30,
+      "projects": 32
+    }
+  },
+  "section_index_seconds": 19.089
+}

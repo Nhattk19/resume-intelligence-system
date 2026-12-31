@@ -1,0 +1,35 @@
+{"id": "Q01", "question": "Where and when did Henry Adams complete his master's degree, and what did he study?"}
+{"id": "Q02", "question": "Which phone number does Liam Foster provide?"}
+{"id": "Q03", "question": "Which AWS certification did Sara Ibrahim earn in 2026?"}
+{"id": "Q04", "question": "How long did Kai Nguyen's internship at Hillcrest Sorting last?"}
+{"id": "Q05", "question": "What email address does Zoe Carter list?"}
+{"id": "Q06", "question": "Which reminder scenarios did Noah Rivera test and how could reception staff distinguish a delay from a cancellation?"}
+{"id": "Q07", "question": "What did Amara Okafor change to prevent duplicate billing, and what did the audit show?"}
+{"id": "Q08", "question": "What database change did Grace Kim make for saved views? How many milliseconds did it save at the median?"}
+{"id": "Q09", "question": "How did Alice Stone cut the inventory utility's memory use and check compatibility across Linux distributions?"}
+{"id": "Q10", "question": "How much time did Priya Nair save per nightly reconciliation, and what optimization made that possible?"}
+{"id": "Q11", "question": "How did Kai Nguyen handle rejected manifest rows at work, and what date error did Manifest Maker expose?"}
+{"id": "Q12", "question": "How did Ruby Patel reduce data usage in the fleet, and how did Depot Signal handle stale readings?"}
+{"id": "Q13", "question": "Using the dates for Theo Grant's internship and full stack role, how many months did each last? Count both the first and last month."}
+{"id": "Q14", "question": "When did Finn Taylor run retry checks at work? What happened when Inbox Replay received repeated callbacks?"}
+{"id": "Q15", "question": "How did Evan Brooks and Lucas Martin protect drafts against different risks?"}
+{"id": "Q16", "question": "Which of Theo Grant and Miles Kelly addressed damaged labels, and which addressed duplicate scans? What did each implement?"}
+{"id": "Q17", "question": "Which edge cases did Caleb Young and Owen Miller test in repayment and reservation systems?"}
+{"id": "Q18", "question": "What technology did Olivia Bennett and Ryan Scott both use for their APIs? What did each API handle?"}
+{"id": "Q19", "question": "How did Zoe Carter and Vivian Shah each check shipment information against a second source?"}
+{"id": "Q20", "question": "Compare the impact of Chloe Davis's upload changes with Aisha Khan's caching changes. State the metric and magnitude for each."}
+{"id": "Q21", "question": "Julian Price and Elena Rossi both list PostgreSQL. Who explicitly used it to build transfer APIs, and what stack did that person use?"}
+{"id": "Q22", "question": "Between Evan Brooks and Sara Ibrahim, who demonstrates automated testing in Docker as part of CI/CD? What testing does the other candidate describe?"}
+{"id": "Q23", "question": "Jasper Reed lists Python. Which languages did he and Mateo Cruz explicitly use for REST APIs, and for what purpose?"}
+{"id": "Q24", "question": "Who gives a concrete example of using Docker to test access across tenants, Priya Nair or Grace Kim? Contrast that example with the other applicant's work."}
+{"id": "Q25", "question": "The hiring company needs to integrate carrier feeds with inconsistent dates. Between Kai Nguyen and Henry Adams, whose experience is more directly relevant? Contrast the inputs they handled."}
+{"id": "Q26", "question": "For the automated testing work described in the job posting, which of Sofia Reyes, Hannah Park and Sara Ibrahim explicitly integrated tests into CI/CD? Describe all three test setups."}
+{"id": "Q27", "question": "For the company's operations team, who has direct experience flagging parcels delayed at a depot, Mateo Cruz or Ruby Patel? Which threshold did each use in their respective tools?"}
+{"id": "Q28", "question": "The shipment tracking team needs a test harness for late or repeated partner responses. What could Elena Rossi and Finn Taylor each contribute?"}
+{"id": "Q29", "question": "For the shipment tracking role, how do Hannah Park and Chloe Davis demonstrate the transferability of their Python API and PostgreSQL work? Identify one measured improvement from each."}
+{"id": "Q30", "question": "Across all applicants, who is the closest match for the company's need to reduce duplicate carrier alerts and reproduce a late pickup after delivery? Cite a measured reduction, a regression case and evidence for the required stack and experience."}
+{"id": "Q31", "question": "In which month and year did Kai Nguyen start and finish the internship at Hillcrest Sorting?"}
+{"id": "Q32", "question": "What email address does Liam Foster list on his resume?"}
+{"id": "Q33", "question": "What phone number does Zoe Carter provide on her resume?"}
+{"id": "Q34", "question": "What is the name of a personal project Grace Kim lists outside her employment at Beaconform Cloud?"}
+{"id": "Q35", "question": "What was the exact retry interval in seconds for Finn Taylor's carrier callbacks?"}

@@ -1,0 +1,14 @@
+# Run python install.py to include the matching PaddlePaddle and ONNX runtime.
+PyMuPDF==1.28.2
+paddleocr==3.8.0
+paddlex==3.8.0
+opencv-contrib-python==4.10.0.84
+numpy==2.3.5
+Pillow==13.0.0
+PyYAML==6.0.2
+pydantic==2.14.4
+jsonschema>=4.23,<5
+qdrant-client==1.21.0
+tokenizers==0.23.3
+python-dotenv==1.2.5
+httpx>=0.27,<1

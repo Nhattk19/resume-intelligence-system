@@ -1,0 +1,34 @@
+# Local settings and work in progress
+/.env
+/.env.*
+!/.env.example
+/.venv*/
+/nhap/
+/assignments/
+/.vscode/
+/.idea/
+# Python and test caches
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.coverage
+*.log
+*.tmp
+
+# Regenerated files (keep data/raw, labels, models/ocr and metrics.json)
+/data/index/
+/data/processed/
+/data/extracted/
+/data/.*.sources/
+/models/rag/
+/models/llm/
+/.llama/
+/outputs/
+/answers.jsonl
+/metrics_*.json
+/labels/judge_validation.jsonl
+/labels/judge_validation_*.jsonl
+*.checkpoint.json
+*.checkpoint.tmp
