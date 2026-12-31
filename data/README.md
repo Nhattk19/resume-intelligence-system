@@ -52,7 +52,7 @@ Bộ dữ liệu dùng 8 mẫu, gồm 15 CV một cột và 15 CV hai cột, có
 
 ## Hỏi đáp
 
-[QA gold](../labels/qa_gold.jsonl) có 30 câu trả lời được, 69 đoạn trích từ 30 ứng viên và 5 câu thiếu thông tin. Mỗi dòng trong `questions.jsonl` chỉ chứa `id` và `question`. Nhãn bổ sung đáp án, khả năng trả lời và nguồn tham chiếu. Câu hỏi, đáp án và [JD hiện tại](../job_description.md) đều bằng tiếng Anh. Các lượt đánh giá trong báo cáo dùng JD tiếng Việt trước khi dịch.
+[QA gold](../labels/qa_gold.jsonl) có 30 câu trả lời được, 69 đoạn trích từ 30 ứng viên và 5 câu thiếu thông tin. Mỗi dòng trong `questions.jsonl` chỉ chứa `id` và `question`. Nhãn bổ sung đáp án, khả năng trả lời và nguồn tham chiếu. Câu hỏi, đáp án và [mô tả công việc (JD)](../job_description.md) gốc đều được viết bằng tiếng Anh. Tôi tạm dịch JD sang tiếng Việt để tiện đọc, sau đó chuyển lại sang tiếng Anh cho bản nộp.
 
 Khi chấm độ chính xác trích dẫn, cặp `(resume_id, page)` phải thuộc tập trang tham chiếu của câu hỏi và `quote` phải xuất hiện nguyên văn trong văn bản trang đã đọc, kể cả khoảng trắng. Judge chấm riêng mức độ hỗ trợ cho câu trả lời. Phiếu kiểm chứng được tạo cục bộ khi đánh giá QA. Xem [kết quả rà soát 12 mẫu mỗi cấu hình](../REPORT.md#judge-validation).
 

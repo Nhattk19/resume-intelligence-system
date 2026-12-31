@@ -121,7 +121,7 @@ The [current IE results](experiments/ie_current.json) contain 545 TP, 30 FP, and
 
 ## 4. Two experiments against the Gemini baseline
 
-Baseline Recall@3 was **98.33%**, yet only **75 of 86 citations** were valid. All runs used the same 35 questions, 45 pages, BGE models, Gemini 3.5 Flash-Lite judge, and original Vietnamese JD. The English JD may change job-matching results.
+Baseline Recall@3 was **98.33%**, yet only **75 of 86 citations** were valid. All three runs used the same 35 questions, 45 resume pages, job requirements, and BGE models. Gemini 3.5 Flash-Lite served as the judge for all three runs.
 
 - **[Experiment 1 · Qwen](experiments/01_qwen_local/benchmark.json)** used local Qwen3.5-4B Q6_K via llama.cpp for routing and generation. The index stayed fixed to measure the cost and quality of switching models.
 - **[Experiment 2 · Sections](experiments/02_section_chunking/benchmark.json)** kept Gemini and split at headings to keep topics together. Long or unmarked sections used 256-token windows with 48-token overlap. The limit rose to ten chunks per resume for one or two candidates and stayed at two for larger groups.
