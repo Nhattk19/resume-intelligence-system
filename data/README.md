@@ -1,68 +1,71 @@
-# Dữ liệu CV và hỏi đáp về ứng viên
+# Resume dataset and question answering
 
-Bộ đánh giá gồm **30 CV tiếng Anh, 45 trang và 35 câu hỏi**. Mỗi vị trí Backend Engineer, Full Stack Engineer và Software Engineer có 5 Junior và 5 Mid. Trong 18 người có 2 năm kinh nghiệm, mỗi cấp bậc có 9 người. Hai nhóm còn lại gồm 6 Junior có 1 năm và 6 Mid có 3 năm kinh nghiệm.
+The evaluation dataset contains **30 English resumes, 45 pages, and 35 questions**. Each of the three roles (Backend Engineer, Full Stack Engineer, and Software Engineer) includes five junior and five mid-level candidates. Of the 18 candidates with two years of experience, nine are junior and nine are mid-level. The remaining candidates are six junior engineers with one year of experience and six mid-level engineers with three years.
 
-## Dùng dữ liệu
+## Using the dataset
 
-- Lấy đầu vào từ [data/raw/](raw/). Mỗi mã ứng viên tương ứng với một hồ sơ trong [ie_gold.json](../labels/ie_gold.json). Mỗi hồ sơ tuân theo [resume.schema.json](../resume.schema.json).
-- Dùng [questions.jsonl](questions.jsonl) làm đầu vào chatbot và [mô tả công việc của vị trí Kỹ sư phần mềm](../job_description.md) làm ngữ cảnh cho các câu hỏi về vị trí tuyển dụng.
-- Qdrant lưu vector của các đoạn văn theo trang CV. `catalog.json` lưu văn bản trang và dữ liệu IE. Hệ thống đọc JD khi cần đối chiếu công việc ở bước `job_matching`. Các lệnh `extract`, `index` và `ask` không đọc đáp án trong [labels/](../labels/).
+- Read the original resumes from [data/raw/](raw/). Each resume ID maps to one record in [ie_gold.json](../labels/ie_gold.json). Each record follows [resume.schema.json](../resume.schema.json).
+- Pass [questions.jsonl](questions.jsonl) to the chatbot. For questions about job fit, the chatbot uses the [Software Engineer job description](../job_description.md).
+- Qdrant stores vectors for chunks of resume text, each tied to a single page. The file `catalog.json` stores page text and information extraction (IE) records. The chatbot reads the job description when it routes a question to `job_matching`. The `extract`, `index`, and `ask` commands do not read reference answers from [labels/](../labels/).
 
-### Thư mục được tạo khi chạy
+### Generated directories
 
-| Đường dẫn trong `data/` | Nội dung |
+| Path under `data/` | Contents |
 | --- | --- |
-| `processed/` | Văn bản, thứ tự đọc, tọa độ và phương pháp trích xuất của từng trang khi chạy `process` hoặc sử dụng `extract --processed-dir data/processed`. |
-| `extracted/` | Một JSON cho mỗi CV theo schema, kể cả khi CV có nhiều ảnh. |
-| `.extracted.sources/` | Bản ghi nguồn, mã kiểm tra và văn bản trang do `extract` tạo bên cạnh thư mục đầu ra để `index` tra lại bằng chứng. |
-| `index/` | Chỉ mục Qdrant Local và `catalog.json` cho `ask`. Khi chỉ mục chính thiếu hoặc không khớp, `eval` tạo hoặc dùng lại chỉ mục trong `evaluation/` theo nội dung CV và cấu hình xử lý. |
+| `processed/` | Page text, reading order, coordinates, and extraction method. Run `process` or add `--processed-dir data/processed` to `extract` to save these files. |
+| `extracted/` | One JSON record per resume, including resumes supplied as multiple images. |
+| `.extracted.sources/` | Source metadata, checksums, and page text. The `extract` command writes these alongside the output directory so the indexer can verify the source of each passage. |
+| `index/` | The local Qdrant index and `catalog.json` used by `ask`. If the main index is missing or incompatible, `eval` builds or reuses a separate index under `index/evaluation/` based on the resume contents and processing settings. |
 
-Git bỏ qua bốn đường dẫn trên. Để dựng lại từ bản tải mới, chạy [các lệnh trong README](../README.md) từ gốc dự án. Giữ `raw/` và `questions.jsonl` trong bản nộp. Khi chuyển thư mục JSON sang máy khác, cần mang theo thư mục nguồn tương ứng hoặc lập chỉ mục trực tiếp từ CV gốc.
+Git ignores all four directories. To recreate them after cloning the repository, follow the [run instructions](../README.md) from the project root. Include `raw/` and `questions.jsonl` in the submission. If you move `extracted/` to another machine, copy `.extracted.sources/` alongside it or build the index directly from the original resumes.
 
-### Phân bố định dạng
+### File formats and page counts
 
-| Đầu vào | CV một trang | CV hai trang | Số CV | Số tệp | Số trang |
+| Input | One-page resumes | Two-page resumes | Resumes | Files | Pages |
 | --- | ---: | ---: | ---: | ---: | ---: |
-| PDF văn bản | 5 | 5 | 10 | 10 | 15 |
-| PDF mô phỏng bản quét | 4 | 6 | 10 | 10 | 16 |
+| Text PDFs | 5 | 5 | 10 | 10 | 15 |
+| Simulated scanned PDFs | 4 | 6 | 10 | 10 | 16 |
 | JPG | 1 | 4 | 5 | 9 | 9 |
 | PNG | 5 | 0 | 5 | 5 | 5 |
-| **Tổng** | **15** | **15** | **30** | **34** | **45** |
+| **Total** | **15** | **15** | **30** | **34** | **45** |
 
-### Tên tệp và cách ghép trang JPG
+### Filenames and page order
 
-Tên tệp dùng họ tên ứng viên, thay khoảng trắng bằng dấu gạch dưới. Ví dụ, [Maya_Chen.pdf](raw/Maya_Chen.pdf) có mã hồ sơ là `Maya_Chen` trong nhãn IE và trích dẫn QA.
+Filenames use the candidate’s full name with underscores in place of spaces. For example, [Maya_Chen.pdf](raw/Maya_Chen.pdf) has the resume ID `Maya_Chen` in both IE labels and question-answering (QA) citations.
 
-Tách hậu tố `_p1` hoặc `_p2` khỏi tên ảnh để lấy mã hồ sơ. Ví dụ, [trang 1](raw/Kai_Nguyen_p1.jpg) và [trang 2](raw/Kai_Nguyen_p2.jpg) của Kai Nguyen cùng thuộc `Kai_Nguyen`. Sắp xếp ảnh theo số trang rồi trích xuất thành **một JSON cho mỗi ứng viên**. Với ảnh đơn, mã là tên tệp bỏ phần mở rộng và trang là 1. Với PDF, dùng số trang trong tài liệu, bắt đầu từ 1.
+For a resume supplied as several images, remove the page suffix to obtain the resume ID. For example, Kai Nguyen’s [first page](raw/Kai_Nguyen_p1.jpg) and [second page](raw/Kai_Nguyen_p2.jpg) share the ID `Kai_Nguyen`. The parser sorts the images by page number and produces **one JSON record per candidate**. A single image uses the filename stem as its ID and counts as page 1. PDF page numbers follow the document order, starting at 1.
 
-## Nguồn và quy ước gán nhãn
+## Data source and labeling conventions
 
-Từ tập [BrainResearchGroup/candidate-matching-synthetic](https://huggingface.co/datasets/BrainResearchGroup/candidate-matching-synthetic) theo giấy phép MIT, lọc được 865 hồ sơ tiếng Anh thuộc ba vị trí và hai cấp bậc trên. Chọn 30 hồ sơ có từ 1 đến 3 năm kinh nghiệm để tạo các tình huống so sánh giữa những ứng viên có thâm niên gần nhau.
+I filtered the MIT-licensed [BrainResearchGroup/candidate-matching-synthetic](https://huggingface.co/datasets/BrainResearchGroup/candidate-matching-synthetic) dataset to 865 English profiles across the three roles and two seniority levels. I selected 30 profiles with one to three years of experience so the questions could compare candidates with similar experience levels.
 
-Giữ chức danh, cấp bậc, ngành, số năm kinh nghiệm, trình độ học vấn và kỹ năng gốc. Bổ sung thông tin liên hệ, học vấn chi tiết, kỹ năng, dự án và chứng chỉ tùy hồ sơ. Viết lại kinh nghiệm theo từng ứng viên. Tên, thông tin liên hệ, trường học, công ty, dự án, chứng chỉ và số liệu về hiệu quả công việc đều là dữ liệu giả lập.
+I retained the original job titles, seniority levels, industries, years of experience, education levels, and skills. I added contact information, education details, skills, projects, and certifications where appropriate and rewrote each candidate’s work history. Names, contact details, schools, employers, projects, certifications, and performance figures are synthetic.
 
-Bộ dữ liệu dùng 8 mẫu, gồm 15 CV một cột và 15 CV hai cột, có các biến thể thiết kế đồ họa. PDF quét được mô phỏng ở ba mức chất lượng.
+The resumes use eight templates, including graphical layouts. Fifteen resumes have one column and fifteen have two. The simulated PDF scans cover three image quality levels.
 
-- Mỗi CV có họ tên chỉ gồm chữ cái tiếng Anh và khoảng trắng, cùng ít nhất một cách liên hệ. Có 3 CV thiếu email (`"email": null`), 3 CV thiếu số điện thoại (`"phone": null`) và 3 CV thiếu mục dự án (`"projects": []`). Hoạt động mô tả trong kinh nghiệm làm việc thuộc `experience`.
-- Với công việc có đủ mốc thời gian, `start_date` và `end_date` dùng định dạng `YYYY-MM`. Khi tính thời lượng, tính cả tháng đầu và tháng cuối. Chỉ kiểm tra chồng lấn giữa các công việc có đủ mốc thời gian.
-- Trong 6 kỳ thực tập, 3 kỳ chỉ ghi thời lượng. Ví dụ, với “Software Engineering Intern / 5 months”, nhãn ghi `"start_date": null, "end_date": null, "duration_months": 5`. Hai mốc tháng chưa xác định. Chỉ điền `duration_months` khi CV nêu rõ thời lượng. Với bộ dữ liệu này, cộng số tháng thực tập đó một lần vào tổng kinh nghiệm.
-- Trường `skills` giữ cách viết trong danh sách kỹ năng trên CV, kể cả các biến thể như Postgres và PostgreSQL. Chỉ đưa công nghệ trong mô tả công việc hoặc dự án vào trường này khi có trong danh sách kỹ năng.
-- Trường `certifications` là danh sách rỗng nếu CV thiếu chứng chỉ.
-- Nhãn IE được tạo từ cùng dữ liệu dùng để dựng CV. Các bước kiểm tra có hỗ trợ của AI gồm kiểm tra cấu trúc JSON, đối chiếu văn bản PDF, so sánh điểm ảnh với bản dựng và kiểm tra trích dẫn theo trang. Tôi đã rà soát thủ công toàn bộ nhãn của 30 CV và 35 câu hỏi.
+- **Names and contact details.** Each name contains only English letters and spaces. Each resume provides at least one contact method. Three resumes omit email (`"email": null`) and three omit a phone number (`"phone": null`).
+- **Projects.** Three resumes have no projects section (`"projects": []`). Activities described as part of a job belong in `experience`.
+- **Employment dates.** When both dates are available, `start_date` and `end_date` use `YYYY-MM`. Duration includes both the first and last month. Check for overlapping jobs only when both jobs have complete dates.
+- **Internships.** Three of six internships list only a duration. For “Software Engineering Intern / 5 months,” the label records `"start_date": null, "end_date": null, "duration_months": 5`. Set `duration_months` only when the resume states a duration. Count those months once toward total experience.
+- **Skills.** Preserve spelling from the skills section, including variants such as Postgres and PostgreSQL. Include technologies mentioned in job or project descriptions in `skills` only if the skills section also lists them.
+- **Certifications.** Use an empty list for `certifications` when the resume lists none.
+- **Validation.** The IE labels come from the same records used to generate the resumes. AI-assisted checks covered JSON structure, PDF text, pixel comparisons against the original renderings, and page citations. I manually reviewed the labels for all 30 resumes and 35 questions.
 
-## Hỏi đáp
+## Question answering
 
-[QA gold](../labels/qa_gold.jsonl) có 30 câu trả lời được, 69 đoạn trích từ 30 ứng viên và 5 câu thiếu thông tin. Mỗi dòng trong `questions.jsonl` chỉ chứa `id` và `question`. Nhãn bổ sung đáp án, khả năng trả lời và nguồn tham chiếu. Câu hỏi, đáp án và [mô tả công việc (JD)](../job_description.md) gốc đều được viết bằng tiếng Anh. Tôi tạm dịch JD sang tiếng Việt để tiện đọc, sau đó chuyển lại sang tiếng Anh cho bản nộp.
+The [QA reference labels](../labels/qa_gold.jsonl) cover 30 answerable questions with 69 citations across 30 candidates and five questions with insufficient evidence. Each line in `questions.jsonl` contains only `id` and `question`. The labels add a reference answer, an answerability flag, and source citations.
 
-Khi chấm độ chính xác trích dẫn, cặp `(resume_id, page)` phải thuộc tập trang tham chiếu của câu hỏi và `quote` phải xuất hiện nguyên văn trong văn bản trang đã đọc, kể cả khoảng trắng. Judge chấm riêng mức độ hỗ trợ cho câu trả lời. Phiếu kiểm chứng được tạo cục bộ khi đánh giá QA. Xem [kết quả rà soát 12 mẫu mỗi cấu hình](../REPORT.md#judge-validation).
+The questions, answers, and [job description (JD)](../job_description.md) were originally written in English. I temporarily translated the JD into Vietnamese for ease of reading and returned it to English for submission.
 
-| Câu | Nội dung |
+For a citation to count as accurate, its `(resume_id, page)` pair must match a reference page for the question. The `quote` must appear verbatim in the extracted page text, including whitespace. The judge separately assesses whether the citation supports the answer. QA evaluation generates local review sheets. See the [manual review of 12 samples per configuration](../REPORT.md#judge-validation).
+
+| Questions | Task |
 | --- | --- |
-| Q01–Q05 | Tra cứu thông tin trực tiếp |
-| Q06–Q10 | Suy luận trên một CV |
-| Q11–Q14 | Tổng hợp bằng chứng ở hai trang của một CV |
-| Q15–Q20 | So sánh nhiều ứng viên |
-| Q21–Q24 | Phân biệt kỹ năng liệt kê với ví dụ đã triển khai |
-| Q25–Q30 | So sánh ứng viên theo nhiệm vụ và yêu cầu trong JD |
-| Q31–Q35 | Thiếu dữ kiện, kỳ vọng `answerable=false` và `citations=[]` |
+| Q01–Q05 | Look up facts stated directly in a resume. |
+| Q06–Q10 | Draw conclusions from a single resume. |
+| Q11–Q14 | Combine evidence from two pages of one resume. |
+| Q15–Q20 | Compare multiple candidates. |
+| Q21–Q24 | Distinguish listed skills from examples of applying them. |
+| Q25–Q30 | Compare candidates against the responsibilities and requirements in the JD. |
+| Q31–Q35 | Recognize insufficient evidence and return `answerable=false` and `citations=[]`. |
 

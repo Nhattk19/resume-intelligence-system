@@ -1,33 +1,43 @@
-# Mô hình OCR, RAG và Qwen
+# OCR, retrieval, and Qwen models
 
-## OCR đi kèm dự án
+## Bundled OCR models
 
-PaddlePaddle phát hành hai model dưới [giấy phép Apache 2.0](LICENSE-2.0.txt). Các tệp suy luận dưới `ocr/` được sao chép nguyên bản từ cache PaddleX sau khi tải từ kho BOS chính thức.
+PaddlePaddle distributes both models under the [Apache License 2.0](LICENSE-2.0.txt). The inference files in `ocr/` are unmodified copies from the PaddleX cache, downloaded from the official BOS repository.
 
-| Chức năng | Thông tin model | Gói gốc |
+| Task | Model | Original archive |
 | --- | --- | --- |
-| Xác định vùng chữ | [PP-OCRv5_mobile_det](https://huggingface.co/PaddlePaddle/PP-OCRv5_mobile_det) | [BOS tar](https://paddle-model-ecology.bj.bcebos.com/paddlex/official_inference_model/paddle3.0.0/PP-OCRv5_mobile_det_infer.tar) |
-| Đọc chữ tiếng Anh | [en_PP-OCRv5_mobile_rec](https://huggingface.co/PaddlePaddle/en_PP-OCRv5_mobile_rec) | [BOS tar](https://paddle-model-ecology.bj.bcebos.com/paddlex/official_inference_model/paddle3.0.0/en_PP-OCRv5_mobile_rec_infer.tar) |
+| Text detection | [PP-OCRv5_mobile_det](https://huggingface.co/PaddlePaddle/PP-OCRv5_mobile_det) | [Detection model (TAR)](https://paddle-model-ecology.bj.bcebos.com/paddlex/official_inference_model/paddle3.0.0/PP-OCRv5_mobile_det_infer.tar) |
+| English text recognition | [en_PP-OCRv5_mobile_rec](https://huggingface.co/PaddlePaddle/en_PP-OCRv5_mobile_rec) | [Recognition model (TAR)](https://paddle-model-ecology.bj.bcebos.com/paddlex/official_inference_model/paddle3.0.0/en_PP-OCRv5_mobile_rec_infer.tar) |
 
-CPU và GPU dùng chung trọng số. Giữ cả ba tệp `inference.json`, `inference.yml` và `inference.pdiparams` trong từng thư mục. [Cấu hình](../configs/config.yaml) xác định đường dẫn từ thư mục gốc dự án. Các đường dẫn trong [checksums.json](checksums.json) tính từ thư mục chứa tệp checksum.
+CPU and GPU inference use the same weights. Keep `inference.json`, `inference.yml`, and `inference.pdiparams` in each model directory. Paths in the [configuration file](../configs/config.yaml) are relative to the project root. Paths in [checksums.json](checksums.json) are relative to the directory containing that file.
 
-Chương trình kiểm tra SHA-256 trước lần OCR đầu tiên. Nếu thiếu tệp hoặc mã kiểm tra sai, khôi phục đúng phiên bản OCR từ kho mã nguồn.
+The system verifies SHA-256 checksums before the first OCR operation. If a file is missing or fails verification, restore the matching OCR files from the repository.
 
-## RAG tải theo nhu cầu
+## Retrieval models downloaded on demand
 
-| Lần sử dụng đầu tiên | Kho trên Hugging Face | Phiên bản |
+| First use | Hugging Face repository | Revision |
 | --- | --- | --- |
-| Lập chỉ mục hoặc truy xuất | [Xenova/bge-m3](https://huggingface.co/Xenova/bge-m3) | `4de13258` |
-| Xếp hạng lại khi truy xuất | [onnx-community/bge-reranker-v2-m3-ONNX](https://huggingface.co/onnx-community/bge-reranker-v2-m3-ONNX) | `6f5ff652` |
+| Indexing or retrieval | [Xenova/bge-m3](https://huggingface.co/Xenova/bge-m3) | `4de13258` |
+| Reranking retrieved passages | [onnx-community/bge-reranker-v2-m3-ONNX](https://huggingface.co/onnx-community/bge-reranker-v2-m3-ONNX) | `6f5ff652` |
 
-[Trình tải](../src/indexing/models.py) cố định mã phiên bản đầy đủ và SHA-256 của từng tệp. Mỗi mô hình gồm `tokenizer.json` và `model_quantized.onnx`. Với bộ GPU, ONNX Runtime ưu tiên CUDA và dùng CPU cho các phép tính chưa hỗ trợ trên GPU. Nếu CUDA không khả dụng, toàn bộ mô hình chạy trên CPU. Tổng dung lượng tải khoảng 1,17 GB. Cần kết nối Hugging Face và quyền ghi vào `models/rag/` khi chưa có tệp.
+The [downloader](../src/indexing/models.py) pins the full revision and SHA-256 checksum for each file. Each model includes `tokenizer.json` and `model_quantized.onnx`. Together, the models require about 1.17 GB. The first download requires access to Hugging Face and write permission for `models/rag/`.
 
-Để tải trước và kiểm tra cả hai mô hình, chạy `python -m src.indexing.models` từ gốc dự án. Các lần sau dùng lại tệp đã xác minh. Nếu có lỗi checksum, chuyển tệp báo lỗi ra khỏi thư mục cache rồi chạy lại lệnh. Nếu máy chấm không truy cập được Hugging Face, có thể tải trước ở máy khác và sao chép nguyên thư mục `models/rag/`. Git và Docker bỏ qua cache này.
+With the GPU runtime installed, ONNX Runtime prefers CUDA and uses the CPU for operations that CUDA does not support. If CUDA is unavailable, the entire model runs on the CPU.
 
-## Qwen cho thí nghiệm 1
+To download and verify both models in advance, run the following command from the project root.
 
-[Qwen3.5-4B](https://huggingface.co/Qwen/Qwen3.5-4B) dùng [bản GGUF Q6_K của Unsloth](https://huggingface.co/unsloth/Qwen3.5-4B-GGUF/blob/e87f176479d0855a907a41277aca2f8ee7a09523/Qwen3.5-4B-Q6_K.gguf). Lần chạy đầu tự tải khoảng 3,53 GB vào `models/llm/Qwen3.5-4B-Q6_K.gguf` và kiểm tra SHA-256. Có thể tải trước bằng `python -m src.chatbot.qwen_model`. Chatbot chỉ dùng văn bản đã trích xuất từ CV.
+```bash
+python -m src.indexing.models
+```
 
-Trên Windows x64, `python -m src.chatbot.setup_llama` tải và xác minh hai gói [llama.cpp b9500 cho CUDA 12.4](https://github.com/ggml-org/llama.cpp/releases/tag/b9500). Máy khác cần có `llama-server` hỗ trợ Qwen3.5 trong PATH. Tiến trình chỉ lắng nghe trên `127.0.0.1` và tự đóng khi hoàn tất. Git bỏ qua cả runtime và trọng số Qwen.
+Later runs reuse the verified files. If a checksum fails, move the affected file out of the cache and run the command again. If the evaluation machine cannot access Hugging Face, download the models on another machine and copy the entire `models/rag/` directory. Git and Docker exclude this cache.
 
-Cấu hình thử nghiệm trên RTX 3060 Laptop 6 GB dùng một luồng yêu cầu, cửa sổ 24.576 token, Flash Attention và bộ nhớ đệm K/V Q8_0. Tắt thinking bằng `enable_thinking: false` cho cả phân loại và sinh câu trả lời. Không tự chuyển sang Gemini khi Qwen lỗi. Nếu đầu vào vượt cửa sổ, cần tăng dung lượng ngữ cảnh trên phần cứng phù hợp và ghi nhận thay đổi khi so sánh.
+## Qwen for Experiment 1
+
+Experiment 1 uses [Qwen3.5-4B](https://huggingface.co/Qwen/Qwen3.5-4B) with [Unsloth’s Q6_K GGUF weights](https://huggingface.co/unsloth/Qwen3.5-4B-GGUF/blob/e87f176479d0855a907a41277aca2f8ee7a09523/Qwen3.5-4B-Q6_K.gguf). The first run downloads about 3.53 GB to `models/llm/Qwen3.5-4B-Q6_K.gguf` and verifies the SHA-256 checksum. To download the weights in advance, run `python -m src.chatbot.qwen_model`. The chatbot uses extracted text as its source of resume evidence.
+
+On Windows x64, run `python -m src.chatbot.setup_llama` to download and verify the two [llama.cpp b9500 packages for CUDA 12.4](https://github.com/ggml-org/llama.cpp/releases/tag/b9500). On other platforms, install a version of `llama-server` that supports Qwen3.5 and add it to `PATH`. The server listens only on `127.0.0.1` and shuts down automatically when the process finishes. Git excludes both the runtime and the Qwen weights.
+
+The [experiment configuration](../configs/experiment_qwen.yaml) used on an RTX 3060 Laptop GPU with 6 GB of VRAM processes one request at a time. It uses a 24,576-token context window, Flash Attention, and a Q8_0 key/value cache. The setting `enable_thinking: false` disables thinking for both routing and answer generation.
+
+If Qwen fails, the chatbot does not switch to Gemini. If an input exceeds the context window, use a larger window on hardware with enough memory and document the change when comparing results.
